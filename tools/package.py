@@ -1,9 +1,9 @@
 """Packs EX for a release: dist/engstrom-ex-<version>.zip holding the ex/
 folder players put in Engstrom's mods/ (README.md's "Installing"), without
-the repository's own files (.git, tools, dist), and dist/catalog.toml, the
-catalog Engstrom's GET MODS reads (Engstrom's docs/port/modding.md,
-"Getting mods"). Upload both to the release: Engstrom looks for
-releases/latest/download/catalog.toml, and the zip next to it.
+the repository's own files (.git, tools, dist), and dist/ex.toml, EX's
+entry in the Engstrom Mods catalog (that repository's mods/ex.toml), for the
+zip uploaded to the release v<version>. Upload the zip as it is: the entry
+names its size and SHA-256.
 
     python tools/package.py
 """
@@ -30,31 +30,23 @@ def version():
     return field("version")
 
 
+RELEASES = "https://github.com/fthdgn-gh/Engstrom-eXtended/releases/download"
+
+
 def toml(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def catalog(zip_path):
+def write_entry(zip_path):
     with open(zip_path, "rb") as f:
         data = f.read()
-    lines = [
-        "# Engstrom eXtended's catalog: written by tools/package.py for this release.",
-        "format = 1",
-        "name = " + toml("Engstrom eXtended"),
-        "",
-        "[[mod]]",
-    ]
-    for key in ("id", "name", "version", "engstrom", "author", "description"):
-        lines.append("%s = %s" % (key, toml(field(key))))
-    lines += [
-        'folder = "ex"',
-        "url = " + toml(os.path.basename(zip_path)),
-        "size = %d" % len(data),
-        "sha256 = " + toml(hashlib.sha256(data).hexdigest()),
-    ]
-    out = os.path.join(os.path.dirname(zip_path), "catalog.toml")
+    url = "%s/v%s/%s" % (RELEASES, version(), os.path.basename(zip_path))
+    values = {key: toml(field(key)) for key in ("id", "name", "version", "engstrom", "author", "description")}
+    values.update(folder=toml("ex"), url=toml(url), size=str(len(data)), sha256=toml(hashlib.sha256(data).hexdigest()))
+    order = ("id", "name", "version", "engstrom", "author", "description", "folder", "url", "size", "sha256")
+    out = os.path.join(os.path.dirname(zip_path), "ex.toml")
     with open(out, "w", encoding="utf-8", newline="\n") as f:
-        f.write("\n".join(lines) + "\n")
+        f.write("".join("%s = %s\n" % (key.ljust(11), values[key]) for key in order))
     return out
 
 
@@ -70,7 +62,7 @@ def main():
                 path = os.path.join(folder, name)
                 z.write(path, os.path.join("ex", os.path.relpath(path, ROOT)).replace(os.sep, "/"))
     print(out)
-    print(catalog(out))
+    print(write_entry(out))
 
 
 if __name__ == "__main__":
