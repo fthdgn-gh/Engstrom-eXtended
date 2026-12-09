@@ -1,6 +1,6 @@
 # Engstrom eXtended (EX): Engstrom's own mod pack. This folder is a mod (its
 # config/, and the game's folders it changes) and a pack: the mods in its
-# subfolders, each with its own mod.toml, switched one by one on the MODS
+# mods/ folder, each with its own mod.toml, switched one by one on the MODS
 # screen (Engstrom's docs/port/modding.md, "Mods on disk").
 id          = "ex"
 name        = "Engstrom eXtended"
