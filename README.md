@@ -7,9 +7,11 @@ file of the game's: it needs your own Juiced install.
 
 ## Layout
 
-This folder is itself a mod (`mod.toml` at the top) and a pack: every
-subfolder holding a `mod.toml` is a mod of its own, and packs nest to any
-depth. A mod mirrors the game's install: a file in a `.dat` archive is
+This folder is itself a mod (`mod.toml` at the top) and a pack: its own
+mods are in `mods/`, laid out like Engstrom's own `mods/` folder. Each
+subfolder there holding a `mod.toml` is a mod you switch on and off by
+itself; a folder without one groups mods, and a mod can hold mods of its own
+in its `mods/` too. A mod mirrors the game's install: a file in a `.dat` archive is
 replaced by the same name in a folder named after the archive
 (`scripts/arcaderaces.txt` for scripts.dat's), a loose file by the same
 path, and Engstrom's own config files by `config/<name>`. Engstrom's
@@ -19,7 +21,7 @@ has the details.
 ```
 mod.toml          EX itself
 config/           EX's own config changes (strings.toml, frontend.toml...)
-<pack>/<mod>/     a mod of EX's, with its mod.toml
+mods/<mod>/       a mod of EX's, with its mod.toml (or mods/<group>/<mod>/)
 tools/            packaging
 ```
 
@@ -36,7 +38,7 @@ Ids are unique across EX; give a mod inside a pack an id that says so
 
 | Mod | Folder | Needs Engstrom | What it does |
 |---|---|---|---|
-| Menu Colors | `MenuColors` | 0.2.1 | The menus in a palette picked on the MODS screen: Neon, Ice, Crimson or Sunset. Each palette's `config/ui.toml` and highlight bar are written by `tools/make_menu_colors.py` |
+| Menu Colors | `mods/MenuColors` | 0.2.1 | The menus in a palette picked on the MODS screen: Neon, Ice, Crimson or Sunset. Each palette's `config/ui.toml` and highlight bar are written by `tools/make_menu_colors.py` |
 
 ## Installing
 

@@ -1,4 +1,4 @@
-"""Writes Menu Colors' palettes (MenuColors/options/palette/<id>/): for each,
+"""Writes Menu Colors' palettes (mods/MenuColors/options/palette/<id>/): for each,
 config/ui.toml (the menus' colours) and the bar behind a menu's highlighted
 row, our own picture in place of the game's orange ui_pan5_ora. The game
 draws that bar additively, so black is see-through: a glow, brightest in a
@@ -6,7 +6,7 @@ band through the middle, fading to the top and bottom, with fine streaks.
 
     python tools/make_menu_colors.py
 
-Add a palette to PALETTES, run this, and name it in MenuColors/mod.toml's
+Add a palette to PALETTES, run this, and name it in mods/MenuColors/mod.toml's
 choices. Needs Pillow.
 """
 
@@ -16,7 +16,7 @@ import os
 from PIL import Image
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-OPTION = os.path.join(ROOT, "MenuColors", "options", "palette")
+OPTION = os.path.join(ROOT, "mods", "MenuColors", "options", "palette")
 W, H = 256, 32
 
 # id: (bar glow RGB, highlighted row's text RGB, bands RGB)
