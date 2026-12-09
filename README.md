@@ -24,9 +24,17 @@ tools/            packaging
 ```
 
 Each mod's `mod.toml`: `id`, `name`, `version`, `author`, `description`,
-`requires = ["id", ...]` (loaded before it) and `conflicts = ["id", ...]`.
+`engstrom` (the oldest Engstrom it runs on: the version that first has every
+modding feature it uses), `requires = ["id", ...]` (loaded before it) and
+`conflicts = ["id", ...]`. Every mod declares `engstrom`.
 Ids are unique across EX; give a mod inside a pack an id that says so
 (`ex-rally-gravel`).
+
+## Mods
+
+| Mod | Folder | Needs Engstrom | What it does |
+|---|---|---|---|
+| Neon Menus | `Themes/Neon` | 0.2.1 | The menus in neon green and magenta: colours by `config/ui.toml`, the highlight bar its own picture (`tools/make_neon.py`) |
 
 ## Installing
 

@@ -1,0 +1,8 @@
+# Neon: the menus in green and magenta. EX's first mod: colours by
+# config/ui.toml, the bars a picture of its own (tools/make_neon.py).
+id          = "ex-neon"
+name        = "Neon Menus"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "The menus in neon green and magenta."
+engstrom    = "0.2.1"
