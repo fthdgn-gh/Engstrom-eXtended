@@ -1,0 +1,62 @@
+# Engstrom eXtended (EX)
+
+Engstrom's own mod pack: additions to Juiced for
+[Engstrom](https://github.com/fthdgn-gh/Engstrom), each a mod you can switch
+on and off on Engstrom's MODS screen (main menu). Like Engstrom, it holds no
+file of the game's: it needs your own Juiced install.
+
+## Layout
+
+This folder is itself a mod (`mod.toml` at the top) and a pack: every
+subfolder holding a `mod.toml` is a mod of its own, and packs nest to any
+depth. A mod mirrors the game's install: a file in a `.dat` archive is
+replaced by the same name in a folder named after the archive
+(`scripts/arcaderaces.txt` for scripts.dat's), a loose file by the same
+path, and Engstrom's own config files by `config/<name>`. Engstrom's
+[modding guide](https://github.com/fthdgn-gh/Engstrom/blob/main/docs/port/modding.md)
+has the details.
+
+```
+mod.toml          EX itself
+config/           EX's own config changes (strings.toml, frontend.toml...)
+<pack>/<mod>/     a mod of EX's, with its mod.toml
+tools/            packaging
+```
+
+Each mod's `mod.toml`: `id`, `name`, `version`, `author`, `description`,
+`requires = ["id", ...]` (loaded before it) and `conflicts = ["id", ...]`.
+Ids are unique across EX; give a mod inside a pack an id that says so
+(`ex-rally-gravel`).
+
+## Installing
+
+Put this folder in the `mods/` folder of Engstrom's user folder (where its
+`settings.toml` and `engstrom.log` are), named `ex`:
+
+| Target | Folder |
+|---|---|
+| Windows | `%APPDATA%\Engstrom\mods\ex` |
+| Linux | `~/.local/share/Engstrom/mods/ex` |
+| macOS | `~/Library/Application Support/Engstrom/mods/ex` |
+| PS5 | `/data/engstrom/mods/ex` |
+| PS Vita | `ux0:data/Engstrom/mods/ex` |
+| Switch 2 | `sdmc:/switch/engstrom/mods/ex` |
+
+Then open MODS on the main menu: EX and its mods are listed, new ones
+switched on.
+
+## Working on EX
+
+Clone straight into the mods folder and edit there; MODS → DONE reads the
+game again without a restart:
+
+```
+git clone <this repository> "%APPDATA%\Engstrom\mods\ex"
+```
+
+`python tools/package.py` makes `dist/engstrom-ex-<version>.zip` (the
+`ex/` folder, without the repository's own files) for a release.
+
+## Licence
+
+GPL-3.0-or-later, as Engstrom (`LICENSE`).

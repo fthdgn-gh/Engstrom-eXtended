@@ -1,0 +1,9 @@
+# Engstrom eXtended (EX): Engstrom's own mod pack. This folder is a mod (its
+# config/, and the game's folders it changes) and a pack: the mods in its
+# subfolders, each with its own mod.toml, switched one by one on the MODS
+# screen (Engstrom's docs/port/modding.md, "Mods on disk").
+id          = "ex"
+name        = "Engstrom eXtended"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Engstrom's own additions to Juiced, as mods you switch on and off."
