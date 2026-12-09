@@ -1,0 +1,4 @@
+# Rear-wheel drive, as the Monaro and the Falcon: the opponents take the
+# bends at 0.95 (the game never gave the cut car a class of its own).
+[cornering]
+"commodore" = 0.95

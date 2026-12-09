@@ -1,0 +1,12 @@
+# Holden Commodore: the car cut from Juiced, back on the road. Its model and
+# physics are the player's own (cars/commodore.dat, scripts.dat's
+# dynamic_commodore.txt: in every install, never in this mod); this mod adds
+# what it never got: its place in the car table, its cardefs entry (the
+# Monaro's wheels, borrowed from the player's cars/monaro.dat), its class and
+# its custom race groups. Stock only: no body kits yet.
+id          = "ex-commodore"
+name        = "Holden Commodore"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "The Holden Commodore cut from Juiced, drivable in custom races."
+engstrom    = "0.2.1"

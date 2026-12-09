@@ -1,0 +1,5 @@
+# Custom race: the Commodore in GROUP B (the Monaro's and the Falcon's)
+# and ALL CARS.
+[[car]]
+id     = "commodore"
+groups = ["B", "ALL"]

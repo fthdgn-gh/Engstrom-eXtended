@@ -39,6 +39,7 @@ Ids are unique across EX; give a mod inside a pack an id that says so
 | Mod | Folder | Needs Engstrom | What it does |
 |---|---|---|---|
 | Menu Colors | `mods/MenuColors` | 0.2.1 | The menus in a palette picked on the MODS screen: Neon, Ice, Crimson or Sunset. Each palette's `config/ui.toml` and highlight bar are written by `tools/make_menu_colors.py` |
+| Holden Commodore | `mods/Commodore` | 0.2.1 | The Holden Commodore cut from Juiced, in custom races (GROUP B and ALL CARS). Its model and physics are your install's own; the mod adds its entry, on the Monaro's bonnet, bumpers and wheels |
 
 ## Installing
 

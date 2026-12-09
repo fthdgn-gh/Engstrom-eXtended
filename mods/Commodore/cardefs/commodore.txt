@@ -1,0 +1,27 @@
+;;; Holden Commodore: the cut car (Engstrom's docs/formats/car-defs.md).
+;;; Its model has no part meshes of its own: stock only, on the Monaro's
+;;; wheels (the Monaro is built on the Commodore), BORROW mounting the
+;;; player's cars/monaro.dat for them.
+[BeginCar] commodore "COMMODORE"
+
+MANUFACTURER Holden AUSTRALIA
+VALUE 14995
+STATE USED
+
+BORROW monaro
+
+; standard components (the Monaro's: its front end is the Commodore's)
+STANDARD FBUMP 		"MONARO_FBUMP"
+STANDARD RBUMP 		"MONARO_RBUMP"
+STANDARD BONNET	 	"MONARO_BONNET"
+
+; standard wheel name
+STANDARDWHEELS		"WHEEL_MONARO"
+
+; standard exhaust name (a shared tailpipe, carmesh.dat)
+STANDARDEXHAUST "EXHAUST_S13"
+
+; one of the game's V8 banks no car uses
+ENGINE_SOUND chev
+
+[EndCar]
