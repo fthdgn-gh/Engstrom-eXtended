@@ -1,0 +1,14 @@
+# Menu Colors, Sunset: written by tools/make_menu_colors.py (edit there).
+# Colours ARGB, 0-255, as the game's window files write them.
+
+[recolour]
+"255 0 180 255" = "255 255 190 60"  # the highlighted row's text
+"255 0 0 255"   = "255 140 30 160"  # the bands (OK / BACK, prices, titles)
+"175 0 0 255"   = "175 140 30 160"  # the bar above the bottom band
+
+# The streaks at the top and bottom: band into highlight.
+["*".FRAME_LINES]
+VertexColour = ["TOPLEFT 50 140 30 160", "TOPRIGHT 170 255 190 60", "BOTLEFT 50 140 30 160", "BOTRIGHT 170 255 190 60"]
+
+["*".FRAME_LINESTOP]
+VertexColour = ["TOPLEFT 0 140 30 160", "TOPRIGHT 200 255 190 60", "BOTLEFT 0 140 30 160", "BOTRIGHT 200 255 190 60"]

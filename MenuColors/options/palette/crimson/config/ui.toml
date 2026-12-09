@@ -1,0 +1,14 @@
+# Menu Colors, Crimson: written by tools/make_menu_colors.py (edit there).
+# Colours ARGB, 0-255, as the game's window files write them.
+
+[recolour]
+"255 0 180 255" = "255 255 200 60"  # the highlighted row's text
+"255 0 0 255"   = "255 190 0 30"  # the bands (OK / BACK, prices, titles)
+"175 0 0 255"   = "175 190 0 30"  # the bar above the bottom band
+
+# The streaks at the top and bottom: band into highlight.
+["*".FRAME_LINES]
+VertexColour = ["TOPLEFT 50 190 0 30", "TOPRIGHT 170 255 200 60", "BOTLEFT 50 190 0 30", "BOTRIGHT 170 255 200 60"]
+
+["*".FRAME_LINESTOP]
+VertexColour = ["TOPLEFT 0 190 0 30", "TOPRIGHT 200 255 200 60", "BOTLEFT 0 190 0 30", "BOTRIGHT 200 255 200 60"]

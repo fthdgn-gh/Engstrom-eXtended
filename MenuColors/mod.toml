@@ -1,0 +1,19 @@
+# Menu Colors: the menus in another palette, picked on the MODS screen.
+# Each palette is options/palette/<id>/ (tools/make_menu_colors.py): its
+# config/ui.toml and its highlight bar, laid over this mod.
+id          = "ex-menu-colors"
+name        = "Menu Colors"
+version     = "0.2.0"
+author      = "The Engstrom contributors"
+description = "The menus in a palette of your choice."
+engstrom    = "0.2.1"
+
+[[option]]
+id      = "palette"
+name    = "Palette"
+choices = [
+    { id = "neon",    name = "Neon" },
+    { id = "ice",     name = "Ice" },
+    { id = "crimson", name = "Crimson" },
+    { id = "sunset",  name = "Sunset" },
+]

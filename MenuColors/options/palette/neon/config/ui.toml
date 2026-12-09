@@ -1,0 +1,14 @@
+# Menu Colors, Neon: written by tools/make_menu_colors.py (edit there).
+# Colours ARGB, 0-255, as the game's window files write them.
+
+[recolour]
+"255 0 180 255" = "255 255 0 200"  # the highlighted row's text
+"255 0 0 255"   = "255 0 200 90"  # the bands (OK / BACK, prices, titles)
+"175 0 0 255"   = "175 0 200 90"  # the bar above the bottom band
+
+# The streaks at the top and bottom: band into highlight.
+["*".FRAME_LINES]
+VertexColour = ["TOPLEFT 50 0 200 90", "TOPRIGHT 170 255 0 200", "BOTLEFT 50 0 200 90", "BOTRIGHT 170 255 0 200"]
+
+["*".FRAME_LINESTOP]
+VertexColour = ["TOPLEFT 0 0 200 90", "TOPRIGHT 200 255 0 200", "BOTLEFT 0 0 200 90", "BOTRIGHT 200 255 0 200"]
