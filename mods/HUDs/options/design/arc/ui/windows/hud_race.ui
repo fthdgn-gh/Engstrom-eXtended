@@ -62,7 +62,7 @@
 		 Caption 000000
 		 Font saira-extrabold@10 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText LAP1 0.0792 0.1481 0.0146 0.0333
@@ -84,6 +84,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@20 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText BESTLABEL 0.7604 0.1148 0.1250 0.0370
@@ -99,6 +100,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@10 255 185 192 204
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginBox RESPECT_ICON 0.8438 0.1778 0.0333 0.0593
@@ -121,7 +123,7 @@
 		 Caption 000002
 		 Font saira-extrabold@8 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox MAPPANEL 0.0417 0.6778 0.1562 0.2778
@@ -169,6 +171,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@42.7 255 255 255 255
 		 Align Centre
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.3750 0.7889 0.2500 0.0333

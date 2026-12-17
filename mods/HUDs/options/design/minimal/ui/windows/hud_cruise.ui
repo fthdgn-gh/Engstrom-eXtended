@@ -37,7 +37,7 @@
 		 Caption 000000
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText SCORE 0.4076 0.0370 0.0833 0.0741
@@ -45,6 +45,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText COMBO 0.4951 0.0370 0.0458 0.0741
@@ -52,6 +53,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13.3 255 185 192 204
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText TIME1 0.5633 0.0370 0.1000 0.0741
@@ -59,6 +61,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Left
+		 HudColour bright
 	EndText
 
 	BeginText LR_LAPTIME1 0.3958 0.1148 0.1000 0.0333
@@ -74,6 +77,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@9.3 255 185 192 204
 		 Align Left
+		 HudColour bright
 	EndText
 
 	BeginBox RESPECT_ICON 0.8854 0.0407 0.0292 0.0519
@@ -96,7 +100,7 @@
 		 Caption 000002
 		 Font saira-extrabold@7 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox CARD_POINTS 0.0375 0.0370 0.1458 0.0889
@@ -119,6 +123,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginBox BONUSPANEL 0.0375 0.7963 0.2292 0.1037
@@ -141,7 +146,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@14.7 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginMenu MENU 0.2375 0.1667 0.5271 0.3278
@@ -159,13 +164,14 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@40 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText GEAR1 0.5625 0.7815 0.0417 0.0519
 		 Colour 0 0 0 0
 		 Font saira-extrabold@17.3 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.5625 0.8370 0.0625 0.0296

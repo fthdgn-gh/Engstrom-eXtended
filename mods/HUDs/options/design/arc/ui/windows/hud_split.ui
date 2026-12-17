@@ -23,7 +23,7 @@
 		 Caption 000000
 		 Font saira-extrabold@6.5 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText LAP1 0.0515 0.0963 0.0095 0.0217
@@ -42,6 +42,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginBox CLUSTERDISC 0.4323 0.2231 0.1354 0.2407
@@ -63,6 +64,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@27.8 255 255 255 255
 		 Align Centre
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.4188 0.3628 0.1625 0.0217
@@ -149,7 +151,7 @@
 		 Caption 000000
 		 Font saira-extrabold@6.5 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -169,6 +171,8 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@13 255 255 255 255
 		 Align Right
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginBox CLUSTERDISC_P2 0.4323 0.7231 0.1354 0.2407
@@ -191,6 +195,8 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@27.8 255 255 255 255
 		 Align Centre
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginText MPH2 0.4188 0.8628 0.1625 0.0217
@@ -271,7 +277,7 @@
 		 Caption 000003
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox WINNERBOX2 0.0000 1.2500 1.0000 0.4963
@@ -284,7 +290,7 @@
 		 Caption 000004
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 

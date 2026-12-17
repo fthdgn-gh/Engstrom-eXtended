@@ -54,7 +54,7 @@
 		 Caption 000000
 		 Font saira-extrabold@9.3 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText SCORE 0.1021 0.0481 0.0938 0.0852
@@ -62,6 +62,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@20 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText COMBO 0.2000 0.0556 0.0521 0.0852
@@ -69,6 +70,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@11.3 255 185 192 204
 		 Align Left
+		 HudColour bright
 	EndText
 
 	BeginText POINTS 0.2521 0.0556 0.0625 0.0852
@@ -76,6 +78,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@11.3 255 185 192 204
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText SPEED1 0.3958 0.0481 0.0958 0.0852
@@ -83,6 +86,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@24 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.4958 0.0519 0.0417 0.0852
@@ -136,6 +140,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@16 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText LR_LAPTIME1 0.8458 0.0519 0.0417 0.0852
@@ -151,6 +156,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@10 255 185 192 204
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginBox RESPECT_ICON 0.8646 0.1593 0.0312 0.0556
@@ -173,7 +179,7 @@
 		 Caption 000002
 		 Font saira-extrabold@7.5 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox BONUSPANEL 0.0375 0.7963 0.2500 0.1037
@@ -196,7 +202,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@14.7 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginMenu MENU 0.2375 0.1667 0.5271 0.3278

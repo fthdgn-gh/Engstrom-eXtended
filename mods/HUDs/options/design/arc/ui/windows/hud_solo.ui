@@ -62,7 +62,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@26.7 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText TIME1 0.7604 0.0519 0.1979 0.0630
@@ -70,6 +70,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@20 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText LR_LAPTIME1 0.7604 0.1148 0.1250 0.0370
@@ -85,6 +86,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@10 255 185 192 204
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginBox RESPECT_ICON 0.8438 0.1778 0.0333 0.0593
@@ -107,7 +109,7 @@
 		 Caption 000003
 		 Font saira-extrabold@8 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox MAPPANEL 0.0417 0.6778 0.1562 0.2778
@@ -155,6 +157,7 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@42.7 255 255 255 255
 		 Align Centre
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.3750 0.7889 0.2500 0.0333

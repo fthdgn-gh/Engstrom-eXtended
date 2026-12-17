@@ -17,7 +17,7 @@
 		 Caption 000000
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText POS1 0.4062 0.0241 0.0108 0.0481
@@ -41,7 +41,7 @@
 		 Caption 000001
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText LAP1 0.4939 0.0241 0.0095 0.0481
@@ -64,19 +64,21 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Left
+		 HudColour bright
 	EndText
 
 	BeginText SPEED1 0.4188 0.3531 0.1165 0.0722
 		 Colour 0 0 0 0
 		 Font saira-extrabold@26 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText GEAR1 0.5406 0.3580 0.0271 0.0337
 		 Colour 0 0 0 0
 		 Font saira-extrabold@11.2 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.5406 0.3941 0.0406 0.0193
@@ -153,7 +155,7 @@
 		 Caption 000000
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -178,7 +180,7 @@
 		 Caption 000001
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -202,19 +204,23 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Left
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginText SPEED2 0.4188 0.8531 0.1165 0.0722
 		 Colour 0 0 0 0
 		 Font saira-extrabold@26 255 255 255 255
 		 Align Right
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginText GEAR2 0.5406 0.8580 0.0271 0.0337
 		 Colour 0 0 0 0
 		 Font saira-extrabold@11.2 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -292,7 +298,7 @@
 		 Caption 000004
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox WINNERBOX2 0.0000 1.2500 1.0000 0.4963
@@ -305,7 +311,7 @@
 		 Caption 000005
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 

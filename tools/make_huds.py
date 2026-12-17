@@ -612,7 +612,32 @@ def strip(mode):
     return win
 
 
-DESIGNS = {"juiced": juiced, "arc": arc, "minimal": minimal, "strip": strip}
+# The readouts the race gives the HUD's text colour itself (RaceHud::open).
+READOUTS = {"SPEED1", "GEAR1", "TIME1", "LR_TIME1", "BEST", "SCORE", "POINTS", "COMBO", "REGIONMESSAGE", "TOPSCORE",
+            "SPEEDCHALLENGE"}
+
+
+def readable(make):
+    """`make` with its coloured texts in the lighter of the HUD's two colours:
+    seven of the garage's eleven HUD colours have black text, made for the
+    game's light panels and lost on these dark ones. The gear on its plate
+    (the panel's colour) keeps the text colour, as the game pairs them."""
+
+    def made(mode):
+        win = make(mode)
+        plate = any(e[1] == "GEARPLATE" for e in win.elements)
+        for kind, id_, _box, _touch, props in win.elements:
+            if kind != "Text" or (id_ == "GEAR1" and plate):
+                continue
+            if id_ in READOUTS or props.get("HudColour") == "text":
+                props["HudColour"] = "bright"
+        return win
+
+    return made
+
+
+DESIGNS = {id_: readable(make) for id_, make in
+           {"juiced": juiced, "arc": arc, "minimal": minimal, "strip": strip}.items()}
 
 
 # --- Split screen ------------------------------------------------------------
@@ -678,7 +703,7 @@ def split_window(design, middle=200):
     for seat, y in ((1, 135), (2, 370)):
         win.add("Box", "WINNERBOX%d" % seat, (0, 675, 960, 268), None, InactivePos="0.000 0.000", Colour="150 8 12 22")
         win.add("Text", "WINNER%d" % seat, (192, y, 576, 54), None, Colour="0 0 0 0", Caption=win.caption("WINNER"),
-                Font=font(HEAVY, 48), Align="Centre", HudColour="text", **({"HudSeat": "2"} if seat == 2 else {}))
+                Font=font(HEAVY, 48), Align="Centre", HudColour="bright", **({"HudSeat": "2"} if seat == 2 else {}))
     return win
 
 

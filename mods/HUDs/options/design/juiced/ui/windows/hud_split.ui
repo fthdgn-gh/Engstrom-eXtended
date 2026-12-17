@@ -11,7 +11,7 @@
 		 Caption 000000
 		 Font saira-extrabold@5.6 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox LAPPANEL 0.0217 0.0443 0.0921 0.0501
@@ -44,7 +44,7 @@
 		 Caption 000001
 		 Font saira-extrabold@5.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox POSPANEL 0.8862 0.0443 0.0921 0.0501
@@ -102,6 +102,7 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@7.7 255 255 255 255
 		 Align Left
+		 HudColour bright
 	EndText
 
 	BeginBox DIALGLOW 0.8711 0.2881 0.1148 0.2041
@@ -136,19 +137,21 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@10.4 255 255 255 255
 		 Align Centre
+		 HudColour bright
 	EndText
 
 	BeginText SPEED1 0.8787 0.3748 0.0638 0.0443
 		 Colour 0 0 0 0
 		 Font saira-extrabold@13.9 255 255 255 255
 		 Align Right
+		 HudColour bright
 	EndText
 
 	BeginText MPH1 0.9444 0.3844 0.0325 0.0289
 		 Colour 0 0 0 0
 		 Font saira-extrabold@5.2 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox TURBO1 0.9086 0.4292 0.0399 0.0048
@@ -211,7 +214,7 @@
 		 Caption 000000
 		 Font saira-extrabold@5.6 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -246,7 +249,7 @@
 		 Caption 000001
 		 Font saira-extrabold@5.6 255 255 255 255
 		 Align Right
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -307,6 +310,8 @@
 		 Colour 0 0 0 0
 		 Font saira-bold@7.7 255 255 255 255
 		 Align Left
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginBox DIALGLOW_P2 0.8711 0.7881 0.1148 0.2041
@@ -344,19 +349,23 @@
 		 Colour 0 0 0 0
 		 Font saira-extrabold@10.4 255 255 255 255
 		 Align Centre
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginText SPEED2 0.8787 0.8748 0.0638 0.0443
 		 Colour 0 0 0 0
 		 Font saira-extrabold@13.9 255 255 255 255
 		 Align Right
+		 HudColour bright
+		 HudSeat 2
 	EndText
 
 	BeginText MPH2 0.9444 0.8844 0.0325 0.0289
 		 Colour 0 0 0 0
 		 Font saira-extrabold@5.2 255 255 255 255
 		 Align Left
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
@@ -425,7 +434,7 @@
 		 Caption 000007
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 	EndText
 
 	BeginBox WINNERBOX2 0.0000 1.2500 1.0000 0.4963
@@ -438,7 +447,7 @@
 		 Caption 000008
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
-		 HudColour text
+		 HudColour bright
 		 HudSeat 2
 	EndText
 
