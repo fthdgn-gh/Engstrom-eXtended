@@ -1,0 +1,20 @@
+# HUDs: the race HUD in a design of your choice, sharp on any screen, each
+# with a touch form that keeps clear of the touch keys. Each design is
+# options/design/<id>/ (tools/make_huds.py), laid over this mod's fonts and
+# pictures.
+id          = "ex-huds"
+name        = "HUDs"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "The race HUD in a design of your choice: Juiced (the game's own, redrawn), Arc, Minimal or Dash Strip."
+engstrom    = "0.2.1"
+
+[[option]]
+id      = "design"
+name    = "Design"
+choices = [
+    { id = "juiced",  name = "Juiced" },
+    { id = "arc",     name = "Arc" },
+    { id = "minimal", name = "Minimal" },
+    { id = "strip",   name = "Dash Strip" },
+]
