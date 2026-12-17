@@ -187,7 +187,7 @@ def juiced():
     """Loyal: the game's own pieces in its places, drawn sharp."""
     win = Window()
     common(win)
-    lap_d, pos_d, times_d = (230, -16), (-230, -16), (230, -16)
+    lap_d, pos_d = (230, -16), (-230, -16)
     skew = panel("exhud_skew_panel", 340, 104, radius=0.08, skew=0.25)
     skew_frame = panel("exhud_skew_frame", 340, 104, radius=0.08, skew=0.25, outline=0.04)
     row = panel("exhud_skew_row", 400, 72, radius=0.06, skew=0.25)
@@ -228,7 +228,10 @@ def juiced():
             ("Box", frame_id, (40, y + 17, 200, 36), dict(Colour="255 255 255 255", Texture=row_frame, UVs="0.00 1.00 0.00 1.00", HudColour="panel")),
             ("Text", id_, (58, y + 17, 176, 36), dict(Colour="0 0 0 0", Font=font(BOLD, 22), Align="Left")),
         ]
-    group(times_d, items)
+    # On touch the times shrink to 60 % under the LAP box (their letters too).
+    times, times_t = (40, 110, 200, 170), (270, 92, 120, 102)
+    for kind, id_, b, props in items:
+        win.add(kind, id_, b, scaled(b, times, times_t), **props)
 
     # The map: a dark disc, its glow and its ring in the HUD's colour.
     m, mt = (40, 356, 150, 150), (305, 394, 130, 130)
@@ -237,7 +240,7 @@ def juiced():
     race_map(win, m, mt, [
         ("Box", "MAPGLOW", glow_box, scaled(glow_box, m, mt), dict(Colour="140 255 255 255", Texture=g, UVs="0.00 1.00 0.00 1.00", HudColour="panel 140")),
         ("Box", "MAPDISC", m, mt, dict(Colour="190 8 12 22", Texture=d, UVs="0.00 1.00 0.00 1.00")),
-    ])
+    ], inset=0.02)
     win.add("Box", "MAPRING", m, mt, Colour="255 255 255 255", Texture=r, UVs="0.00 1.00 0.00 1.00", HudColour="panel")
 
     # The dial: revs round the edge (red past 85 %), gear, speed, nitrous.
@@ -388,7 +391,7 @@ def strip():
     m, mt = (36, 380, 130, 130), (820, 132, 116, 116)
     race_map(win, m, mt, [
         ("Box", "MAPDISC", m, mt, dict(Colour="153 8 12 22", Texture=disc("exhud_disc"), UVs="0.00 1.00 0.00 1.00")),
-    ], inset=0.1)
+    ], inset=0.02)
     win.add("Box", "MAPRING", m, mt, Colour="77 255 255 255", Texture=ring("exhud_ring", thickness=0.018), UVs="0.00 1.00 0.00 1.00")
     return win
 

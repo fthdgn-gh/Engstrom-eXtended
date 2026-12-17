@@ -182,8 +182,8 @@
 		 UVs 0.00 1.00 0.00 1.00
 	EndBox
 
-	Begin3d MAP3D 0.0510 0.7278 0.1083 0.1926
-		 TouchPlace 0.8663 0.2659 0.0967 0.1719
+	Begin3d MAP3D 0.0402 0.7085 0.1300 0.2311
+		 TouchPlace 0.8566 0.2487 0.1160 0.2062
 		 Colour 0 0 0 0
 		 MoveMode MODEL_AUTO
 		 CameraPosition 0.00 2000.00 0.00

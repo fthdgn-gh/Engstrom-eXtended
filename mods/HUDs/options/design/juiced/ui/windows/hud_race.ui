@@ -126,7 +126,7 @@
 	EndText
 
 	BeginText TIMELABEL0 0.0458 0.2037 0.2042 0.0352
-		 TouchPlace 0.2854 0.1741 0.2042 0.0352
+		 TouchPlace 0.2838 0.1704 0.1225 0.0211
 		 Colour 0 0 0 0
 		 Caption 000002
 		 Font saira-extrabold@10 255 205 210 220
@@ -134,14 +134,14 @@
 	EndText
 
 	BeginBox TIMEPANEL0 0.0417 0.2389 0.2083 0.0667
-		 TouchPlace 0.2812 0.2093 0.2083 0.0667
+		 TouchPlace 0.2812 0.1915 0.1250 0.0400
 		 Colour 170 8 12 22
 		 Texture exhud_skew_row
 		 UVs 0.00 1.00 0.00 1.00
 	EndBox
 
 	BeginBox TIMEFRAME0 0.0417 0.2389 0.2083 0.0667
-		 TouchPlace 0.2812 0.2093 0.2083 0.0667
+		 TouchPlace 0.2812 0.1915 0.1250 0.0400
 		 Colour 255 255 255 255
 		 Texture exhud_skew_row_frame
 		 UVs 0.00 1.00 0.00 1.00
@@ -149,14 +149,14 @@
 	EndBox
 
 	BeginText TIME1 0.0604 0.2389 0.1833 0.0667
-		 TouchPlace 0.3000 0.2093 0.1833 0.0667
+		 TouchPlace 0.2925 0.1915 0.1100 0.0400
 		 Colour 0 0 0 0
 		 Font saira-bold@14.7 255 255 255 255
 		 Align Left
 	EndText
 
 	BeginText TIMELABEL1 0.0458 0.3093 0.2042 0.0352
-		 TouchPlace 0.2854 0.2796 0.2042 0.0352
+		 TouchPlace 0.2838 0.2337 0.1225 0.0211
 		 Colour 0 0 0 0
 		 Caption 000003
 		 Font saira-extrabold@10 255 205 210 220
@@ -164,14 +164,14 @@
 	EndText
 
 	BeginBox TIMEPANEL1 0.0417 0.3444 0.2083 0.0667
-		 TouchPlace 0.2812 0.3148 0.2083 0.0667
+		 TouchPlace 0.2812 0.2548 0.1250 0.0400
 		 Colour 170 8 12 22
 		 Texture exhud_skew_row
 		 UVs 0.00 1.00 0.00 1.00
 	EndBox
 
 	BeginBox TIMEFRAME1 0.0417 0.3444 0.2083 0.0667
-		 TouchPlace 0.2812 0.3148 0.2083 0.0667
+		 TouchPlace 0.2812 0.2548 0.1250 0.0400
 		 Colour 255 255 255 255
 		 Texture exhud_skew_row_frame
 		 UVs 0.00 1.00 0.00 1.00
@@ -179,14 +179,14 @@
 	EndBox
 
 	BeginText BEST 0.0604 0.3444 0.1833 0.0667
-		 TouchPlace 0.3000 0.3148 0.1833 0.0667
+		 TouchPlace 0.2925 0.2548 0.1100 0.0400
 		 Colour 0 0 0 0
 		 Font saira-bold@14.7 255 255 255 255
 		 Align Left
 	EndText
 
 	BeginText LR_LAPTIME1 0.0458 0.4148 0.2042 0.0352
-		 TouchPlace 0.2854 0.3852 0.2042 0.0352
+		 TouchPlace 0.2838 0.2970 0.1225 0.0211
 		 Colour 0 0 0 0
 		 Caption 000004
 		 Font saira-extrabold@10 255 205 210 220
@@ -194,14 +194,14 @@
 	EndText
 
 	BeginBox LR_LAPTIME1 0.0417 0.4500 0.2083 0.0667
-		 TouchPlace 0.2812 0.4204 0.2083 0.0667
+		 TouchPlace 0.2812 0.3181 0.1250 0.0400
 		 Colour 170 8 12 22
 		 Texture exhud_skew_row
 		 UVs 0.00 1.00 0.00 1.00
 	EndBox
 
 	BeginBox DIGITAL_BG_RECORD1 0.0417 0.4500 0.2083 0.0667
-		 TouchPlace 0.2812 0.4204 0.2083 0.0667
+		 TouchPlace 0.2812 0.3181 0.1250 0.0400
 		 Colour 255 255 255 255
 		 Texture exhud_skew_row_frame
 		 UVs 0.00 1.00 0.00 1.00
@@ -209,7 +209,7 @@
 	EndBox
 
 	BeginText LR_TIME1 0.0604 0.4500 0.1833 0.0667
-		 TouchPlace 0.3000 0.4204 0.1833 0.0667
+		 TouchPlace 0.2925 0.3181 0.1100 0.0400
 		 Colour 0 0 0 0
 		 Font saira-bold@14.7 255 255 255 255
 		 Align Left
@@ -230,8 +230,8 @@
 		 UVs 0.00 1.00 0.00 1.00
 	EndBox
 
-	Begin3d MAP3D 0.0542 0.6815 0.1313 0.2333
-		 TouchPlace 0.3285 0.7489 0.1138 0.2022
+	Begin3d MAP3D 0.0448 0.6648 0.1500 0.2667
+		 TouchPlace 0.3204 0.7344 0.1300 0.2311
 		 Colour 0 0 0 0
 		 MoveMode MODEL_AUTO
 		 CameraPosition 0.00 2000.00 0.00
