@@ -1,5 +1,32 @@
+0|Kaydetmeden devam etmek istiyor musun? Otomatik kaydetme kapanacak.
+1|Otomatik kaydetme kapalı. Bir sonraki kayıttan sonra açılacak.
+3|Lütfen bekle...
+8|Şu tekrarı silmek istediğinden emin misin: 
+9| Son kayıttan sonraki ilerleme kaybolacak.
+15|Rekorlar yüklenemiyor!
+16|İlerlemeni kaydedemeyeceksin.
+28|Aynı adda başka bir sürücü zaten var. Üzerine yazılsın mı?
 32|Yükleme başarılı!
 33|Kaydetme başarılı!
+39|Yükleme başarısız! Kayıt bozuk.
+40|Kaydetme başarısız! Çok fazla kayıt var.
+41|Şu sürücüyü silmek istediğinden emin misin: 
+48|Disk kontrol ediliyor...
+53|Diskte bu oyuna ait kayıt yok
+55|Sürücü zaten var. Üzerine yazılsın mı?
+59|Yükleme başarılı
+60|Kaydetme başarılı
+63|Veriler yüklenemiyor!
+64|Veriler kaydedilemiyor!
+65|Disk hatası.
+66|Kayıt yüklenemiyor. 
+67|Veriler kaydedilemiyor! Çok fazla kayıt var.
+68|Şu sürücüyü silmek istediğinden emin misin: 
+70|Sürücü silinemedi. Yeniden dene.
+71|Siliniyor...
+75|Disk kontrol ediliyor...
+79|Diskte yeterli yer yok!
+80|Diskte bu oyuna ait kayıt yok
 82|Sürücü zaten var. Önceki sürücünün üzerine yazılsın mı?
 83|Veriler yükleniyor...
 84|Veriler kaydediliyor...
@@ -8,4 +35,19 @@
 90|Yükleme başarısız! Veri okuma hatası.
 91|Kaydetme başarısız! Veri yazma hatası
 93|Yükleme başarısız! Kayıt bozuk
+94|Kaydetme başarısız! Çok fazla kayıt var.
 95|Şu sürücüyü silmek istediğinden emin misin: 
+97|Sürücü silinemedi.
+98|Siliniyor...
+107|Ağ durumu bu oyunu etkileyebilir. Yine de devam edilsin mi?
+112|UYGUN MAÇ
+113|HIZLI MAÇ
+114|Yeni hesap
+115|Girdiğin kod yanlış.
+116|Oturum açılmadı
+118|Oturum açılamadı
+119|Oturum açıldı
+121|Hesabınla başka biri giriş yaptığı için GameSpy bağlantın kesildi.
+123|Bu oyun artık mevcut değil.
+124|Oyun bulunamadı. Yeni bir tane oluşturulsun mu?
+125|Ağ bağlantısı koptu. Yeniden dene.

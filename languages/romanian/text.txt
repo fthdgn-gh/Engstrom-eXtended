@@ -1,18 +1,26 @@
+0|IEȘI DIN DEMO
+1|IEȘI DIN CARIERĂ
 2|FRÂNĂ
 3|ACCELERAȚIE
 4|FRÂNĂ DE MÂNĂ
 5|TREAPTĂ SUPERIOARĂ
 6|TREAPTĂ INFERIOARĂ / MARȘARIER
 7|TREAPTĂ INFERIOARĂ
+8|TREAPTĂ SUS / JOS
 9|NITRO
 10|SCHIMBĂ CAMERA
 11|RESETEAZĂ MAȘINA
 12|PAUZĂ
 13|DIRECȚIE
+14|PRIVEȘTE (ST./DR./SPATE)
+15|ACCELERAȚIE / FRÂNĂ
 16|VEDERE ÎN SPATE
 17|MARȘARIER
+18|PRIVEȘTE STÂNGA
+19|PRIVEȘTE DREAPTA
 21|COMENZI
 22|APASĂ START
+23|Apasă butonul START
 24|APASĂ ENTER
 29|START
 30|CEL MAI BUN TUR NOU
@@ -33,7 +41,16 @@
 45|VITEZĂ ATINSĂ
 46|ATINGE VITEZA ȚINTĂ
 47|MERGI MAI REPEDE
+48|GAZDĂ
+49|Gazda a părăsit jocul
+50|Gazda pregătește cursa. Așteaptă...
+51| a ieșit
+52| a intrat
+53| (PAUZĂ)
 54|Se așteaptă jucătorii...
+55|Spectator 
+56| a câștigat cursa
+57| este pe locul 1
 58|alege locația
 59|alege traseul
 60|alege numărul de ture
@@ -49,6 +66,11 @@
 70|NOAPTE
 71|SENIN
 72|UMED
+73|Atenție! - La sprint doar cutie manuală.
+74|Termină 1 tur în timpul țintă fără accident.
+75|Termină 1 tur stând mereu peste viteza țintă. Ai 10 secunde ca să o atingi.
+76|Termină 1 tur în timpul țintă.
+77|Fă figuri spectaculoase pentru puncte. Încearcă o ÎNTOARCERE BOOTLEG, o rotire 360 sau un DONUT. Vezi tutorialele video showoff.
 78|SCHIMBARE PERFECTĂ
 79|SCHIMBARE PREA DEVREME
 80|SCHIMBARE PREA TÂRZIE
@@ -60,8 +82,27 @@
 86|EȘTI SIGUR?
 87|NITRO PUȚIN
 88|NITRO GOL
+89|IEȘI DIN CURSĂ ȘI TERMINI ULTIMUL?
+90|IEȘI DIN CURSĂ ȘI PIERZI PARIUL?
+91|Alege anvelope noi
+92|Alege un turbo nou
+93|Alege un sistem nitro nou
+94|Alege o suspensie nouă
+95|Alege frâne noi
+96|NICIUNUL DISPONIBIL
+97|START TEST PE DINAMOMETRU
+98|INIȚIALIZARE
+99|ANALIZĂ
+100|TEST ÎNCHEIAT
+101|IEȘI DIN DINAMOMETRU
+102|STANDARD
+103|Ai deja această modificare
+104|Pe mașini
 105|DA
 106|NU
+107|VERIFICĂ MAȘINA
+108|Echipa jucătorului
+117|ECHIPA JUCĂTORULUI
 126|TRASEU
 127|Inversat
 128|IANUARIE
@@ -76,27 +117,634 @@
 137|OCTOMBRIE
 138|NOIEMBRIE
 139|DECEMBRIE
+140|Provocarea echipei
+141|Pe mașini
+142|Showoff
+143|Din punct în punct
+144|Circuit
+145|Sprint
+146|Mixt
+147|PROVOCAREA ECHIPEI
+148|PE MAȘINI
+149|SHOWOFF
+150|DIN PUNCT ÎN PUNCT
+151|CIRCUIT
+152|SPRINT
+153|MIXT
+154|Pct
+155|BANI
+156|Următorul eveniment
+157|Niciun eveniment următor
+158|Zile
+159|Sari la următorul eveniment
+160|Mergi la eveniment
+161|OK
+162|alege cursa
+163|părăsește evenimentul
+164|Niciunul
+165|Gratis
+166|COTE
+167|Jucător
+168|Jucător 2
+169|Echipa mea
+170|Pilot
+171|CÂȘTIG TOTAL
+172|Respect
+173|Respect minim
 174|Ture
 175|TURE
 176|Scor
 177|Timp
 178|Viteză
 179|NORMAL
+180|Carieră liberă
+181|TIP
+182|PREMIU
+183|La egalitate
 184|Niciunul
+185|Regiune
+186|Marcă
+187|Model
+188|Niciunul
+189|Japonia
+190|SUA
+191|Europa
+192|Australia
+193|Niciunul
 211|NICIUNUL
+264|Fraier
+265|Tare
+266|Băiat
+267|Erou
+268|Zeul străzii
+269| îți dau dreptul să PARTICIPI la evenimente
+270| îți dau dreptul să CONCUREZI la evenimente
+271| îți dau dreptul la curse PE MAȘINI
+272| îți dau dreptul să ORGANIZEZI evenimente
+273| îți retrag dreptul să PARTICIPI
+274| îți retrag dreptul să CONCUREZI
+275| îți retrag dreptul la curse PE MAȘINI
+276| îți retrag dreptul să ORGANIZEZI
+277| îți adoră colecția de mașini.
+278| cred că mașina ta e super.
+279| sunt impresionați de echipa ta.
+281| îți respectă cursele pe circuit.
+282| cred că sprinturile tale sunt super.
+283| sunt foarte impresionați de pariurile tale.
+284| îți apreciază figurile.
+285| le plac cursele pe mașini.
+286| se bucură de evenimentele tale.
+287| îți disprețuiesc colecția de mașini.
+288| cred că mașina ta e jalnică.
+289| nu sunt impresionați de echipa ta.
+290| urăsc daunele pe care le provoci.
+291| râd de cum conduci pe circuit.
+292| cred că sprinturile tale sunt slabe.
+293| nu au fost impresionați de pariurile tale.
+294| cred că figurile tale sunt slabe.
+295| nu le plac cursele tale pe mașini.
+296| nu se bucură de evenimentele tale.
+297|Colecție de mașini
+298|Cea mai bună mașină
+299|Performanța echipei
+301|Curse pe circuit
+302|Curse de sprint
+303|Pariuri
+304|Îndemânare showoff
+305|Curse pe mașini
+306|Evenimente tari
+307|: îndemânarea la volan a crescut.
+309|: concentrarea a crescut.
+310|: îndemânarea la volan a scăzut.
+312|: concentrarea a scăzut.
+313|ÎNCHEIE APELUL
+314|CONTACTE
+315|Primești pilotul în echipă?
+319|Intri în echipa mea?
+321|Provocare pentru gazdă?
+324|Cursă pe mașini?
+327|CURSĂ PE MAȘINI.
+328|Hai să o facem.
+329|Nici gând, omule.
+331|ACCEPTĂ O PROVOCARE.
+333|Bine.
+334|TREBUIE SĂ CUMPERI MAȘINA POTRIVITĂ PENTRU ACEASTĂ PROVOCARE.
+335|ȘTERGE MESAJUL
+336|MESAJ NOU
+337|Combo
+338|Terminat
+340|Viteză mare
+341|Viteză mare (spate)
+342|Donut stânga
+343|Donut dreapta
+344|Donut stânga (spate)
+345|Donut dreapta (spate)
+346|Întoarcere bootleg
+347|360 dreapta
+348|360 stânga
+349|180 dreapta
+350|180 stânga
+351|Bumerang
+352|Întoarcere J dreapta
+353|Întoarcere J stânga
+354|Drift
+355|Drift cu nitro
+356|Accident!
+357|Mega accident!
+358|Praf și pulbere!
+371|Plictisitor!!
+372|PROVOCARE TIMP PE TUR
+373|PROVOCARE TUR PERFECT
+374|PROVOCARE DE VITEZĂ
+375|PROVOCARE SHOWOFF
+376|BRAVO
+377|MAȘINĂ AVARIATĂ
+378|TIMP EXPIRAT
+379|EȘTI PREA LENT
+380|VITEZA ȚINTĂ NU A FOST ATINSĂ
+381|PROVOCARE ÎNCHEIATĂ
+382|PROVOCARE RATATĂ
+383|Zile rămase
+384|Trebuie să ai cel puțin
+385|Actual
+386|Înfrângeri mai puține de
+387|Bani mai mulți de
+388|Număr de mașini
+389|Ai mașina
+390|Câștiguri din pariuri peste
+391|Câștiguri din curse peste
+392|Victorii
+393|Curse la
+394|Mașini câștigate
+395|Mod arcade / personalizat deblocat
+396|Ai mai mulți bani
+397|Acum toți te respectă
+398|Acum ai toate mașinile
+399|Acum ai o echipă completă
+400|Mod test personaje activ
+401|Câștigi toate cursele activ
+402|Toate codurile aplicate
+403|Greu
+404|Moale
+405|Jucător lovit
+406|Sponsorizat
+407|Ai câștigat un prototip
+408|Suspensie
+409|Evacuare
+410|Nitro
+411|Turbo
+412|Jante
+413|Frâne
+414|Anvelope
+415|AUDIO
+416|Admisie
+417|Cutie
+418|Pe mașini
+419|Provocare
+420|Cursă pentru gazdă
+421|Prototip
+422|Renunță
+423|: MAȘINA
+424|MAȘINA TA
+425|PARIU CÂȘTIGAT
+426|PARIU PIERDUT
+427|MAȘINĂ CÂȘTIGATĂ
+428|MAȘINĂ PIERDUTĂ
+429|Modificare terminată
+430|Întreținere terminată
+431|Nu e nevoie de întreținere
+432|N/A
+433|Ieși din reluare?
+435|Salvezi reluarea?
+436|Salvare reușită.
+437| este impresionat de pariul tău mare.
+438| râde de pariul tău mic.
+439| este supărat că ai renunțat.
+440| a așteptat prea mult.
+441| se bucură că ai acceptat pariul.
+442| este impresionat de pariul tău mare.
+443| este impresionat de pariul tău mare.
+444| râde de pariul tău mic.
+445|Nou
+446|Ocupat
+447|Excelent
+448|Bun
+449|Slab
+450|colecție de mașini
+452|vinde mașina
+453|ÎNTREȚINE MAȘINA
+454|EXAMINEAZĂ MAȘINA
+455|VINDE MAȘINA
+456|Pagina
+457|Mașină vândută
+458|Mașină cumpărată
+459|CUMPĂRĂ
+460|Cumperi mașina cu
+461|Vinzi mașina cu
+462|Repari mașina cu
+463|Vinde
+464|Scăzut
+465|Mediu
+466|Ridicat
+467|Niciunul
+468|Ușor
+469|Moderat
+470|Grav
+471|este acum în contactele telefonului tău.
+472|NUMELE NOULUI PILOT
+473|NUMELE NOII ECHIPE
+474|Reparații terminate
+475|Mașina este avariată
+476|Niciunul
+477|Nu poți organiza - respect insuficient în această zonă
+478|Nu poți organiza - bani insuficienți
+479|Nu poți organiza - îți trebuie cel puțin o cursă
+480|Nu poți organiza - trebuie să vină cel puțin 2 echipe
+481|Participare
+482|Taxă de intrare
+483|Eveniment special: 
+485|Nelimitat
+486|Sigur vrei să-l concediezi pe
+487|, am o mașină superbă, dacă te interesează.
+488|, am niște mașini tari de vânzare. Vino să vezi.
+489|, ai nevoie de mai multă putere? Vino să vezi ultimele mașini.
+490|, azi am niște mașini grozave. Aruncă o privire.
+492|SOLO
+493|CURSĂ PE ECHIPE 2,2,2
+494|CURSĂ PE ECHIPE 3 LA 3
+495|TIMP PE TUR
+496|TUR PERFECT
+497|VITEZĂ
+498|SOLO
+499|SHOWOFF
+500|CURSĂ
+501|SPRINT
+502|DIN PUNCT ÎN PUNCT
+503|PE MAȘINI
+504|REDARE
+505|DERULARE RAPIDĂ
+506|RELANTI
+507|PAUZĂ
+514|Cablul de rețea nu este conectat. Verifică cablurile și încearcă din nou.
+516|Eroare la conectarea la furnizor. Verifică configurația rețelei.
+520|Progresul nesalvat se va pierde dacă mergi mai departe. Continui?
+522|Conectare la rețea...
+523|Conectat la rețea.
+527|Autentificare reușită, așteaptă...
+528|MĂREȘTE PARIUL
+529|SCADE PARIUL
+530|ACCEPTĂ PARIUL
+531|REFUZĂ PARIUL
+532|PRIVIRE GENERALĂ
+533|RESPECT ÎN CREȘTERE
+534|RESPECT ÎN SCĂDERE
+535|PRIVILEGIU CÂȘTIGAT
+536|PRIVILEGIU PIERDUT
+537|PIESĂ PROTOTIP CÂȘTIGATĂ
+538|PROVOCAREA ECHIPEI CÂȘTIGATĂ
+539|RESPECT MINIM +50
+540|ÎNDEMÂNAREA PILOTULUI A CRESCUT
+541|ÎNDEMÂNAREA PILOTULUI A SCĂZUT
+542|Deblocat
+543|Auto-mod deblocat pentru 
+544|Pistă deblocată: 
+545|Serie de mașini deblocată: 
+546|Trasee noi deblocate
+547|NIVELUL 1
+548|NIVELUL 2
+549|NIVELUL 3
+550|PROTOTIP
+551|CREEAZĂ PILOT NOU
 552|GATA
+553|Nota de reparații pentru mașina lui T.K. 
+554|MANȘĂ
+555|clasament sprint
+557|TIMP PE TUR
+559|MAȘINĂ
+560|PISTĂ
+561|TRASEU
+562|CARTIER
+563|LOC MONDIAL
+564|VICTORII
+565|ÎNFRÂNGERI
+566|DECONECTĂRI
+567|ECHIPĂ
+568|SCOR
+569|BANI
+570|VALOARE
+571|VITEZĂ
+572|DAUNE/CURSĂ
+573|COST REPARAȚII
+574|VITEZĂ MAXIMĂ
 575|Niciunul
+586|Traseul 1
+587|Traseul 2
+588|Traseul 3
+589|Traseul 4
+590|Traseul 1 (I)
+591|Traseul 2 (I)
+592|Traseul 3 (I)
+593|Traseul 4 (I)
+595|Circuit
+596|Sprint
+597|Showoff
+598|Din punct în punct
+599|Showoff
+600|Sprint
+601|Din punct în punct
+602|Eroare la preluarea statisticilor. Încearcă mai târziu.
+603|Încerci să sari peste un eveniment special din calendar.
+612|Oricare
+613|AN
+614|Părăsești evenimentul și pierzi respect?
+615|ATENȚIE - Pierzi dreptul de a organiza
+616|ATENȚIE - Pierzi dreptul la curse pe mașini
+617|ATENȚIE - Pierzi dreptul de a concura
+618|ATENȚIE - Pierzi dreptul de a participa
+619|Pierderea dreptului de a organiza
+620|Pierderea dreptului la curse pe mașini
+621|Pierderea dreptului de a concura
+622|Pierderea dreptului de a participa
+627|CALENDARUL EVENIMENTELOR:   Folosește calendarul ca să vezi evenimentele și să intri la curse.
+628|GARAJ:    Întreține, cumpără sau vinde mașini de aici.
+629|NIVEL DE RESPECT:   Vezi ce cred celelalte echipe despre tine și află informații importante despre ele.
+630|ECRANUL ECHIPEI:   Studiază statisticile coechipierilor. Concediază-i dacă nu ești mulțumit.
+631|TELEFON MOBIL:   Sună-ți contactele. Provoacă alte echipe sau invită un lider la o cursă pe mașini!
+632|ECRANUL GRILEI:   Examinează celelalte mașini și piloții din cursă, BHP-ul și statisticile lor. Dacă ai destui bani, poți și paria, alegând o mașină de pe grilă.
+633|SELECTARE MAȘINI:   Alege mașinile pentru cursă și dă-le piloților din echipă. Alege din nou mașina ca să o scoți. Tot aici poți inspecta și întreține mașinile înainte de cursă.
+634|SELECTARE PILOȚI:   Alege piloții pentru această cursă. Alege-i din nou ca să îi scoți.
+635|ORGANIZEAZĂ EVENIMENTE:   Ai acum drept de gazdă la una dintre echipe. Alege o zi liberă din calendar ca să-ți organizezi propriile curse!
+636|SELECTARE MAȘINI:   Alege mașinile pe care le duci la eveniment.
+637|EVENIMENT DE CURSE:   Ești acum la un eveniment. În stânga vezi lista curselor, iar în dreapta detaliile cursei selectate.
+638|ALEGE MAȘINA: Alege mașina pe care vrei să o conduci. O poți modifica automat apăsând un buton.
+640|Introdu numele pentru tabela de recorduri.
+641|Ai un nou cel mai rapid tur! 
+642|Ai un nou cel mai rapid tur! 
+643|Ai atins viteze record! 
+644|Ai un nou cel mai rapid tur! 
+645|Ai un nou record! 
+646|Ai un nou cel mai rapid tur! 
+647|Ai un nou cel mai rapid timp! 
+648|Ai un nou cel mai rapid timp! 
+649|cel mai rapid tur. 
+650|Ai un nou cel mai rapid tur! 
+651| Statisticile au fost încărcate.
+652|Alege figura dorită.
+653|Mergi înainte cu cel puțin 55 km/h (35 mph), trage frâna de mână și virează complet în direcția dorită. Când mașina s-a rotit 180 de grade, accelerează la maximum în marșarier.
+654|Ca la întoarcerea 180: prinde viteză, trage frâna de mână și virează. Când mașina s-a rotit 90 de grade, accelerează la maximum înainte. Ca să reușească figura, nu trebuie să mergi înapoi.
+655|La viteză mare, trage frâna de mână și virează complet. După 180 de grade, virează complet în sens opus și bagă în marșarier. După încă 180 de grade, accelerează la maximum.
+656|Atinge viteza maximă în marșarier și virează complet. Când mașina s-a rotit 90 de grade, accelerează la maximum și virează invers. E greu cu mașini cu tracțiune spate.
+657|Ține frâna și accelerează la maximum, apoi lasă frâna și virează complet: mașina începe donutul. Cu tracțiune față merge doar în marșarier. Unele mașini 4x4 nu pot face donuturi.
+658|Pentru drift, mașina trebuie să meargă lateral. Prinde viteză și intră agresiv în viraj. Menține driftul cât mai mult pentru scor maxim.
+659|Încearcă diferite combinații de figuri pentru și mai multe puncte.
+660|Trebuie să ai un joc de carieră salvat
+661|Nu ai destui coechipieri
+662|Nu ai destule mașini în această gamă de putere
+663|Nu ai destule mașini din această regiune
+664|Nu ai destule mașini de la acest producător
+665|Nu ai nicio mașină în garaj
+666|În cursă
+667|Așteaptă
+668|Oricare
+669|ATENȚIE! Aceasta este o cursă pe mașini. Dacă pierzi, îți pierzi mașina!
+670|FELICITĂRI! Ai câștigat mașina adversarului!
+671|GHINION! Ți-ai pierdut mașina!
+672|În cursă
+673|Așteaptă
+674|Oricare
+675|BHP NOU
+676|CLASĂ NOUĂ
+677|alege un joc
+678|creează un joc
+679|SE CAUTĂ...
+680|SE INTRĂ ÎN JOC...
+681|SE CREEAZĂ JOCUL...
+682|CONECTARE...
+683|alege o poreclă
+684|introdu porecla
+685|introdu o adresă de e-mail validă
+686|alege o parolă
+687|confirmă parola
+688|introdu parola
+689|ARCADE
+690|CARIERĂ
+691|Public
+692|Privat
+693|INTRODU NUMELE JOCULUI
+694|Anulează cererea de prietenie
+695|Trimite cerere de prietenie
+696|Amuțește
+697|Anulează amuțirea
+698|Feedback pozitiv
+699|Reclamații
+700|Atitudine bună
+701|Sesiune grozavă
+702|Nume nepotrivit
+703|Trișat
+704|Țipete
+705|Amenințări sau hărțuire
+706|Înjurături sau obscenități
+707|Acceptă cererea de prietenie
+708|Refuză cererea de prietenie
+709|Blochează cererile de prietenie
+710|Acceptă invitația
+711|Refuză invitația
+712|Șterge prietenul
+713|Intră
+714|Anulează invitația
+715|Trimite invitație
+716|GRUPA G
+717|GRUPA F
+718|GRUPA E
+719|GRUPA D
+720|GRUPA C
+721|GRUPA B
+722|GRUPA A
+723|TOATE MAȘINILE
+724|ELIMINĂ MODIFICAREA
+733|Bună. Toți sunt mecanici și foști piloți de stock-car
+734|Bună. Cei mai buni la sprint
+735|Nou-veniți cărora le place să se dea mari
+736|Excelentă. Piloți de echipă serioși
+737|Moderată. Dornici și cu bani de cheltuit
+738|Bună. Bine cunoscuți pe stradă
+739|Excelent
+740|Excelent
+741|Orice are roți
+742|Mașini japoneze
+743|Mașini japoneze cu body kituri serioase
+744|Mașini Mitsubishi
+745|Mașini Toyota
+746|Oricare
+747|Muscle car americane
+748|Oricare
+749|Roșu
+750|Albastru
+751|Verde
+752|Mov
+753|Argintiu
+754|Galben
+755|Țipător
+756|Argintiu
+757|RUNDĂ
+758|Trebuie să accepți acordul de licență ca să continui.
+761|DIRECȚIE AVARIATĂ
+762|TURBO AVARIAT
+763|SCURGERE DE NITRO
+764|NEOANE AVARIATE
+765|PORECLA nu este validă
+766|E-MAILUL nu este valid
+767|PAROLA nu este validă
+768|Profil necunoscut
+769|Profilul a fost șters
+770|Conectare eșuată
+771|Profilul nu a putut fi autentificat
+772|Victorii
+773|Înfrângeri
+774|CÂȘTIGURI
+775|BLOCAT
+776|MULTIPLICATOR MAȘINĂ
+777|SCOR ȚINTĂ
+778|Siglă doar pentru mașinile prototip: cele cu cel puțin 4 modificări prototip. Le primești câștigând evenimente sponsorizate.
+779|Există deja alte date de recorduri. Le înlocuiești?
+1485|Recordul nu a fost salvat. Continui fără salvare?
 1486|OPRIT
 1487|SCĂZUT
 1488|MEDIU
 1489|RIDICAT
+1490| pentru a salva acest pilot.
+1491| pentru a salva această reluare.
+1492| pentru a salva recordurile.
+1493|ONLINE
 1495|KM/H
+1496|Ștergere reușită!
+1497|Elimină autocolantele sponsorilor
+1498|Arată autocolantele sponsorilor
+1499|Întreținere completă
+1500|Înlocuiește frânele
+1501|Înlocuiește anvelopele
+1502|Înlocuiește nitro
+1503|Activezi salvarea automată și salvezi pilotul?
+1504|Sigur vrei să salvezi?
+1507|Cod invalid.
+1509|Jocul salvează automat. Când pe ecran apare SALVARE AUTOMATĂ, jocul scrie pe disc. Nu opri și nu reporni aparatul.
+1512|Sigur vrei să părăsești evenimentul?
+1513|Există deja un pilot cu acest nume!
+1516|Reconectează controlerul la portul 
+1519|Prezintă:
+1520|ÎMBUNĂTĂȚEȘTE-ȚI CURSELE PE CIRCUIT
+1521|ÎMBUNĂTĂȚEȘTE-ȚI SPRINTUL
+1522|ÎMBUNĂTĂȚEȘTE-ȚI FIGURILE
+1523|ÎMBUNĂTĂȚEȘTE-ȚI ECHIPA
+1524|ÎMBUNĂTĂȚEȘTE-ȚI CEA MAI BUNĂ MAȘINĂ
+1525|ÎMBUNĂTĂȚEȘTE-ȚI COLECȚIA DE MAȘINI
+1526|PARIAZĂ MAI BINE
+1527|INTRĂ ÎN MAI MULTE CURSE PE MAȘINI
+1528|Vei pierde tot progresul nesalvat. Sigur vrei să revii la ecranul de titlu?
+1531|Îți trebuie 2 jucători pentru o cursă pe mașini
+1532|Cablul de rețea este deconectat.
+1533|MANȘA URMĂTOARE
+1534|CLASAMENT
+1535|Ca să schimbi configurația rețelei, deconectează-te mai întâi din meniul Online.
+1536|Renunți la setarea cursei și revii în lobby?
+1537|Părăsești sesiunea de joc?
+1538|Introdu o poreclă validă.
+1539|Introdu o adresă de e-mail validă.
+1540|Introdu o parolă validă.
+1541|Parolele nu se potrivesc!
+1542|Felicitări! Acum este o mașină prototip.
+1543|Această mașină nu mai este prototip.
+1544|Salvezi și ieși din carieră?
+1547|ANTRENAMENT
+1548|NICIUN JOC GĂSIT
+1549|Nu uita să păstrezi bani pentru a intra în curse!
+1550|ACTIVEAZĂ SALVAREA AUTOMATĂ
+1551|așteaptă...
+1552|Te-aș putea bate. Dar aș prefera să intru în echipa ta. Ce zici?
+1553|Pe lângă mine, Los Gatos sunt niște pisoi. Lasă-mă în echipa ta.
+1554|Ai nevoie de ajutorul unui profesionist. Ce zici să intru în echipa ta?
+1555|Hai să facem echipă, să alergăm în curse pe echipe și să facem bani!
+1556|Lasă-mă în echipa ta și te ajut să treci la nivelul următor. Ce spui?
+1557|Lasă-mă în echipa ta și să le arătăm cum se face.
+1558|CÂȘTIG POSIBIL
+1559|PORECLĂ
+1560|SELECTEAZĂ
+1561|ACCES
+1562|VITEZĂ MARE
+1563|DONUT
+1564|ÎNTOARCERE BOOTLEG
+1567|BUMERANG
+1568|ÎNTOARCERE J
+1569|DRIFT
+1570|Ieși din cursă
+1571|schimbă mașina
+1572|Atașament vocal
+1573|Trimiți cu atașament vocal?
+1574|redare
+1575|stop
+1576|înregistrează
+1577|SE TRIMITE...
+1578|PARTICIPĂ
+1579|acceptă
+1580|PRIVEȘTE (ST./DR.)
+1582|SALVEAZĂ
+1583|Sigur vrei să te deconectezi?
+1586|S-a detectat o cerere de intrare într-un joc existent. Intri?
+1588| te invită să intri în 
+1591|AȘTEAPTĂ
+1592|Cablul de rețea nu este conectat. Verifică cablurile și încearcă din nou.
+1593|REPARĂ MAȘINA
+1594|Trebuie să-ți repari mașina înainte să o duci la un eveniment.
+1595|Mașina este prea avariată ca să concureze.
+1596|RANG
+1597|Cursă în desfășurare - intri ca spectator
+1598|Dacă ieși acum, sesiunea se încheie pentru toți jucătorii. Sigur ieși?
+1599|Dacă ieși, pierzi cursa și mașina.
+1600|ULTIMA MANȘĂ
+1601|Pilotul nu poate fi încărcat.
+1602|Reluarea nu poate fi încărcată.
+1603|Recordurile nu pot fi încărcate.
+1604|Salvarea este dezactivată.
+1605|CELE MAI BUNE STATISTICI
+1606|POZIȚIA TA
+1607|Ieși din modul carieră?
 1608|Ieși în Windows
 1609|REVINO LA SETĂRILE INIȚIALE
 1610|SE CAUTĂ...
 1611|SE SALVEAZĂ...
+1612|CURSE
+1613|Nu poți cumpăra mașina. Ai atins numărul maxim de mașini.
+1614|Nu poți intra în cursa pe mașini. Ai atins numărul maxim de mașini.
+1615|Blochezi definitiv cererile de la 
+1616|Cursa se încheie în 
+1617| secunde
+1618| este necesar
+1620|Cablul de legătură poate fi deconectat. Verifică-l și încearcă din nou.
+1621|Mergi la www.gamespyid.com pentru administrarea contului.
+1622|Introdu codul de acces pentru 
 1623|AJUTOR
+1624|Trimiți reclamația. Ești sigur?
+1625|Sunt prea mulți piloți! Șterge unul existent.
+1626|Nu se pot afișa toate salvările! Se afișează primele 
+1627|Salvare eșuată! Sunt prea multe reluări!
+1628|Recordurile existente sunt deteriorate! Le înlocuiești?
+1629|Statisticile nu au putut fi preluate. Încearcă mai târziu.
+1630|AVARIAT
+1631|într-o sesiune de joc
+1633|LIDER NOU
 1634|IEȘIRE
+1635|Sesiunea este plină
+1636|Provocare pentru dreptul de gazdă. Dacă câștigi cursa, vei putea să-ți creezi propriile evenimente.
+1637|Parolă greșită pentru acest cont de e-mail
+1638|SUNĂ
+1639|Pagina sus
+1640|Pagina jos
+1641|Creează / editează
+1642|Tip
+1643|Mesaj jignitor
+1644|Dacă mergi mai departe, datele contului Gamespy se pierd! Continui?
+1645|Conexiunea cu gazda a eșuat.
+1646|Creează/editează configurația rețelei
 1647|JOC NOU
 1648|detalii
 1649|ASCUNDE
@@ -107,12 +755,111 @@
 1654|PAUZĂ
 1655|DERULARE RAPIDĂ
 1656|IEȘIRE
+1657|trimite
+1660|Porecla ta nu se află în această tabelă!
 1661|MOD LAN
 1662|TOTAL: 
+1663|Atenție. Vei trimite aceste informații prin rețea. Ești sigur?
+1665|RELUARE DETERIORATĂ
 1666|anulează
 1667|înapoi
+1669|Deconectare de la rețea...
+1670|Conectare la cont...
+1671|Cablul de rețea nu este conectat. Verifică cablurile și încearcă din nou.
+1672|Conectare la rețea, verificarea numelui și a parolei...
+1675|Autentificare eșuată. Încerci din nou?
 1677|VOLAN
+1678|A apărut o eroare de rețea.
+1679|Trebuie să câștigi respectul lui TK de la URBAN MAULERZ, câștigând curse pe CIRCUIT. Intră la evenimentul evidențiat în calendar.
+1680|Trebuie să câștigi respectul lui BIGGI de la AWB, câștigând SPRINTURI sau curse pe CIRCUIT. Intră la evenimentul evidențiat în calendar.
+1681|Trebuie să câștigi respectul lui SUE YEN de la VIXENS, mergând la evenimente SHOWOFF. Intră la evenimentul evidențiat în calendar.
+1682|Trebuie să câștigi respectul lui MARIA de la THE WILD CATS, înscriindu-ți COECHIPIERII într-o cursă. Intră la evenimentul evidențiat în calendar.
+1683|Cea mai bună MAȘINĂ a ta valorează mai mult. Câștigă respect arătându-i-o lui JACK de la OMEGA TAU. Intră la evenimentul evidențiat în calendar.
+1684|COLECȚIA ta de mașini valorează mai mult. Câștigă respect arătându-i-o lui MELODY de la PUBLIC CHAOS. Intră la evenimentul evidențiat în calendar.
+1685|Trebuie să câștigi respectul lui POPPA ZEE de la THE LORDZ, pariind mulți bani pe curse. Intră la evenimentul evidențiat în calendar.
+1686|Trebuie să câștigi respectul lui CARLOS de la LEGION, câștigând curse PE MAȘINI. Folosește telefonul ca să stabilești una.
+1687|Ai puțini bani. Intră la evenimente gratuite și încearcă să câștigi. Intră la evenimentul evidențiat în calendar.
+1688|Poți câștiga respect într-o provocare a echipei. O stabilești prin telefon.
+1689|Poți câștiga modificări PROTOTIP rare la evenimentele SPONSORIZATE. Intră la evenimentul evidențiat în calendar.
+1690|Trebuie să cumperi o mașină! Mergi la dealer și ia-ți una.
+1691|Poate e timpul să-ți îmbunătățești mașina. Ai deblocat următoarele modificări.
+1692|Acum că ai ceva bani, organizează-ți propriile evenimente. Alege o zi liberă din calendar.
+1694|IMPRESIONEAZĂ URBAN MAULERZ
+1695|IMPRESIONEAZĂ AWB
+1696|IMPRESIONEAZĂ VIXENS
+1697|IMPRESIONEAZĂ THE WILD CATS
+1698|IMPRESIONEAZĂ OMEGA TAU
+1699|IMPRESIONEAZĂ PUBLIC CHAOS
+1700|IMPRESIONEAZĂ THE LORDZ
+1701|IMPRESIONEAZĂ LEGION
+1702|CÂȘTIGĂ MAI MULȚI BANI
+1703|PROVOCAREA ECHIPEI
+1704|MODIFICĂRI PROTOTIP
+1705|CUMPĂRĂ O MAȘINĂ
+1706|ÎMBUNĂTĂȚEȘTE-ȚI MAȘINA
+1707|ORGANIZEAZĂ-ȚI EVENIMENTELE
+1709|Câștigând curse pe circuit, obții respect și de la alte echipe.
+1710|Ca să te descurci la sprint, mașina are nevoie de NITRO, anvelope bune și eleron.
+1711|Cu cât mașina valorează mai mult, cu atât primești mai multe puncte la SHOWOFF.
+1712|Cu cât COECHIPIERII aleargă mai mult, cu atât devin mai buni. Dă-le mult antrenament.
+1713|JACK te va respecta mai mult de fiecare dată când îți îmbunătățești mașina.
+1714|Modifică-ți mașinile sau cumpără altele noi ca să crească valoarea COLECȚIEI.
+1715|Dacă vrei să impresionezi, pariază cel puțin 10% din bani. Pariind cu alți piloți, le poți obține și numărul de telefon.
+1716|ATENȚIE: la cursele pe mașini, liderii vor încerca mereu să-ți câștige cea mai puternică mașină.
+1717|Poți câștiga bani și pariind pe curse, cu alți piloți sau vânzându-ți mașinile.
+1718|Fiecare provocare a echipei terminată îți crește respectul minim cu 50 de puncte.
+1719|Cu 4 sau mai multe modificări PROTOTIP, mașina devine PROTOTIP și poate intra la evenimentele speciale PROTOTIP.
+1720|Dacă nu-ți permiți o mașină, pariază pe curse ca să strângi bani.
+1721|Victoriile deblochează modificări mai repede. Încearcă să duci mașina în vârful clasei. Nu e înțelept să alergi cu o mașină de la coada clasei.
+1722|Profitul crește dacă organizezi pe piste mai scumpe.
+1724|PĂRĂSEȘTE EVENIMENTUL
+1725|SELECTEAZĂ
+1726|BODY KIT DEBLOCAT
+1727|Bară față nouă deblocată
+1728|Bară spate nouă deblocată
+1729|Capotă nouă deblocată
+1731|Prag lateral nou deblocat
+1732|NEOANE DEBLOCATE
+1733|NEOANE deblocate pentru
+1734|VOPSEA METALIZATĂ DEBLOCATĂ
+1735|VOPSEA METALIZATĂ deblocată pentru
+1736|VOPSEA PERLATĂ DEBLOCATĂ
+1737|VOPSEA PERLATĂ deblocată pentru
+1738|Nume nepermis.
+1739|PROVOCARE
+1740|PE MAȘINI
+1741|SHOWOFF
+1742|CURSĂ DIN PUNCT ÎN PUNCT
+1743|CURSĂ PE CIRCUIT
+1744|CURSĂ DE SPRINT
+1745|MIXT
+1746|PROVOCARE TIMP PE TUR
+1747|PROVOCARE TUR PERFECT
+1748|PROVOCARE DE VITEZĂ
+1749|PROVOCARE SHOWOFF
+1750|Verifici noua performanță pe dinamometru?
+1751|DEBLOCHEAZĂ: 
+1752|FILTRU DE AER: crește puterea motorului.
+1753|SUSPENSIE: manevrabilitate mai stabilă. Poți lua virajele mai repede.
+1754|EVACUARE: crește puterea motorului.
+1755|FRÂNE: scurtează distanța de oprire. Poți frâna mai târziu în viraje.
+1756|ANVELOPE: cresc aderența. Poți lua virajele mai repede.
+1757|TURBO: crește puterea motorului.
+1758|NITRO: scurte rafale de putere în plus.
+1759|BARĂ FAȚĂ: crește apăsarea aerodinamică pentru aderență mai bună.
+1760|CAPOTĂ: modificare de stil.
+1761|PRAG LATERAL: modificare de stil.
+1762|BARĂ SPATE: modificare de stil.
+1763|ELERON: crește apăsarea aerodinamică pentru aderență mai bună.
+1764|JANTE: modificare de stil.
+1765|VOPSEA: modificare de stil.
+1766|NEON: modificare de stil.
+1767|Îndemânare
+1768|Limită îndemânare
+1769|Calm
+1770|Limită calm
 1771|ULTIMUL TUR
+1772|DEBLOCHEAZĂ MODIFICAREA
 1773|INTERMEDIAR
 1774|A TERMINAT
 1775|S-A ACCIDENTAT
@@ -126,19 +873,206 @@
 1783|Câștigi pariul!
 1784|Pierzi pariul!
 1785|Ai provocat daune!
+1786|CONFIRMĂ NOUA CULOARE
+1787|SCHIMBARE DE CLASĂ
+1788|MODIFICĂRI NOI DEBLOCATE
+1789|Modificări deblocate pentru 
+1790|ALEGE PILOȚII: 
+1791|CLASĂ
+1792|ÎMBUNĂTĂȚIRE
+1793|MANEVRABILITATE
+1794|Câștigă modificări prototip!
+1795|Doar mașini prototip
+1796|CURSĂ PROTOTIPURI
+1797|EVENIMENT SPONSORIZAT
+1798|Bun venit la 
+1799|Nicio îmbunătățire disponibilă!
+1800|Concurează cu mașina asta ca să deblochezi sau să câștigi modificări
+1801|Performanța mașinii este la maximum
+1802|Intri la eveniment? Taxă:
+1803|Adună peste 50 de mașini REALE și peste 100 de modificări REALE.
+1804|Personalizează-ți mașina în 7,5 TRILIOANE de feluri.
+1805|Simte diferența la fiecare schimbare.
+1806|Urcă prin afaceri istețe în lumea dură din Angel City.
+1807|Strânge-ți echipa și arată-le cine e șeful. 
+1808|Fă-o pentru 'respect' și fă-o în felul tău.
+1809|Riscă-ți mândria într-un duel online.
+1810|Încântă publicul cu donuturi, întoarceri și rotiri 360. 
+1811|Ridică capota adevăratului joc de curse stradale în mai 2005.
+1812|Intră în Juiced!
+1814|CURSĂ PE MAȘINI
+1815|TIMP PE TUR
+1816|TUR PERFECT
+1817|PROVOCARE DE VITEZĂ
+1818|SHOWOFF
+1819|Fă figuri și trucuri spectaculoase!
+1820|Pct
+1821|Luni
+1822|IMPORTANT: câștigă ECHIPA care își trece prima TOATE mașinile peste linia de sosire.
+1823|TOT PROGRESUL JOCULUI SE VA PIERDE.
+1824|Cumperi telefonul cu 
+1825|Nu poți cumpăra telefonul. Bani insuficienți.
+1826|Creezi evenimentul. Cost: 
+1827|Anulezi pregătirea evenimentului?
+1828|BANII PE MODIFICAREA ACTUALĂ
+1829|PREȚUL MODIFICĂRII NOI
+1830|FAȚĂ
+1831|SPATE
+1832|4X4
+1833|Montezi modificarea. Cost 
+1834|CLASĂ
+1835|VALOARE
+1836|CHELTUIT
+1837|CÂȘTIGURI
+1838|PROFIT
+1839|TOTAL CURSE
+1840|CURSE PE CIRCUIT
+1841|CURSE DE SPRINT
+1842|SHOWOFF-URI
+1843|CURSE PE MAȘINI
 1844|ÎNCETINEȘTE
 1845|FRÂNEAZĂ ACUM!
 1846|LA CURSĂ!
+1847|MAȘINĂ NOUĂ DEBLOCATĂ
+1848|Mașină nouă deblocată la cursa personalizată
+1849|Caută luminile VERZI din viraje: arată apexul.
+1850|Nitro îți crește serios puterea și accelerația!
+1851|Nu uita: dacă lovești și avariezi alte mașini, pierzi respect!
+1852|În viraje, cea mai bună strategie: intri încet, ieși repede.
+1853|Driftul în viraje arată bine, dar adesea te încetinește mai mult decât trebuie!
+1854|Dacă mergi lipit de ceilalți, îi stresezi. Iar piloții stresați greșesc mai des!
 1855|Păstrează nitro pentru liniile drepte rapide!
+1856|Eleroanele cresc apăsarea și aderența. Îmbunătățesc și virajele și tracțiunea la viteză.
+1857|Nu folosi tot nitro deodată. Păstrează ceva pentru sprintul final.
+1858|Fii atent la sfaturile de pe ecranele de încărcare!! :o)
+1859|Știai? - Poți lua mașinile și echipa din carieră online și să alergi cu prietenii.
+1860|Știai? - Poți intra în curse online pe mașini și să câștigi mașini pentru cariera ta.
+1861|Știai? - Poți face showoff online împotriva prietenilor.
+1862|Dacă rămâi fără bani, poți oricând să vinzi câteva mașini.
+1863|Termină provocările liderilor pentru respect în plus. Detaliile sunt în telefonul mobil.
+1864|Piloții echipei tale devin mai buni cu fiecare cursă.
+1865|Câștigă modificări prototip exclusive la evenimentele sponsorizate din calendar.
+1866|Sună-i pe ceilalți lideri ca să stabilești curse pe mașini
+1867|Organizează-ți propriile curse alegând o zi liberă din calendar.
+1868|Pariază cu alți piloți de pe grilă și vor apărea în contactele tale.
+1869|Vezi Statisticile de carieră ca să-ți urmărești progresul în detaliu.
+1870|Nu știi ce să faci? Încearcă opțiunea 'Sfat' din meniul carierei.
+1871|Clasa depinde doar de putere. 199 BHP e vârful clasei 8, dar cu 202 BHP ești la coada clasei 7.
+1872|Chiar dacă pierzi, nu renunța. Cu cât ești mai în urmă, cu atât pierzi mai mult respect.
+1873|Când conduci cursa, mărirea avansului îți aduce și mai mult respect.
+1874|Știai? - Poți doar să participi la un eveniment și să pariezi pe ceilalți piloți.
+1875|Știai? - Nu trebuie să conduci în fiecare cursă. Înscrie un pilot din echipă și privește acțiunea.
+1876|Atenție! - La cursele pe mașini riști mereu cea mai puternică mașină.
+1877|Încearcă să ai mașini din fiecare clasă. Vei putea intra în mai multe curse din calendar.
+1878|Caută zonele cu FIGURĂ BONUS de pe pistă. Fă figura pentru puncte în plus.
+1879|Dă spectacol cu o mașină bine modificată ca să crești MULTIPLICATORUL
+1880|DOAR PARTICIPARE
+1881|NICIO MAȘINĂ DISPONIBILĂ - DOAR PARTICIPARE
+1882|NICIO MAȘINĂ
+1883|RESPECT INSUFICIENT
+1884|BANI INSUFICIENȚI
+1885|EVENIMENT ÎNCHEIAT
+1887|ÎȚI TREBUIE MAI MULȚI COECHIPIERI - DOAR PARTICIPARE
+1888|SERIA ÎNCEPĂTORILOR
+1889|SERIA JUICE GAMES
+1890|SERIA DE LA MIEZUL NOPȚII
+1891|SERIA PROVOCĂRILOR
+1892|SERIA DIN PUNCT ÎN PUNCT
+1893|SERIA DE IMPORT
+1894|SERIA V8 MODERNE
+1895|SERIA CU TRACȚIUNE INTEGRALĂ
+1896|SERIA MUSCLE AMERICANE
+1897|SERIA SUPERCAR JAPONEZE
+1898|SERIA MARII FINALE
+1899|CURSA FINALĂ DEBLOCATĂ
+1900|Felicitări, ai deblocat cursa finală a seriei. Mașini și piste noi sunt disponibile la CURSĂ PERSONALIZATĂ.
+1901|SERIE TERMINATĂ
+1902|Felicitări! Serie ARCADE terminată. Piste bonus noi sunt disponibile la CURSĂ PERSONALIZATĂ.
+1903|SERIE NOUĂ DEBLOCATĂ
+1904|Felicitări, următoarea serie ARCADE este deblocată. Mașini și piste noi sunt disponibile la CURSĂ PERSONALIZATĂ.
+1905|ARCADE TERMINAT!
+1906|Felicitări! SERIA BONUS A DEZVOLTATORILOR DEBLOCATĂ. Modificări prototip la CURSĂ PERSONALIZATĂ.
 1907|NICIUNUL
+1908|STANDARD
+1909|PROTOTIP
 1910|TOATE MAȘINILE
+1911|VEZI TUTORIALUL SHOWOFF?
 1912|FIGURĂ BONUS!
 1913|CONTINUĂ
 1914|VOCE
 1915|MULTIPLICATOR MAXIM
+1916|SALVEZI SCHEMA. SCHEMA ACTUALĂ A ECHIPEI VA FI ÎNLOCUITĂ!
+1917|APLICĂ SCHEMA ECHIPEI PE ACEASTĂ MAȘINĂ.
+1918|ORGANIZEAZĂ-ȚI PROPRIUL EVENIMENT ÎN ACEASTĂ ZI.
+1919|SCHEMA ESTE DEJA SALVATĂ
+1920|SCHEMA ESTE DEJA APLICATĂ
+1921|MERGI LA EVENIMENT?
+1922|INTRĂ LA SHOWOFF
+1923|INTRĂ ÎN PROVOCARE
+1924|INTRĂ LA SPRINT
+1925|INTRĂ ÎN CURSĂ
+1926|INTRĂ PE MAȘINI
+1927|PRIVEȘTE SPRINTUL
+1928|PRIVEȘTE CURSA
+1929|PARIU
+1930|CUMPĂRĂ VOPSEAUA
+1931|RENUNȚĂ LA VOPSEA
+1933|CREEAZĂ MECI
+1934|Tot progresul salvat al acestui pilot va fi șters.
+1935|ÎȚI TREBUIE O MAȘINĂ DIN CLASA 
+1936|PARIAZĂ PE MAȘINĂ
+1937|PARIAZĂ CU PILOTUL
+1938|MAȘINILE CU MODIFICĂRI PROTOTIP NU POT FI VÂNDUTE!
+1939|Felicitări! Carieră terminată 100%. Modificări prototip deblocate pentru TOATE mașinile! SERIA BONUS NITRO EXTREM DEBLOCATĂ!
 1940|TUR
 1941|MINUT
+1942|Și o pană de curent sau de conexiune te face să pierzi mașina. Sigur continui?
+1943|DEZVOLTATORI BRONZ 1
+1944|DEZVOLTATORI ARGINT 2
+1945|DEZVOLTATORI AUR 3
+1946|PROVOCAREA DEZVOLTATORILOR 4
+1947|PROVOCAREA DEZVOLTATORILOR 5
+1948|SERIA NITRO EXTREM
+1949|SERIA NITRO EXTREM
+1950|SERIA NITRO EXTREM
+1951|SERIA NITRO EXTREM
+1952|SERIA NITRO EXTREM
 1953|ÎNAPOI
 1954|INFO PILOT
+1955|Un binefăcător anonim ți-a donat o sumă mare de bani.
+1956|O rudă bogată a murit și ți-a lăsat o mulțime de bani și o pisică.
+1957|Ți-ai vândut colecția de DVD-uri și ai strâns o sumă mare.
+1958|Prietenii tăi au ținut un eveniment caritabil pentru tunerii nevoiași și au strâns o sumă frumoasă.
+1959|Echipei Juiced i s-a făcut milă de tine, a făcut chetă și a strâns o sumă frumușică.
+1960|Un pasionat anonim de mașini s-a îndurat de tine și ți-a reparat gratis toate mașinile.
+1961|Ți-ai sunat unchiul bogat, Bob. După câteva rugăminți, a acceptat să-ți repare toate mașinile.
+1962|Un străin care își spune dl Wolf a trecut pe la tine și a plătit repararea tuturor mașinilor.
+1963|Aseară s-au văzut lumini ciudate pe cer. Azi dimineață toate mașinile tale sunt reparate în mod misterios.
+1964|Echipei Juiced i s-a făcut milă de tine și ți-a reparat gratis toate mașinile.
+1965|ÎȚI TREBUIE O MAȘINĂ DE ACEASTĂ MARCĂ
+1966|ÎȚI TREBUIE O MAȘINĂ DIN ACEASTĂ REGIUNE
+1967|OFFLINE
+1968|REDARE
+1969|Provocările echipelor. Le găsești în telefonul mobil. Trebuie să ai mașina potrivită ca să le încerci.
+1970|MENIU CARIERĂ
+1971|ștergi acest prieten din listă?
+1972|Din punct în punct (inv.)
+1973|Lista ta de prieteni este goală.
+1974|Nu sunt alți jucători.
 1975|GREU
+1983|Cablul de rețea nu este conectat. Verifică cablurile și încearcă din nou.
+1985|Eroare la conectarea la furnizor. Verifică configurația rețelei.
+1996|Nu poți organiza - celelalte echipe nu au mașini care respectă criteriile.
+1997|Evenimentul se va închide și nu vei putea reveni.
+1998|Pariezi?
+2007|Încheie cursa
+2008|Părăsește sesiunea
+2011|DETALII
+2012|VOLAN 1
+2013|VOLAN 2
+2014|AUTO-MOD PENTRU MAȘINĂ?
+2015|Conectare eșuată!
+2016|Te deconectezi de la rețea?
 2017|Manager de profiluri
+2018|ÎNCARCĂ
+2020|Dispozitivul de rețea extern nu poate fi accesat. Verifică toate conexiunile și reconectează-te.

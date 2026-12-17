@@ -1,5 +1,32 @@
+0|Continui fără salvare? Salvarea automată va fi dezactivată.
+1|Salvarea automată este dezactivată. Se va activa după următoarea salvare.
+3|Așteaptă...
+8|Sigur vrei să ștergi reluarea 
+9| Progresul de la ultima salvare se va pierde.
+15|Recordurile nu pot fi încărcate!
+16|Nu îți vei putea salva progresul.
+28|Există deja alt pilot cu același nume. Îl înlocuiești?
 32|Încărcare reușită!
 33|Salvare reușită!
+39|Încărcare eșuată! Salvarea este coruptă.
+40|Salvare eșuată! Sunt prea multe salvări.
+41|Sigur vrei să ștergi pilotul 
+48|Se verifică discul...
+53|Nu există salvări ale jocului pe disc
+55|Pilotul există deja. Îl înlocuiești?
+59|Încărcare reușită
+60|Salvare reușită
+63|Datele nu pot fi încărcate!
+64|Datele nu pot fi salvate!
+65|Eroare la discul intern.
+66|Salvarea nu poate fi încărcată. 
+67|Datele nu pot fi salvate! Sunt prea multe salvări.
+68|Sigur vrei să ștergi pilotul 
+70|Pilotul nu a putut fi șters. Încearcă din nou.
+71|Se șterge...
+75|Se verifică discul...
+79|Spațiu insuficient pe disc!
+80|Nu există salvări ale jocului pe disc
 82|Pilotul există deja. Îl înlocuiești pe cel anterior?
 83|Se încarcă datele...
 84|Se salvează datele...
@@ -8,4 +35,19 @@
 90|Încărcare eșuată! Eroare de citire.
 91|Salvare eșuată! Eroare de scriere
 93|Încărcare eșuată! Salvarea este coruptă
+94|Salvare eșuată! Sunt prea multe salvări.
 95|Sigur vrei să ștergi pilotul 
+97|Pilotul nu a putut fi șters.
+98|Se șterge...
+107|Starea rețelei poate afecta jocul. Continui oricum?
+112|MECI OPTIM
+113|MECI RAPID
+114|Cont nou
+115|Codul introdus este greșit.
+116|Neconectat
+118|Conectare eșuată
+119|Conectat
+121|Ai fost deconectat de la GameSpy pentru că altcineva s-a conectat cu contul tău.
+123|Această sesiune nu mai este disponibilă.
+124|Nu s-au găsit jocuri. Creezi unul?
+125|Conexiunea la rețea s-a pierdut. Încearcă din nou.

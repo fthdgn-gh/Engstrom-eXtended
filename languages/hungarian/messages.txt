@@ -1,5 +1,32 @@
+0|Folytatod mentés nélkül? Ezzel kikapcsol az automatikus mentés.
+1|Az automatikus mentés ki van kapcsolva. A következő mentés után bekapcsol.
+3|Kérlek, várj...
+8|Biztosan törlöd ezt a visszajátszást: 
+9| Az utolsó mentés óta elért előrehaladás elvész.
+15|A rekordok nem tölthetők be!
+16|Nem tudod majd menteni az előrehaladásodat.
+28|Már van másik versenyző ezzel a névvel. Felülírod?
 32|Sikeres betöltés!
 33|Sikeres mentés!
+39|Sikertelen betöltés! A mentés sérült.
+40|Sikertelen mentés! Túl sok a mentés.
+41|Biztosan törlöd ezt a versenyzőt: 
+48|Lemez ellenőrzése...
+53|Nincs mentés ehhez a játékhoz a lemezen
+55|Már van ilyen versenyző. Felülírod?
+59|Sikeres betöltés
+60|Sikeres mentés
+63|Az adatok nem tölthetők be!
+64|Az adatok nem menthetők!
+65|Belső lemezhiba.
+66|A mentés nem tölthető be. 
+67|Az adatok nem menthetők! Túl sok a mentés.
+68|Biztosan törlöd ezt a versenyzőt: 
+70|A versenyző nem törölhető. Próbáld újra.
+71|Törlés...
+75|Lemez ellenőrzése...
+79|Nincs elég hely a lemezen!
+80|Nincs mentés ehhez a játékhoz a lemezen
 82|Már van ilyen versenyző. Felülírod a korábbit?
 83|Adatok betöltése...
 84|Adatok mentése...
@@ -8,4 +35,19 @@
 90|Sikertelen betöltés! Olvasási hiba.
 91|Sikertelen mentés! Írási hiba
 93|Sikertelen betöltés! A mentés sérült
+94|Sikertelen mentés! Túl sok a mentés.
 95|Biztosan törlöd ezt a versenyzőt: 
+97|A versenyző nem törölhető.
+98|Törlés...
+107|A hálózat állapota befolyásolhatja a játékot. Így is folytatod?
+112|OPTIMÁLIS MECCS
+113|GYORS MECCS
+114|Új fiók
+115|A megadott kód hibás.
+116|Nincs bejelentkezve
+118|Sikertelen bejelentkezés
+119|Bejelentkezve
+121|Megszakadt a kapcsolat a GameSpyjal, mert valaki más lépett be a fiókoddal.
+123|Ez a játék már nem érhető el.
+124|Nem található játék. Létrehozol egyet?
+125|Megszakadt a hálózati kapcsolat. Próbáld újra.

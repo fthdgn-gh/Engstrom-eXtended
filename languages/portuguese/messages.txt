@@ -1,5 +1,32 @@
+0|Continuar sem salvar? O salvamento automático será desativado.
+1|O salvamento automático está desativado. Ele será ativado no próximo salvamento.
+3|Aguarde...
+8|Tem certeza de que quer excluir o replay 
+9| O progresso desde o último salvamento será perdido.
+15|Não foi possível carregar os recordes!
+16|Você não poderá salvar seu progresso.
+28|Já existe outro piloto com o mesmo nome. Substituir?
 32|Carregado com sucesso!
 33|Salvo com sucesso!
+39|Falha ao carregar! Jogo salvo corrompido.
+40|Falha ao salvar! Há jogos salvos demais.
+41|Tem certeza de que quer excluir o piloto 
+48|Verificando o disco...
+53|Não há dados salvos deste jogo no disco
+55|O piloto já existe. Substituir?
+59|Carregado com sucesso
+60|Salvo com sucesso
+63|Não foi possível carregar os dados!
+64|Não foi possível salvar os dados!
+65|Erro no disco interno.
+66|Não foi possível carregar o jogo salvo. 
+67|Não foi possível salvar! Há jogos salvos demais.
+68|Tem certeza de que quer excluir o piloto 
+70|Não foi possível excluir o piloto. Tente de novo.
+71|Excluindo...
+75|Verificando o disco...
+79|Espaço insuficiente no disco!
+80|Não há dados salvos deste jogo no disco
 82|O piloto já existe. Substituir o anterior?
 83|Carregando dados...
 84|Salvando dados...
@@ -8,4 +35,19 @@
 90|Falha ao carregar! Erro de leitura.
 91|Falha ao salvar! Erro de gravação
 93|Falha ao carregar! Jogo salvo corrompido
+94|Falha ao salvar! Há jogos salvos demais.
 95|Tem certeza de que quer excluir o piloto 
+97|Não foi possível excluir o piloto.
+98|Excluindo...
+107|A rede pode afetar este jogo. Continuar mesmo assim?
+112|PARTIDA IDEAL
+113|PARTIDA RÁPIDA
+114|Nova conta
+115|O código digitado está incorreto.
+116|Não conectado
+118|Falha ao entrar
+119|Conectado
+121|Você foi desconectado do GameSpy porque outra pessoa entrou com sua conta.
+123|Esta sessão não está mais disponível.
+124|Nenhum jogo encontrado. Deseja criar um?
+125|Conexão perdida. Tente de novo.

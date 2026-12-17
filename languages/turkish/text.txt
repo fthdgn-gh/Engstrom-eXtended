@@ -1,18 +1,26 @@
+0|DEMODAN ÇIK
+1|KARİYERDEN ÇIK
 2|FREN
 3|GAZ
 4|EL FRENİ
 5|VİTES YÜKSELT
 6|VİTES DÜŞÜR / GERİ
 7|VİTES DÜŞÜR
+8|VİTES YÜKSELT / DÜŞÜR
 9|NİTRO
 10|KAMERA DEĞİŞTİR
 11|ARABAYI SIFIRLA
 12|DURAKLAT
 13|DİREKSİYON
+14|BAK (SOL/SAĞ/ARKA)
+15|GAZ / FREN
 16|ARKA GÖRÜŞ
 17|GERİ VİTES
+18|SOLA BAK
+19|SAĞA BAK
 21|KONTROLLER
 22|START'A BAS
+23|START düğmesine bas
 24|ENTER'A BAS
 29|BAŞLA
 30|YENİ EN İYİ TUR
@@ -33,7 +41,16 @@
 45|HIZA ULAŞILDI
 46|HEDEF HIZA ULAŞ
 47|DAHA HIZLI SÜR
+48|EV SAHİBİ
+49|Ev sahibi oyundan ayrıldı
+50|Ev sahibi yarışı hazırlıyor. Lütfen bekle...
+51| ayrıldı
+52| katıldı
+53| (DURAKLATILDI)
 54|Oyuncular bekleniyor...
+55|İzleyici 
+56| yarışı kazandı
+57| 1. sırada
 58|BÖLGE SEÇ
 59|ROTA SEÇ
 60|TUR SAYISINI SEÇ
@@ -49,6 +66,11 @@
 70|GECE
 71|AÇIK
 72|YAĞIŞLI
+73|Dikkat! - Sprint modunda yalnızca manuel vites var.
+74|Kaza yapmadan 1 turu hedef sürede tamamla.
+75|1 turu sürekli hedef hızın üzerinde tamamla. Hedef hıza ulaşmak için 10 saniyen var.
+76|1 turu hedef sürede tamamla.
+77|Puan kazanmak için gösterişli hareketler yap. BOOTLEG DÖNÜŞÜ, 360 dönüşü veya DONUT dene. Daha fazlası gösteri eğitim videolarında.
 78|MÜKEMMEL VİTES
 79|ERKEN VİTES
 80|GEÇ VİTES
@@ -60,8 +82,27 @@
 86|EMİN MİSİN?
 87|NİTRO AZALDI
 88|NİTRO BİTTİ
+89|YARIŞTAN ÇIKIP SONUNCU OL?
+90|YARIŞTAN ÇIKIP BAHSİ KAYBET?
+91|Yeni lastik seç
+92|Yeni turbo sistemi seç
+93|Yeni nitro sistemi seç
+94|Yeni süspansiyon seç
+95|Yeni fren seç
+96|MEVCUT DEĞİL
+97|DİNAMOMETRE TESTİNİ BAŞLAT
+98|HAZIRLANIYOR
+99|İNCELENİYOR
+100|TEST BİTTİ
+101|DİNAMOMETREDEN ÇIK
+102|STANDART
+103|Bu modifiye zaten var
+104|Ruhsatına
 105|EVET
 106|HAYIR
+107|ARABAYA BAK
+108|Oyuncunun ekibi
+117|OYUNCUNUN EKİBİ
 126|ROTA
 127|Ters
 128|OCAK
@@ -76,27 +117,634 @@
 137|EKİM
 138|KASIM
 139|ARALIK
+140|Ekip yarışması
+141|Ruhsatına
+142|Gösteri
+143|Noktadan noktaya
+144|Pist
+145|Sprint
+146|Karışık
+147|EKİP YARIŞMASI
+148|RUHSATINA
+149|GÖSTERİ
+150|NOKTADAN NOKTAYA
+151|PİST
+152|SPRİNT
+153|KARIŞIK
+154|Puan
+155|NAKİT
+156|Sonraki etkinlik
+157|Sonraki etkinlik yok
+158|Gün
+159|Sonraki etkinliğe geç
+160|Etkinliğe git
+161|TAMAM
+162|yarış seç
+163|etkinlikten ayrıl
+164|Yok
+165|Ücretsiz
+166|ORANLAR
+167|Oyuncu
+168|2. oyuncu
+169|Ekibim
+170|Sürücü
+171|TOPLAM KAZANÇ
+172|Saygı
+173|En az saygı
 174|Tur
 175|TUR
 176|Puan
 177|Süre
 178|Hız
 179|NORMAL
+180|Serbest kariyer modu
+181|TÜR
+182|ÖDÜL
+183|Bire bir
 184|Yok
+185|Bölge
+186|Marka
+187|Model
+188|Yok
+189|Japonya
+190|ABD
+191|Avrupa
+192|Avustralya
+193|Yok
 211|YOK
+264|Ahmak
+265|Havalı
+266|Ahbap
+267|Kahraman
+268|Sokakların tanrısı
+269| sana etkinliklere KATILMA hakkı veriyor
+270| sana etkinliklerde YARIŞMA hakkı veriyor
+271| sana RUHSATINA yarış hakkı veriyor
+272| sana etkinlik DÜZENLEME hakkı veriyor
+273| etkinliklere KATILMA hakkını geri alıyor
+274| etkinliklerde YARIŞMA hakkını geri alıyor
+275| RUHSATINA yarış hakkını geri alıyor
+276| etkinlik DÜZENLEME hakkını geri alıyor
+277| araba koleksiyonuna bayılıyor.
+278| arabanı harika buluyor.
+279| ekibinden etkilendi.
+281| pist yarışlarına saygı duyuyor.
+282| sprintlerini harika buluyor.
+283| bahislerinden çok etkilendi.
+284| gösteri becerini beğeniyor.
+285| ruhsatına yarışlarını beğeniyor.
+286| etkinliklerini seviyor.
+287| araba koleksiyonunu küçümsüyor.
+288| arabanı berbat buluyor.
+289| ekibinden etkilenmedi.
+290| verdiğin hasardan nefret ediyor.
+291| pist becerinle alay ediyor.
+292| sprintlerini berbat buluyor.
+293| bahislerinden etkilenmedi.
+294| gösteri becerini berbat buluyor.
+295| ruhsatına yarışlarını sevmiyor.
+296| etkinliklerini sevmiyor.
+297|Araba koleksiyonu
+298|En iyi araba
+299|Ekip performansı
+301|Pist yarışı
+302|Sprint yarışı
+303|Bahis
+304|Gösteri becerisi
+305|Ruhsatına yarışlar
+306|Havalı etkinlikler
+307| adlı sürücünün sürüş becerisi arttı.
+309| adlı sürücünün konsantrasyonu arttı.
+310| adlı sürücünün sürüş becerisi azaldı.
+312| adlı sürücünün konsantrasyonu azaldı.
+313|ARAMAYI BİTİR
+314|KİŞİLER
+315|Sürücü ekibe katılsın mı?
+319|Ekibime katılır mısın?
+321|Ev sahipliği yarışması?
+324|Ruhsatına yarışalım mı?
+327|RUHSATINA YARIŞALIM.
+328|Yapalım şunu.
+329|Hayatta olmaz.
+331|BİR YARIŞMAYA GİR.
+333|Tamam.
+334|BU YARIŞMA İÇİN DOĞRU ARABAYI SATIN ALMAN GEREKİYOR.
+335|MESAJI SİL
+336|YENİ MESAJ
+337|Kombo
+338|Tamamlandı
+340|Yüksek hız
+341|Yüksek hız (geri)
+342|Sol donut
+343|Sağ donut
+344|Sol donut (geri)
+345|Sağ donut (geri)
+346|Bootleg dönüşü
+347|Sağ 360
+348|Sol 360
+349|Sağ 180
+350|Sol 180
+351|Bumerang
+352|Sağ J dönüşü
+353|Sol J dönüşü
+354|Drift
+355|Nitrolu drift
+356|Kaza!
+357|Büyük kaza!
+358|Paramparça!
+371|Sıkıcı!!
+372|TUR SÜRESİ YARIŞMASI
+373|KUSURSUZ TUR YARIŞMASI
+374|HIZ YARIŞMASI
+375|GÖSTERİ YARIŞMASI
+376|AFERİN
+377|ARABA HASAR GÖRDÜ
+378|SÜRE BİTTİ
+379|ÇOK YAVAŞSIN
+380|HEDEF HIZA ULAŞILAMADI
+381|YARIŞMA TAMAMLANDI
+382|YARIŞMA KAYBEDİLDİ
+383|Kalan gün
+384|En az gereken
+385|Şu anki
+386|Yarış yenilgisi en fazla
+387|Nakit en az
+388|Sahip olunan araba
+389|Sahip olunan araba
+390|Bahis kazancı en az
+391|Yarış kazancı en az
+392|Galibiyetler
+393|Yarış yeri:
+394|Kazanılan ruhsatlar
+395|Arcade / özel mod açıldı
+396|Daha çok paran var
+397|Artık herkes sana saygı duyuyor
+398|Artık tüm arabalar senin
+399|Artık tam bir ekibin var
+400|Karakter test modu açık
+401|Tüm yarışları kazan açık
+402|Tüm hileler uygulandı
+403|Zor
+404|Yumuşak
+405|Oyuncu darbesi
+406|Sponsorlu
+407|Bir prototip kazandın
+408|Süspansiyon
+409|Egzoz
+410|Nitro
+411|Turbo
+412|Jantlar
+413|Frenler
+414|Lastikler
+415|MÜZİK SİSTEMİ
+416|Emme
+417|Vitesler
+418|Ruhsatına
+419|Yarışma
+420|Ev sahipliği yarışı
+421|Prototip
+422|Vazgeç
+423|: ARABASI
+424|SENİN ARABAN
+425|BAHİS KAZANILDI
+426|BAHİS KAYBEDİLDİ
+427|RUHSAT KAZANILDI
+428|RUHSAT KAYBEDİLDİ
+429|Modifiye tamamlandı
+430|Bakım tamamlandı
+431|Bakım gerekmiyor
+432|YOK
+433|Tekrardan çıkılsın mı?
+435|Tekrar kaydedilsin mi?
+436|Kaydetme başarılı.
+437| yüksek bahsinden etkilendi.
+438| düşük bahsine gülüyor.
+439| vazgeçmene kızdı.
+440| çok bekledi.
+441| bahsi kabul etmene sevindi.
+442| yüksek bahsinden etkilendi.
+443| yüksek bahsinden etkilendi.
+444| düşük bahsine gülüyor.
+445|Yeni
+446|Dolu
+447|Mükemmel
+448|İyi
+449|Kötü
+450|araba koleksiyonu
+452|arabayı sat
+453|ARABAYA BAKIM YAP
+454|ARABAYI İNCELE
+455|ARABAYI SAT
+456|Sayfa
+457|Araba satıldı
+458|Araba satın alındı
+459|SATIN AL
+460|Bu araba satın alınsın mı? Fiyat:
+461|Bu araba satılsın mı? Fiyat:
+462|Bu araba onarılsın mı? Ücret:
+463|Sat
+464|Düşük
+465|Orta
+466|Yüksek
+467|Yok
+468|Hafif
+469|Orta
+470|Ağır
+471|artık cep telefonunda kayıtlı.
+472|YENİ SÜRÜCÜ ADI
+473|YENİ EKİP ADI
+474|Onarım tamamlandı
+475|Araba hasarlı
+476|Yok
+477|Etkinlik düzenlenemiyor - bu bölge için saygın yetersiz
+478|Etkinlik düzenlenemiyor - nakit yetersiz
+479|Etkinlik düzenlenemiyor - en az bir yarış gerekli
+480|Etkinlik düzenlenemiyor - en az 2 ekip katılmalı
+481|Katılım
+482|Giriş ücreti
+483|Özel etkinlik: 
+485|Sınırsız
+486|Şu sürücüyü kovmak istediğinden emin misin:
+487|, ilgilenirsen elimde güzel bir araba var.
+488|, satılık havalı arabalarım var. Gel bir bak.
+489|, daha fazla güç mü lazım? Gel, yeni arabalarıma bak.
+490|, bugün elimde harika arabalar var. Bir bak.
+492|TEK BAŞINA
+493|2,2,2 TAKIM YARIŞI
+494|3'E 3 TAKIM YARIŞI
+495|TUR SÜRESİ
+496|KUSURSUZ TUR
+497|HIZ
+498|TEK BAŞINA
+499|GÖSTERİ
+500|YARIŞ
+501|SPRİNT
+502|NOKTADAN NOKTAYA
+503|RUHSATINA
+504|OYNATILIYOR
+505|İLERİ SAR
+506|AĞIR ÇEKİM
+507|DURAKLATILDI
+514|Ağ kablosu takılı değil. Kabloları kontrol edip yeniden dene.
+516|İnternet sağlayıcına bağlanırken hata oluştu. Ağ ayarlarını kontrol et.
+520|Devam edersen kaydedilmemiş ilerleme kaybolacak. Devam etmek istiyor musun?
+522|Ağa bağlanılıyor...
+523|Ağa bağlandı.
+527|Kimlik doğrulandı, lütfen bekle...
+528|BAHSİ ARTIR
+529|BAHSİ AZALT
+530|BAHSİ KABUL ET
+531|BAHSİ REDDET
+532|GENEL BAKIŞ
+533|SAYGI ARTIŞI
+534|SAYGI DÜŞÜŞÜ
+535|HAK KAZANILDI
+536|HAK KAYBEDİLDİ
+537|PROTOTİP PARÇA KAZANILDI
+538|EKİP YARIŞMASI KAZANILDI
+539|EN AZ SAYGI DEĞERİ +50
+540|SÜRÜCÜ BECERİSİ ARTTI
+541|SÜRÜCÜ BECERİSİ AZALDI
+542|Açıldı
+543|Oto-modifiye açıldı: 
+544|Pist açıldı: 
+545|Araba serisi açıldı: 
+546|Yeni rotalar açıldı
+547|SEVİYE 1
+548|SEVİYE 2
+549|SEVİYE 3
+550|PROTOTİP
+551|YENİ SÜRÜCÜ OLUŞTUR
 552|BİTTİ
+553|T.K.'in arabasının onarım faturası 
+554|ELEME
+555|sprint sıralaması
+557|TUR SÜRESİ
+559|ARABA
+560|PİST
+561|ROTA
+562|SEMT
+563|DÜNYA SIRASI
+564|GALİBİYETLER
+565|YENİLGİLER
+566|KOPMALAR
+567|EKİP
+568|PUAN
+569|NAKİT
+570|DEĞER
+571|HIZ
+572|HASAR/YARIŞ
+573|ONARIM ÜCRETİ
+574|EN YÜKSEK HIZ
 575|Yok
+586|Rota 1
+587|Rota 2
+588|Rota 3
+589|Rota 4
+590|Rota 1 (T)
+591|Rota 2 (T)
+592|Rota 3 (T)
+593|Rota 4 (T)
+595|Pist
+596|Sprint
+597|Gösteri
+598|Noktadan noktaya
+599|Gösteri
+600|Sprint
+601|Noktadan noktaya
+602|İstatistikler alınırken hata oluştu. Daha sonra yeniden dene.
+603|Takvimdeki özel bir etkinliği atlamaya çalışıyorsun.
+612|Herhangi biri
+613|YIL
+614|Etkinlikten ayrılıp saygı kaybet?
+615|UYARI - Düzenleme hakkı kaybı
+616|UYARI - Ruhsatına yarış hakkı kaybı
+617|UYARI - Yarışma hakkı kaybı
+618|UYARI - Katılma hakkı kaybı
+619|Düzenleme hakkı kaybı
+620|Ruhsatına yarış hakkı kaybı
+621|Yarışma hakkı kaybı
+622|Katılma hakkı kaybı
+627|ETKİNLİK TAKVİMİ:   Yarış etkinliklerine göz atmak ve katılmak için takvimi kullan.
+628|GARAJ:    Arabalarına buradan bakım yap, araba al veya sat.
+629|SAYGI DURUMU:   Diğer ekiplerin senin hakkında ne düşündüğünü gör ve onlar hakkında önemli bilgiler edin.
+630|EKİP EKRANI:   Ekip arkadaşlarının istatistiklerini incele. Memnun değilsen onları kov.
+631|CEP TELEFONU:   Tanıdıklarını ara. Diğer ekiplere meydan oku veya bir lideri ruhsatına yarışa davet et!
+632|YARIŞ GRİDİ EKRANI:   Yarıştaki diğer arabaları ve sürücüleri incele. Arabaların BHP değerlerine ve sürücülerin istatistiklerine bak. Yeterli paran varsa gridden bir araba seçerek bahis de oynayabilirsin.
+633|ARABA SEÇİMİ:   Yarışa sokacağın arabaları seç ve ekibindeki sürücülere ver. Çıkarmak için arabayı yeniden seç. Yarıştan önce arabalarını burada inceleyip bakım da yapabilirsin.
+634|SÜRÜCÜ SEÇİMİ:   Bu yarışa sokacağın sürücüleri seç. Çıkarmak için yeniden seç.
+635|ETKİNLİK DÜZENLE:   Artık ekiplerden birinde düzenleme hakkın var. Kendi yarış etkinliğini düzenlemek için takvimde boş bir gün seç!
+636|ARABA SEÇİMİ:   Yarış etkinliğine hangi arabaları götüreceğini seç.
+637|YARIŞ ETKİNLİĞİ:   Artık bir yarış etkinliğindesin. Solda yarışların listesini, sağda seçili yarışın ayrıntılarını görebilirsin.
+638|ARABA SEÇ: Kullanmak istediğin arabayı seç. Arabayı tek tuşla otomatik modifiye edebilirsin.
+640|Rekor tablosu için adını gir.
+641|Yeni en hızlı tur süren var! 
+642|Yeni en hızlı tur süren var! 
+643|Rekor kıran hızlara ulaştın! 
+644|Yeni en hızlı tur süren var! 
+645|Yeni rekorun var! 
+646|Yeni en hızlı tur süren var! 
+647|Yeni en hızlı süren var! 
+648|Yeni en hızlı süren var! 
+649|en hızlı tur. 
+650|Yeni en hızlı tur süren var! 
+651| İstatistikler yüklendi.
+652|İstediğin hareketi seç.
+653|İleri doğru en az 55 km/s (35 mph) hıza ulaş, el frenini çek ve dönmek istediğin yöne tam direksiyon kır. Araba 180 derece dönünce geri viteste tam gaz ver.
+654|180 dönüşüne benzer: ileri doğru hızlan, el frenini çek ve direksiyonu kır. Araba 90 derece dönünce tam gaz ver. Hareketin tamamlanması için geriye kaymamalısın.
+655|Yüksek hızda ilerlerken el frenini çek ve direksiyonu tam kır. Araba 180 derece dönünce direksiyonu tam ters yöne kır ve geri vitese al. Araba bir 180 derece daha dönünce tam gaz ver.
+656|Geri viteste en yüksek hıza ulaş ve direksiyonu tam kır. Araba 90 derece dönünce tam gaz ver ve direksiyonu ters yöne çevir. Arkadan çekişli arabalarda bu hareket zordur.
+657|Frene basılı tutarken tam gaz ver, sonra freni bırakıp direksiyonu tam kır: araba donut atmaya başlar. Önden çekişli arabalar yalnızca geri geri donut atabilir. Bazı dört çeker arabalar donut atamaz.
+658|Drift yapmak için arabayı yan kaydırmalısın. Hızlan ve viraja sert gir: araba kaymaya başlar. En yüksek puan için drifti olabildiğince uzun sürdür.
+659|Kombinasyon bonuslarıyla daha çok puan almak için farklı hareket kombinasyonları dene.
+660|Kayıtlı bir kariyer oyunun olmalı
+661|Yeterli ekip arkadaşın yok
+662|Bu güç aralığında yeterli araban yok
+663|Bu bölgeden yeterli araban yok
+664|Bu markadan yeterli araban yok
+665|Garajında hiç araba yok
+666|Yarışta
+667|Bekliyor
+668|Herhangi biri
+669|UYARI! Bu bir ruhsatına yarış. Kaybedersen arabanı da kaybedersin!
+670|TEBRİKLER! Rakibinin arabasını kazandın!
+671|ŞANSSIZLIK! Arabanı kaybettin!
+672|Yarışta
+673|Bekliyor
+674|Herhangi biri
+675|YENİ BHP
+676|YENİ SINIF
+677|oyun seç
+678|oyun oluştur
+679|ARANIYOR...
+680|OYUNA KATILINIYOR...
+681|OYUN OLUŞTURULUYOR...
+682|BAĞLANILIYOR...
+683|takma ad seç
+684|takma adını gir
+685|geçerli bir e-posta adresi gir
+686|parola seç
+687|parolayı doğrula
+688|parolanı gir
+689|ARCADE
+690|KARİYER
+691|Herkese açık
+692|Özel
+693|OYUN ADINI GİR
+694|Arkadaşlık isteğini iptal et
+695|Arkadaşlık isteği gönder
+696|Sustur
+697|Sesi aç
+698|Olumlu değerlendirme
+699|Şikâyetler
+700|İyi tavır
+701|Harika oyun
+702|Kötü ad
+703|Hile
+704|Bağırma
+705|Tehdit veya taciz
+706|Küfür veya müstehcenlik
+707|Arkadaşlık isteğini kabul et
+708|Arkadaşlık isteğini reddet
+709|Arkadaşlık isteklerini engelle
+710|Daveti kabul et
+711|Daveti reddet
+712|Arkadaşı sil
+713|Katıl
+714|Daveti iptal et
+715|Davet gönder
+716|G GRUBU
+717|F GRUBU
+718|E GRUBU
+719|D GRUBU
+720|C GRUBU
+721|B GRUBU
+722|A GRUBU
+723|TÜM ARABALAR
+724|MODİFİYEYİ ÇIKAR
+733|İyi. Hepsi tamirci ve eski stok araba yarışçısı
+734|İyi. En iyi oldukları yer sprint
+735|Gösterişi seven yeniler
+736|Mükemmel. Ciddi takım yarışçıları
+737|Orta. Hevesli ve parası bol
+738|İyi. Ortamda tanınıyorlar
+739|Mükemmel
+740|Mükemmel
+741|Tekerleği olan her şey
+742|Japon ithalleri
+743|Ağır body kitli Japon ithalleri
+744|Mitsubishi modelleri
+745|Toyota modelleri
+746|Herhangi biri
+747|Amerikan kas arabaları
+748|Herhangi biri
+749|Kırmızı
+750|Mavi
+751|Yeşil
+752|Mor
+753|Gümüş
+754|Sarı
+755|Cırtlak
+756|Gümüş
+757|RAUNT
+758|Devam etmek için Son Kullanıcı Lisans Sözleşmesini kabul etmelisin.
+761|DİREKSİYON HASARLI
+762|TURBO HASARLI
+763|NİTRO KAÇAĞI
+764|NEONLAR HASARLI
+765|TAKMA AD geçerli değil
+766|E-POSTA geçerli değil
+767|PAROLA geçerli değil
+768|Bilinmeyen profil
+769|Profil silinmiş
+770|Bağlanılamadı
+771|Bu profil doğrulanamadı
+772|Galibiyetler
+773|Yenilgiler
+774|KAZANÇ
+775|KİLİTLİ
+776|ARABA ÇARPANI
+777|HEDEF PUAN
+778|Yalnızca prototip arabalar için logo: en az 4 prototip modifiyesi takılı arabalar. Bunlar sponsorlu etkinlikleri kazanarak elde edilir.
+779|Farklı rekor verileri zaten var. Üzerine yazılsın mı?
+1485|Rekor kaydedilmedi. Kaydetmeden devam etmek istiyor musun?
 1486|KAPALI
 1487|DÜŞÜK
 1488|ORTA
 1489|YÜKSEK
+1490| gerekli (sürücüyü kaydetmek için).
+1491| gerekli (tekrarı kaydetmek için).
+1492| gerekli (rekorları kaydetmek için).
+1493|ÇEVRİMİÇİ
 1495|KM/S
+1496|Silme başarılı!
+1497|Sponsor çıkartmalarını kaldır
+1498|Sponsor çıkartmalarını göster
+1499|Tam bakım
+1500|Frenleri değiştir
+1501|Lastikleri değiştir
+1502|Nitroyu yenile
+1503|Otomatik kaydetmeyi açıp sürücünü kaydetmek istiyor musun?
+1504|Kaydetmek istediğinden emin misin?
+1507|Geçersiz hile kodu.
+1509|Bu oyun otomatik kaydeder. Ekranda OTOMATİK KAYDEDİLİYOR yazarken oyun diske yazıyordur. Bu sırada cihazı kapatma veya yeniden başlatma.
+1512|Yarış etkinliğinden ayrılmak istediğinden emin misin?
+1513|Bu adda bir sürücü zaten var!
+1516|Oyun kolunu şu girişe yeniden bağla: 
+1519|Sunar:
+1520|PİST BECERİNİ GELİŞTİR
+1521|SPRİNT BECERİNİ GELİŞTİR
+1522|GÖSTERİ BECERİNİ GELİŞTİR
+1523|EKİBİNİ GELİŞTİR
+1524|EN İYİ ARABANI GELİŞTİR
+1525|ARABA KOLEKSİYONUNU GELİŞTİR
+1526|BAHİSLERİNİ GELİŞTİR
+1527|DAHA ÇOK RUHSATINA YARIŞA GİR
+1528|Oyundaki kaydedilmemiş tüm ilerlemeyi kaybedeceksin. Başlangıç ekranına dönmek istediğinden emin misin?
+1531|Ruhsatına yarış için 2 oyuncu gerekli
+1532|Ağ kablosu çıkık.
+1533|SONRAKİ ELEME
+1534|SIRALAMA TABLOSU
+1535|Ağ ayarlarını değiştirmek için önce Çevrimiçi menüsünden oturumu kapat.
+1536|Yarış ayarları bırakılıp lobiye dönülsün mü?
+1537|Oyun oturumundan çıkılsın mı?
+1538|Geçerli bir takma ad gir.
+1539|Geçerli bir e-posta adresi gir.
+1540|Geçerli bir parola gir.
+1541|Parolalar eşleşmiyor!
+1542|Tebrikler! Bu artık bir prototip araba.
+1543|Bu araba artık prototip değil.
+1544|Kaydedilip kariyer modundan çıkılsın mı?
+1547|ANTRENMAN
+1548|OYUN BULUNAMADI
+1549|Yarışlara girmek için biraz para ayırmayı unutma!
+1550|OTOMATİK KAYDETMEYİ AÇ
+1551|lütfen bekle...
+1552|Seni yenebilirim. Ama ekibine katılmayı tercih ederim. Ne dersin?
+1553|Los Gatos benim yanımda kedi yavrusu kalır. Ekibine katılayım.
+1554|Bir profesyonelin yardımına ihtiyacın var. Ekibine katılayım mı?
+1555|Güçlerimizi birleştirelim, ekip yarışlarına girip parayı kıralım!
+1556|Ekibine katılayım, seni bir üst seviyeye taşıyayım. Ne dersin?
+1557|Ekibine katılayım da bu iş nasıl yapılır gösterelim.
+1558|OLASI KAZANÇ
+1559|TAKMA AD
+1560|SEÇ
+1561|ERİŞİM
+1562|YÜKSEK HIZ
+1563|DONUT
+1564|BOOTLEG DÖNÜŞÜ
+1567|BUMERANG
+1568|J DÖNÜŞÜ
+1569|DRİFT
+1570|Yarıştan çık
+1571|arabayı değiştir
+1572|Sesli ek
+1573|Sesli ekle gönderilsin mi?
+1574|oynat
+1575|durdur
+1576|kaydet
+1577|GÖNDERİLİYOR...
+1578|KATIL
+1579|kabul et
+1580|BAK (SOL/SAĞ)
+1582|KAYDET
+1583|Oturumu kapatmak istediğinden emin misin?
+1586|Var olan bir oyuna katılma isteği algılandı. Katılmak istiyor musun?
+1588| seni şuna davet ediyor: 
+1591|LÜTFEN BEKLE
+1592|Ağ kablosu takılı değil. Kabloları kontrol edip yeniden dene.
+1593|ARABAYI ONAR
+1594|Arabanı bir yarış etkinliğine götürmeden önce onarman gerekiyor.
+1595|Bu araba yarışamayacak kadar hasarlı.
+1596|SIRALAMA
+1597|Yarış sürüyor - izleyici olarak katılıyorsun
+1598|Şimdi çıkarsan oyun diğer tüm oyuncular için de biter. Çıkmak istediğinden emin misin?
+1599|Çıkarsan yarışı da arabanı da kaybedersin.
+1600|SON DENEME
+1601|Sürücü yüklenemiyor.
+1602|Tekrar yüklenemiyor.
+1603|Rekorlar yüklenemiyor.
+1604|Kaydetme kapalı.
+1605|EN İYİ İSTATİSTİKLER
+1606|SENİN SIRAN
+1607|Kariyer modundan çıkılsın mı?
 1608|Windows'a dön
 1609|VARSAYILANLARA DÖN
 1610|ARANIYOR...
 1611|KAYDEDİLİYOR...
+1612|YARIŞLAR
+1613|Araba satın alınamıyor. En fazla araba sayısına ulaştın.
+1614|Ruhsatına yarışa girilemiyor. En fazla araba sayısına ulaştın.
+1615|Şu kişinin istekleri kalıcı engellensin: 
+1616|Yarışın bitmesine 
+1617| saniye
+1618| gerekli
+1620|Bağlantı kablosu çıkmış olabilir. Kabloyu kontrol edip yeniden dene.
+1621|Hesap işlemleri için www.gamespyid.com adresine git.
+1622|Şunun giriş kodunu gir: 
 1623|YARDIM
+1624|Şikâyet gönderilecek. Emin misin?
+1625|Çok fazla sürücü var! Var olan bir sürücüyü sil.
+1626|Tüm kayıtlar gösterilemiyor! Gösterilen ilk 
+1627|Kaydetme başarısız! Çok fazla tekrar var!
+1628|Var olan rekorlar hasarlı! Üzerine yazılsın mı?
+1629|İstenen istatistikler alınamadı. Daha sonra yeniden dene.
+1630|HASARLI
+1631|bir oyunda
+1633|YENİ LİDER
 1634|ÇIKIŞ
+1635|Bu oyun dolu
+1636|Düzenleme hakkı yarışması. Bu yarışı kazanırsan düzenleme hakkı alırsın: artık kendi yarış etkinliklerini oluşturabilirsin.
+1637|Bu e-posta hesabı için parola yanlış
+1638|ÇALIYOR
+1639|Sayfa yukarı
+1640|Sayfa aşağı
+1641|Oluştur / düzenle
+1642|Tür
+1643|Rahatsız edici mesaj
+1644|Devam edersen var olan Gamespy hesap bilgileri silinir! Devam etmek istiyor musun?
+1645|Ev sahibine bağlanılamadı.
+1646|Ağ ayarı oluştur/düzenle
 1647|YENİ OYUN
 1648|ayrıntılar
 1649|GİZLE
@@ -107,12 +755,111 @@
 1654|DURAKLAT
 1655|İLERİ SAR
 1656|ÇIKIŞ
+1657|gönder
+1660|Takma adın bu tabloda bulunamadı!
 1661|YEREL AĞ MODU
 1662|TOPLAM: 
+1663|Uyarı. Bu bilgileri ağ üzerinden göndermek üzeresin. Emin misin?
+1665|HASARLI TEKRAR
 1666|iptal
 1667|geri
+1669|Ağ bağlantısı kesiliyor...
+1670|Hesaba giriliyor...
+1671|Ağ kablosu takılı değil. Kabloları kontrol edip yeniden dene.
+1672|Ağa bağlanılıyor, kullanıcı adı ve parola doğrulanıyor...
+1675|Kimlik doğrulanamadı. Yeniden denensin mi?
 1677|DİREKSİYON SETİ
+1678|Bir ağ hatası oluştu.
+1679|URBAN MAULERZ'den TK'nin saygısını kazanmak için birkaç PİST yarışı kazanmalısın. Bunun için takvimde vurgulanan etkinliğe gir.
+1680|AWB'den BIGGI'nin saygısını kazanmak için birkaç SPRİNT veya PİST yarışı kazanmalısın. Bunun için takvimde vurgulanan etkinliğe gir.
+1681|VIXENS'ten SUE YEN'in saygısını kazanmak için GÖSTERİ etkinliklerine gitmelisin. Bunun için takvimde vurgulanan etkinliğe gir.
+1682|THE WILD CATS'ten MARIA'nın saygısını kazanmak için EKİP ARKADAŞLARINI bir yarışa sokmalısın. Bunun için takvimde vurgulanan etkinliğe gir.
+1683|EN İYİ ARABAN değerlendi. Onu OMEGA TAU'dan JACK'e göstererek saygı kazan. Bunun için takvimde vurgulanan etkinliğe gir.
+1684|ARABA KOLEKSİYONUN değerlendi. Onu PUBLIC CHAOS'tan MELODY'ye göstererek saygı kazan. Bunun için takvimde vurgulanan etkinliğe gir.
+1685|THE LORDZ'dan POPPA ZEE'nin saygısını kazanmak için yarışlara büyük bahisler oynamalısın. Bunun için takvimde vurgulanan etkinliğe gir.
+1686|LEGION ekibinden CARLOS'un saygısını kazanmak için RUHSATINA yarışlar kazanmalısın. Böyle bir yarışı cep telefonundan ayarla.
+1687|Paran azalmış. Para kazanmak için ücretsiz etkinliklere gir. Takvimde vurgulanan etkinliğe katıl.
+1688|Ekip yarışmasına girerek saygı kazanabilirsin. Bunu cep telefonundan ayarlayabilirsin.
+1689|SPONSORLU etkinliklere girerek arabaların için nadir PROTOTİP modifiyeler kazanabilirsin. Bunun için takvimde vurgulanan etkinliğe gir.
+1690|Bir araba almalısın! Galeriye git ve kendine bir araba bul.
+1691|Arabanı geliştirmenin zamanı gelmiş olabilir. Şu modifiyeler açıldı.
+1692|Artık biraz paran var, kendi etkinliklerini düzenlemeyi dene. Takvimde boş bir gün seçmen yeterli.
+1694|URBAN MAULERZ'İ ETKİLE
+1695|AWB'Yİ ETKİLE
+1696|VIXENS'İ ETKİLE
+1697|THE WILD CATS'İ ETKİLE
+1698|OMEGA TAU'YU ETKİLE
+1699|PUBLIC CHAOS'U ETKİLE
+1700|THE LORDZ'U ETKİLE
+1701|LEGION'U ETKİLE
+1702|DAHA ÇOK PARA KAZAN
+1703|EKİP YARIŞMASI
+1704|PROTOTİP MODİFİYELER
+1705|ARABA SATIN AL
+1706|ARABANI GELİŞTİR
+1707|KENDİ ETKİNLİKLERİNİ DÜZENLE
+1709|Pist yarışı kazandıkça diğer ekiplerin bazılarından da saygı kazanırsın.
+1710|Sprintte başarılı olmak istiyorsan arabanda NİTRO, iyi lastikler ve arka spoyler olsun.
+1711|Araban ne kadar değerliyse GÖSTERİ etkinliğinde o kadar çok puan alırsın.
+1712|EKİP ARKADAŞLARINI ne kadar çok yarıştırırsan o kadar iyi olurlar. Onlara bol bol antrenman yaptır.
+1713|Arabanı her geliştirdiğinde JACK sana daha çok saygı duyar.
+1714|ARABA KOLEKSİYONUNUN değerini artırmak için arabalarını modifiye et veya yenilerini al.
+1715|Gerçekten etkilemek istiyorsan toplam paranın en az %10'unu bahse koy. Diğer sürücülerle bahse girerek telefon numaralarını da alabilirsin.
+1716|UYARI: Ruhsatına yarışırsan ekip liderleri her zaman en güçlü arabanı kazanmaya çalışır.
+1717|Yarışlara veya diğer sürücülerle bahis oynayarak ya da arabalarını satarak da para kazanabilirsin.
+1718|Tamamlanan her ekip yarışması en az saygı seviyeni 50 puan yükseltir.
+1719|Arabanda 4 veya daha çok PROTOTİP modifiye olunca PROTOTİP araba sayılır. Artık özel PROTOTİP etkinliklerine girebilirsin.
+1720|Araba almaya paran yetmiyorsa git ve yarışlara bahis oynayarak para bulmaya çalış.
+1721|Yarış kazanmak modifiyeleri daha hızlı açar. Arabayı sınıfının zirvesine çıkarmaya çalış. Sınıfının en altındaki bir arabayla yarışmak akıllıca değildir.
+1722|Daha pahalı pistlerde etkinlik düzenleyerek kârını artırabilirsin.
+1724|ETKİNLİKTEN AYRIL
+1725|SEÇ
+1726|BODY KİT AÇILDI
+1727|Yeni ön tampon açıldı
+1728|Yeni arka tampon açıldı
+1729|Yeni kaput açıldı
+1731|Yeni yan marşpiyel açıldı
+1732|NEONLAR AÇILDI
+1733|NEON açıldı:
+1734|METALİK BOYA AÇILDI
+1735|METALİK BOYA açıldı:
+1736|SEDEFLİ BOYA AÇILDI
+1737|SEDEFLİ BOYA açıldı:
+1738|Geçersiz ad.
+1739|YARIŞMA
+1740|RUHSATINA
+1741|GÖSTERİ
+1742|NOKTADAN NOKTAYA YARIŞ
+1743|PİST YARIŞI
+1744|SPRİNT YARIŞI
+1745|KARIŞIK
+1746|TUR SÜRESİ YARIŞMASI
+1747|KUSURSUZ TUR YARIŞMASI
+1748|HIZ YARIŞMASI
+1749|GÖSTERİ YARIŞMASI
+1750|Yeni performansa dinamometrede bakılsın mı?
+1751|AÇ: 
+1752|HAVA FİLTRESİ: Motor gücünü artırır.
+1753|SÜSPANSİYON: Daha dengeli yol tutuşu. Virajlar daha hızlı alınır.
+1754|EGZOZ: Motor gücünü artırır.
+1755|FRENLER: Durma mesafesini kısaltır. Virajlarda daha geç fren yapılır.
+1756|LASTİKLER: Yol tutuşunu artırır. Virajlar daha hızlı alınır.
+1757|TURBO: Motor gücünü artırır.
+1758|NİTRO: Kısa süreli ek güç verir.
+1759|ÖN TAMPON: Daha iyi yol tutuşu için bastırma kuvvetini artırır.
+1760|KAPUT: Görünüm modifiyesi.
+1761|YAN MARŞPİYEL: Görünüm modifiyesi.
+1762|ARKA TAMPON: Görünüm modifiyesi.
+1763|SPOYLER: Daha iyi yol tutuşu için bastırma kuvvetini artırır.
+1764|JANTLAR: Görünüm modifiyesi.
+1765|BOYA: Görünüm modifiyesi.
+1766|NEON: Görünüm modifiyesi.
+1767|Beceri
+1768|Beceri sınırı
+1769|Soğukkanlılık
+1770|Soğukkanlılık sınırı
 1771|SON TUR
+1772|MODİFİYEYİ AÇ
 1773|ARA SÜRE
 1774|YARIŞI BİTİRDİ
 1775|KAZA YAPTI
@@ -126,19 +873,206 @@
 1783|Bahsi kazanıyorsun!
 1784|Bahsi kaybediyorsun!
 1785|Hasar verdin!
+1786|YENİ ARABA RENGİNİ ONAYLA
+1787|SINIF DEĞİŞİMİ
+1788|YENİ MODİFİYELER AÇILDI
+1789|Modifiyeler açıldı: 
+1790|SÜRÜCÜLERİ SEÇ: 
+1791|SINIF
+1792|GELİŞTİR
+1793|YOL TUTUŞU
+1794|Prototip modifiye kazan!
+1795|Yalnızca prototip arabalar
+1796|PROTOTİP YARIŞI
+1797|SPONSORLU ETKİNLİK
+1798|Hoş geldin: 
+1799|Uygun modifiye yok!
+1800|Daha çok modifiye açmak veya kazanmak için bu arabayla yarış
+1801|Bu arabanın performansı en üst düzeyde
+1802|Yarış etkinliğine girilsin mi? Ücret:
+1803|50'den fazla GERÇEK araba ve 100'den fazla GERÇEK modifiye topla.
+1804|Bebeğini 7,5 TRİLYON farklı şekilde özelleştir.
+1805|Yaptığın her değişikliğin farkını hisset.
+1806|Angel City'nin zorlu ortamında pazarlıkla zirveye tırman.
+1807|Ekibini topla ve patronun kim olduğunu göster. 
+1808|'Saygı' için yap, kendi tarzınla yap.
+1809|Çevrimiçi bir kapışmada göz bebeğini riske at.
+1810|Donut, U dönüşü ve 360'larla seyirciyi coştur. 
+1811|Sokakların gerçek yarış oyununun kaputunu Mayıs 2005'te aç.
+1812|Juiced zamanı!
+1814|RUHSATINA YARIŞ
+1815|TUR SÜRESİ
+1816|KUSURSUZ TUR
+1817|HIZ YARIŞMASI
+1818|GÖSTERİ
+1819|Gösterişli hareketler ve numaralar yap!
+1820|Puan
+1821|Ay
+1822|ÖNEMLİ: Kazanan TAKIM, TÜM arabalarını bitiş çizgisinden ilk geçiren ekiptir.
+1823|TÜM OYUN İLERLEMESİ KAYBOLACAK.
+1824|Bu telefon alınsın mı? Fiyat: 
+1825|Bu telefon alınamıyor. Nakit yetersiz.
+1826|Etkinlik oluştur. Ücret: 
+1827|Etkinlik hazırlığı iptal edilsin mi?
+1828|TAKILI MODİFİYE İADESİ
+1829|YENİ MODİFİYE FİYATI
+1830|ÖNDEN
+1831|ARKADAN
+1832|4X4
+1833|Modifiye takılsın mı? Ücret 
+1834|SINIF
+1835|DEĞER
+1836|HARCANAN
+1837|KAZANÇ
+1838|KÂR
+1839|TOPLAM YARIŞ
+1840|PİST YARIŞLARI
+1841|SPRİNT YARIŞLARI
+1842|GÖSTERİLER
+1843|RUHSATINA YARIŞLAR
 1844|YAVAŞLA
 1845|FRENE BAS!
 1846|YARIŞA GİT!
+1847|YENİ ARABA AÇILDI
+1848|Özel yarış bölümünde yeni araba açıldı
+1849|Virajlardaki YEŞİL ışıklara bak, virajın tepe noktasını gösterirler.
+1850|Nitro arabanın gücünü ve hızlanmasını ciddi biçimde artırır!
+1851|Unutma, diğer arabalara çarpıp hasar verirsen saygı kaybedersin!
+1852|Virajlarda en iyi taktik: yavaş gir, hızlı çık.
+1853|Virajlarda drift havalı görünür ama çoğu zaman arabanı gereğinden fazla yavaşlatır!
+1854|Diğer sürücülerin dibinden gitmek onları strese sokar. Stresli sürücüler daha çok hata yapar!
 1855|Nitronu yüksek hızlı düzlüklere sakla!
+1856|Arka spoyler bastırma kuvvetini ve yol tutuşunu artırır. Yüksek hızda viraj almayı ve çekişi de iyileştirir.
+1857|Nitronun tamamını bir anda harcama. Bitişe doğru son atak için biraz sakla.
+1858|Yükleme ekranlarındaki ipuçlarına dikkat et!! :o)
+1859|Biliyor muydun? - Kariyerdeki arabalarını ve ekibini çevrimiçine taşıyıp arkadaşlarınla yarışabilirsin.
+1860|Biliyor muydun? - Çevrimiçi ruhsatına yarışlara girip kariyer kaydın için araba kazanabilirsin.
+1861|Biliyor muydun? - Çevrimiçi ortamda arkadaşlarına karşı gösteri yapabilirsin.
+1862|Paran azalırsa arabalarından bazılarını satarak para bulabilirsin.
+1863|Daha çok saygı için ekip liderinin yarışmalarını tamamla. Ayrıntılar cep telefonunda.
+1864|Ekibindeki sürücülerin becerisi katıldıkları her yarışla gelişir.
+1865|Takvimdeki sponsorlu etkinliklere girip araban için özel prototip modifiyeler kazan.
+1866|Ruhsatına yarış ayarlamak için cep telefonundan diğer ekip liderlerini ara
+1867|Takvimde boş bir gün seçerek kendi yarış etkinliklerini düzenle.
+1868|Griddeki diğer sürücülerle bahse gir, cep telefonu rehberine eklensinler.
+1869|Kariyerindeki ilerlemeyi ayrıntılı görmek için Kariyer İstatistiklerine bak.
+1870|Ne yapacağını bilmiyor musun? Kariyer menüsündeki 'Tavsiye' seçeneğini dene.
+1871|Araba sınıfı yalnızca beygir gücüne bağlıdır. 199 BHP 8. sınıfın en iyisidir ama 202 BHP seni 7. sınıfın dibine koyar.
+1872|Yarışı kaybediyor olsan da pes etme. Ne kadar geride kalırsan o kadar çok saygı kaybedersin.
+1873|Yarışta öndeyken farkı açmak daha da çok saygı puanı kazandırır.
+1874|Biliyor muydun? - Bir etkinliğe yalnızca izlemeye gidip diğer sürücülere bahis oynayabilirsin.
+1875|Biliyor muydun? - Her yarışta sürmek zorunda değilsin. Ekibinden birini sok ve keyifle izle.
+1876|Dikkat! - Ruhsatına yarışlarda her zaman en güçlü arabanı riske atarsın.
+1877|Her sınıftan araba toplamaya çalış. Böylece takvimde daha çok yarışa girebilirsin.
+1878|Pistteki BONUS HAREKET bölgelerine dikkat et. Ek puan için hareketi tamamla.
+1879|ARABA ÇARPANINI yükseltmek için havalı, modifiyeli bir arabayla gösteri yap
+1880|YALNIZCA İZLEME
+1881|UYGUN ARABA YOK - YALNIZCA İZLEME
+1882|ARABA YOK
+1883|SAYGI YETERSİZ
+1884|NAKİT YETERSİZ
+1885|ETKİNLİK BİTTİ
+1887|DAHA ÇOK EKİP ARKADAŞI GEREKLİ - YALNIZCA İZLEME
+1888|ACEMİ SERİSİ
+1889|JUICE GAMES SERİSİ
+1890|GECE YARISI SERİSİ
+1891|YARIŞMA SERİSİ
+1892|NOKTADAN NOKTAYA SERİSİ
+1893|İTHAL ARABA SERİSİ
+1894|MODERN V8 SERİSİ
+1895|DÖRT ÇEKER SERİSİ
+1896|AMERİKAN KAS SERİSİ
+1897|JAPON SÜPER ARABA SERİSİ
+1898|BÜYÜK FİNAL SERİSİ
+1899|FİNAL YARIŞI AÇILDI
+1900|Tebrikler, bu serinin final yarışını açtın. ÖZEL YARIŞTA yeni arabalar ve pistler var.
+1901|SERİ TAMAMLANDI
+1902|Tebrikler! ARCADE serisi tamamlandı. ÖZEL YARIŞTA yeni bonus pistler var.
+1903|YENİ SERİ AÇILDI
+1904|Tebrikler, sıradaki ARCADE serisi açıldı. ÖZEL YARIŞTA yeni arabalar ve pistler var.
+1905|ARCADE TAMAMLANDI!
+1906|Tebrikler! BONUS ARCADE GELİŞTİRİCİ SERİSİ AÇILDI. ÖZEL YARIŞTA artık prototip modifiyeler var.
 1907|YOK
+1908|STANDART
+1909|PROTOTİP
 1910|TÜM ARABALAR
+1911|GÖSTERİ EĞİTİMİ İZLENSİN Mİ?
 1912|BONUS HAREKET!
 1913|DEVAM
 1914|SESLİ SOHBET
 1915|EN YÜKSEK KOMBO ÇARPANI
+1916|BU TASARIM KAYDEDİLSİN Mİ? EKİBİNİN ŞİMDİKİ TASARIMININ ÜZERİNE YAZILACAK!
+1917|EKİBİNİN TASARIMINI BU ARABAYA UYGULA.
+1918|BU GÜNDE KENDİ ÖZEL ETKİNLİĞİNİ DÜZENLE.
+1919|BU TASARIM ZATEN KAYITLI
+1920|BU TASARIM ZATEN UYGULANMIŞ
+1921|ETKİNLİĞE GİDİLSİN Mİ?
+1922|GÖSTERİYE GİR
+1923|YARIŞMAYA GİR
+1924|SPRİNTE GİR
+1925|YARIŞA GİR
+1926|RUHSATINA YARIŞA GİR
+1927|SPRİNTİ İZLE
+1928|YARIŞI İZLE
+1929|BAHİS
+1930|BOYAYI SATIN AL
+1931|BOYA DEĞİŞİKLİKLERİNDEN VAZGEÇ
+1933|MAÇ OLUŞTUR
+1934|Bu sürücüye ait tüm kayıtlı ilerleme silinecek.
+1935|ŞU SINIFTAN BİR ARABA GEREKLİ: 
+1936|ARABAYA BAHİS OYNA
+1937|SÜRÜCÜYLE BAHSE GİR
+1938|PROTOTİP MODİFİYELİ ARABALAR SATILAMAZ!
+1939|Tebrikler! Kariyer %100 tamamlandı. Artık TÜM arabalar için prototip modifiyeler açık! BONUS EKSTREM NİTRO ARCADE SERİSİ AÇILDI!
 1940|TUR
 1941|DAKİKA
+1942|Elektrik kesintisi veya bağlantı sorunu da arabanı kaybettirir. Devam etmek istediğinden emin misin?
+1943|GELİŞTİRME EKİBİ BRONZ 1
+1944|GELİŞTİRME EKİBİ GÜMÜŞ 2
+1945|GELİŞTİRME EKİBİ ALTIN 3
+1946|GELİŞTİRME EKİBİ YARIŞMASI 4
+1947|GELİŞTİRME EKİBİ YARIŞMASI 5
+1948|EKSTREM NİTRO SERİSİ
+1949|EKSTREM NİTRO SERİSİ
+1950|EKSTREM NİTRO SERİSİ
+1951|EKSTREM NİTRO SERİSİ
+1952|EKSTREM NİTRO SERİSİ
 1953|GERİ
 1954|SÜRÜCÜ BİLGİSİ
+1955|Adı bilinmeyen bir hayırsever sana yüklü miktarda para bağışladı.
+1956|Zengin bir akraban öldü ve sana yüklü miktarda para ile bir kedi bıraktı.
+1957|DVD koleksiyonunu sattın ve yüklü miktarda para kazandın.
+1958|Arkadaşların muhtaç araba modifiyecileri için bir yardım gecesi düzenledi ve epey para topladı.
+1959|Juiced geliştirme ekibi sana acıdı, aralarında para toplayıp güzel bir meblağ çıkardı.
+1960|Adı bilinmeyen bir araba tutkunu sana acıdı ve tüm arabalarını ücretsiz onardı.
+1961|Zengin amcan Bob'u aradın. Biraz dil döktükten sonra tüm arabalarını onarmayı kabul etti.
+1962|Kendine Bay Wolf diyen bir yabancı uğradı ve tüm arabalarının onarım parasını ödedi.
+1963|Dün gece gökyüzünde garip ışıklar görülmüş. Bu sabah tüm arabaların gizemli bir şekilde onarılmış.
+1964|Juiced geliştirme ekibi sana acıdı ve tüm arabalarını ücretsiz onardı.
+1965|BU MARKADAN BİR ARABA GEREKLİ
+1966|BU BÖLGEDEN BİR ARABA GEREKLİ
+1967|ÇEVRİMDIŞI
+1968|OYNATILIYOR
+1969|Ekip yarışmaları. Bunlara cep telefonundan ulaşılır. Katılmak için doğru arabaya sahip olmalısın.
+1970|KARİYER MENÜSÜ
+1971|bu kişi arkadaş listenden çıkarılsın mı?
+1972|Noktadan noktaya (ters)
+1973|Arkadaş listen boş.
+1974|Başka oyuncu yok.
 1975|ZOR
+1983|Ağ kablosu takılı değil. Kabloları kontrol edip yeniden dene.
+1985|İnternet sağlayıcına bağlanırken hata oluştu. Ağ ayarlarını kontrol et.
+1996|Etkinlik düzenlenemiyor - diğer ekiplerde bu koşullara uyan araba yok.
+1997|Etkinlik kapanacak ve geri dönemeyeceksin.
+1998|Bahis oynansın mı?
+2007|Yarışı bitir
+2008|Oturumdan çık
+2011|AYRINTILAR
+2012|DİREKSİYON 1
+2013|DİREKSİYON 2
+2014|ARABA OTO-MODİFİYE EDİLSİN Mİ?
+2015|Giriş başarısız!
+2016|Ağ bağlantısı kesilsin mi?
 2017|Profil Yöneticisi
+2018|YÜKLE
+2020|Harici ağ aygıtına erişilemedi. Tüm bağlantıları kontrol edip yeniden bağlan.

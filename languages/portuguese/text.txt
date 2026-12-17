@@ -1,18 +1,26 @@
+0|SAIR DA DEMO
+1|SAIR DA CARREIRA
 2|FREIO
 3|ACELERADOR
 4|FREIO DE MÃO
 5|SUBIR MARCHA
 6|REDUZIR MARCHA / RÉ
 7|REDUZIR MARCHA
+8|SUBIR / REDUZIR MARCHA
 9|NITRO
 10|MUDAR CÂMERA
 11|REPOSICIONAR CARRO
 12|PAUSA
 13|DIREÇÃO
+14|OLHAR (ESQ./DIR./TRÁS)
+15|ACELERADOR / FREIO
 16|VISÃO TRASEIRA
 17|RÉ
+18|OLHAR À ESQUERDA
+19|OLHAR À DIREITA
 21|CONTROLES
 22|PRESSIONE START
+23|Pressione o botão START
 24|PRESSIONE ENTER
 29|JÁ
 30|NOVA MELHOR VOLTA
@@ -33,7 +41,16 @@
 45|VELOCIDADE ATINGIDA
 46|ATINJA A VELOCIDADE
 47|ACELERE MAIS
+48|ANFITRIÃO
+49|O anfitrião saiu do jogo
+50|O anfitrião está preparando a corrida. Aguarde...
+51| saiu
+52| entrou
+53| (PAUSADO)
 54|Aguardando jogadores...
+55|Espectador 
+56| venceu a corrida
+57| está em 1º lugar
 58|escolha o local
 59|escolha a rota
 60|número de voltas
@@ -49,6 +66,11 @@
 70|NOITE
 71|LIMPO
 72|MOLHADO
+73|Atenção! - Na arrancada só há câmbio manual.
+74|Complete 1 volta dentro do tempo sem bater.
+75|Complete 1 volta sempre acima da velocidade-alvo. Você tem 10 segundos para atingi-la.
+76|Complete 1 volta dentro do tempo.
+77|Faça manobras estilosas para ganhar pontos. Tente um CAVALO DE PAU, um giro de 360 ou um ZERINHO. Veja mais nos vídeos tutoriais de exibição.
 78|TROCA PERFEITA
 79|TROCA ADIANTADA
 80|TROCA ATRASADA
@@ -60,8 +82,27 @@
 86|TEM CERTEZA?
 87|NITRO BAIXO
 88|NITRO ESGOTADO
+89|SAIR DA CORRIDA E FICAR EM ÚLTIMO?
+90|SAIR DA CORRIDA E PERDER A APOSTA?
+91|Escolha novos pneus
+92|Escolha um novo turbo
+93|Escolha um novo nitro
+94|Escolha uma nova suspensão
+95|Escolha novos freios
+96|NENHUM DISPONÍVEL
+97|INICIAR TESTE NO DINAMÔMETRO
+98|INICIALIZANDO
+99|ANALISANDO
+100|TESTE CONCLUÍDO
+101|SAIR DO DINAMÔMETRO
+102|ORIGINAL
+103|Você já tem este mod
+104|Valendo o carro
 105|SIM
 106|NÃO
+107|VER CARRO
+108|Equipe do jogador
+117|EQUIPE DO JOGADOR
 126|ROTA
 127|Invertida
 128|JANEIRO
@@ -76,27 +117,634 @@
 137|OUTUBRO
 138|NOVEMBRO
 139|DEZEMBRO
+140|Desafio de equipe
+141|Valendo o carro
+142|Exibição
+143|Ponto a ponto
+144|Circuito
+145|Arrancada
+146|Misto
+147|DESAFIO DE EQUIPE
+148|VALENDO O CARRO
+149|EXIBIÇÃO
+150|PONTO A PONTO
+151|CIRCUITO
+152|ARRANCADA
+153|MISTO
+154|Pts
+155|DINHEIRO
+156|Próximo evento
+157|Sem próximo evento
+158|Dias
+159|Ir para o próximo evento
+160|Ir para o evento
+161|OK
+162|escolha a corrida
+163|sair do evento
+164|Nenhum
+165|Grátis
+166|CHANCES
+167|Jogador
+168|Jogador 2
+169|Minha equipe
+170|Piloto
+171|TOTAL DE GANHOS
+172|Respeito
+173|Respeito mínimo
 174|Voltas
 175|VOLTAS
 176|Pontos
 177|Tempo
 178|Velocidade
 179|NORMAL
+180|Modo carreira aberto
+181|TIPO
+182|PRÊMIO
+183|1 para 1
 184|Nenhum
+185|Região
+186|Marca
+187|Modelo
+188|Nenhum
+189|Japão
+190|EUA
+191|Europa
+192|Austrália
+193|Nenhum
 211|NENHUM
+264|Otário
+265|Maneiro
+266|Cara
+267|Herói
+268|Deus das ruas
+269| permitem que você COMPAREÇA aos eventos
+270| permitem que você CORRA nos eventos
+271| permitem corridas VALENDO O CARRO
+272| permitem que você ORGANIZE eventos
+273| cancelam seu direito de COMPARECER
+274| cancelam seu direito de CORRER
+275| cancelam seu direito a corridas VALENDO O CARRO
+276| cancelam seu direito de ORGANIZAR
+277| curtem sua coleção de carros.
+278| acham seu carro demais.
+279| estão impressionados com sua equipe.
+281| respeitam suas corridas em circuito.
+282| acham suas arrancadas demais.
+283| estão muito impressionados com suas apostas.
+284| aprovam suas exibições.
+285| gostam das corridas valendo o carro.
+286| curtem seus eventos.
+287| desprezam sua coleção de carros.
+288| acham seu carro um lixo.
+289| não estão impressionados com sua equipe.
+290| odeiam os danos que você causa.
+291| zombam das suas corridas em circuito.
+292| acham suas arrancadas péssimas.
+293| não se impressionaram com suas apostas.
+294| acham suas exibições péssimas.
+295| não gostam das suas corridas valendo o carro.
+296| não curtem seus eventos.
+297|Coleção de carros
+298|Melhor carro
+299|Desempenho da equipe
+301|Corridas em circuito
+302|Arrancadas
+303|Apostas
+304|Exibições
+305|Corridas valendo o carro
+306|Eventos legais
+307|: habilidade ao volante aumentou.
+309|: concentração aumentou.
+310|: habilidade ao volante diminuiu.
+312|: concentração diminuiu.
+313|DESLIGAR
+314|CONTATOS
+315|Deixar o piloto entrar na equipe?
+319|Quer entrar na minha equipe?
+321|Desafio de anfitrião?
+324|Corrida valendo o carro?
+327|CORRIDA VALENDO O CARRO.
+328|Bora.
+329|Nem pensar, cara.
+331|ACEITAR UM DESAFIO.
+333|Beleza.
+334|VOCÊ PRECISA COMPRAR O CARRO CERTO PARA ESSE DESAFIO.
+335|EXCLUIR MENSAGEM
+336|NOVA MENSAGEM
+337|Combo
+338|Concluído
+340|Alta velocidade
+341|Alta velocidade (ré)
+342|Zerinho à esquerda
+343|Zerinho à direita
+344|Zerinho à esquerda (ré)
+345|Zerinho à direita (ré)
+346|Cavalo de pau
+347|360 à direita
+348|360 à esquerda
+349|180 à direita
+350|180 à esquerda
+351|Bumerangue
+352|Giro em J à direita
+353|Giro em J à esquerda
+354|Drift
+355|Drift com nitro
+356|Batida!
+357|Megabatida!
+358|Perda total!
+371|Chato!!
+372|DESAFIO DE TEMPO DE VOLTA
+373|DESAFIO DA VOLTA PERFEITA
+374|DESAFIO DE VELOCIDADE
+375|DESAFIO DE EXIBIÇÃO
+376|MUITO BEM
+377|CARRO DANIFICADO
+378|TEMPO ESGOTADO
+379|VOCÊ É LENTO DEMAIS
+380|VELOCIDADE-ALVO NÃO ATINGIDA
+381|DESAFIO CONCLUÍDO
+382|DESAFIO FRACASSADO
+383|Dias restantes
+384|Precisa ter pelo menos
+385|Atual
+386|Derrotas menores que
+387|Dinheiro maior que
+388|Número de carros
+389|Ter o carro
+390|Ganhos em apostas acima de
+391|Ganhos em corridas acima de
+392|Vitórias
+393|Corridas em
+394|Carros ganhos
+395|Modo arcade / personalizado liberado
+396|Você tem mais dinheiro
+397|Agora todos respeitam você
+398|Agora você tem todos os carros
+399|Agora você tem uma equipe completa
+400|Modo de teste de personagens ativo
+401|Vencer todas as corridas ativo
+402|Todas as trapaças aplicadas
+403|Difícil
+404|Macio
+405|Jogador atingido
+406|Patrocinado
+407|Você ganhou um protótipo
+408|Suspensão
+409|Escapamento
+410|Nitro
+411|Turbo
+412|Rodas
+413|Freios
+414|Pneus
+415|SOM
+416|Admissão
+417|Câmbio
+418|Valendo o carro
+419|Desafio
+420|Corrida de anfitrião
+421|Protótipo
+422|Desistir
+423|: CARRO
+424|SEU CARRO
+425|APOSTA GANHA
+426|APOSTA PERDIDA
+427|CARRO GANHO
+428|CARRO PERDIDO
+429|Modificação concluída
+430|Manutenção concluída
+431|Nenhuma manutenção necessária
+432|N/D
+433|Sair do replay?
+435|Salvar replay?
+436|Salvo com sucesso.
+437| ficou impressionado com sua aposta alta.
+438| ri da sua aposta baixa.
+439| não gostou da sua desistência.
+440| esperou demais.
+441| gostou de você aceitar a aposta.
+442| ficou impressionado com sua aposta alta.
+443| ficou impressionado com sua aposta alta.
+444| ri da sua aposta baixa.
+445|Novo
+446|Usado
+447|Excelente
+448|Bom
+449|Ruim
+450|coleção de carros
+452|vender carro
+453|FAZER MANUTENÇÃO
+454|EXAMINAR CARRO
+455|VENDER CARRO
+456|Página
+457|Carro vendido
+458|Carro comprado
+459|COMPRAR
+460|Comprar este carro por
+461|Vender este carro por
+462|Reparar este carro por
+463|Vender
+464|Baixo
+465|Médio
+466|Alto
+467|Nenhum
+468|Leve
+469|Moderado
+470|Grave
+471|agora está nos contatos do seu celular.
+472|NOME DO NOVO PILOTO
+473|NOME DA NOVA EQUIPE
+474|Reparos concluídos
+475|O carro está danificado
+476|Nenhum
+477|Não é possível organizar - respeito insuficiente neste local
+478|Não é possível organizar - dinheiro insuficiente
+479|Não é possível organizar - é preciso pelo menos uma corrida
+480|Não é possível organizar - são necessárias pelo menos 2 equipes
+481|Presença
+482|Taxa de inscrição
+483|Evento especial: 
+485|Ilimitado
+486|Tem certeza de que quer demitir
+487|, tenho um carrão, se você se interessar.
+488|, tenho uns carros maneiros à venda. Dá uma olhada.
+489|, precisa de mais potência, cara? Venha ver meus carros novos.
+490|, hoje tenho carros incríveis. Dá uma olhada.
+492|SOLO
+493|CORRIDA DE EQUIPES 2,2,2
+494|CORRIDA DE EQUIPES 3X3
+495|TEMPO DE VOLTA
+496|VOLTA PERFEITA
+497|VELOCIDADE
+498|SOLO
+499|EXIBIÇÃO
+500|CORRIDA
+501|ARRANCADA
+502|PONTO A PONTO
+503|VALENDO O CARRO
+504|REPRODUZINDO
+505|AVANÇAR
+506|CÂMERA LENTA
+507|PAUSADO
+514|O cabo de rede não está conectado. Verifique os cabos e tente de novo.
+516|Erro ao conectar ao provedor. Verifique a configuração de rede.
+520|O progresso não salvo será perdido se você continuar. Deseja continuar?
+522|Conectando à rede...
+523|Conectado à rede.
+527|Autenticação concluída, aguarde...
+528|AUMENTAR APOSTA
+529|DIMINUIR APOSTA
+530|ACEITAR APOSTA
+531|RECUSAR APOSTA
+532|VISÃO GERAL
+533|AUMENTO DE RESPEITO
+534|QUEDA DE RESPEITO
+535|PRIVILÉGIO GANHO
+536|PRIVILÉGIO PERDIDO
+537|PEÇA PROTÓTIPO GANHA
+538|DESAFIO DE EQUIPE VENCIDO
+539|RESPEITO MÍNIMO +50
+540|HABILIDADE DO PILOTO MELHOROU
+541|HABILIDADE DO PILOTO PIOROU
+542|Liberado
+543|Auto-mod liberado para 
+544|Pista liberada: 
+545|Série de carros liberada: 
+546|Novas rotas liberadas
+547|NÍVEL 1
+548|NÍVEL 2
+549|NÍVEL 3
+550|PROTÓTIPO
+551|CRIAR NOVO PILOTO
 552|PRONTO
+553|Conserto do carro de T.K. 
+554|BATERIA
+555|classificação da arrancada
+557|TEMPO DE VOLTA
+559|CARRO
+560|PISTA
+561|ROTA
+562|BAIRRO
+563|POSIÇÃO MUNDIAL
+564|VITÓRIAS
+565|DERROTAS
+566|DESCONEXÕES
+567|EQUIPE
+568|PONTOS
+569|DINHEIRO
+570|VALOR
+571|VELOCIDADE
+572|DANO/CORRIDA
+573|CUSTO DO REPARO
+574|VELOCIDADE MÁXIMA
 575|Nenhum
+586|Rota 1
+587|Rota 2
+588|Rota 3
+589|Rota 4
+590|Rota 1 (I)
+591|Rota 2 (I)
+592|Rota 3 (I)
+593|Rota 4 (I)
+595|Circuito
+596|Arrancada
+597|Exibição
+598|Ponto a ponto
+599|Exibição
+600|Arrancada
+601|Ponto a ponto
+602|Erro ao obter as estatísticas. Tente mais tarde.
+603|Você está tentando pular um evento especial do calendário.
+612|Qualquer
+613|ANO
+614|Sair do evento e perder respeito?
+615|AVISO - Perda do direito de organizar
+616|AVISO - Perda do direito a corridas valendo o carro
+617|AVISO - Perda do direito de correr
+618|AVISO - Perda do direito de comparecer
+619|Perda do direito de organizar
+620|Perda do direito a corridas valendo o carro
+621|Perda do direito de correr
+622|Perda do direito de comparecer
+627|CALENDÁRIO DE EVENTOS:   Use o calendário para ver e entrar em eventos de corrida.
+628|GARAGEM:    Faça manutenção, compre ou venda carros aqui.
+629|NÍVEL DE RESPEITO:   Veja o que as outras equipes acham de você e obtenha informações importantes sobre elas.
+630|TELA DA EQUIPE:   Estude os dados dos seus companheiros. Demita-os se não estiver satisfeito.
+631|CELULAR:   Ligue para seus contatos. Desafie outras equipes ou convide um líder para uma corrida valendo o carro!
+632|TELA DO GRID:   Examine os outros carros e pilotos. Veja o BHP dos carros e os dados dos pilotos. Se tiver dinheiro, você também pode apostar selecionando um carro do grid.
+633|SELEÇÃO DE CARROS:   Escolha os carros da corrida e atribua-os aos pilotos da equipe. Selecione o carro de novo para removê-lo. Aqui você também pode examinar e fazer manutenção antes da corrida.
+634|SELEÇÃO DE PILOTOS:   Escolha os pilotos desta corrida. Selecione-os de novo para removê-los.
+635|ORGANIZAR EVENTOS:   Agora você pode organizar eventos com uma das equipes. Escolha um dia vazio no calendário para criar o seu!
+636|SELEÇÃO DE CARROS:   Escolha quais carros levar ao evento.
+637|EVENTO DE CORRIDA:   Você está em um evento. À esquerda está a lista de corridas e à direita os detalhes da corrida destacada.
+638|ESCOLHA O CARRO: Escolha o carro que quer dirigir. Você pode modificá-lo automaticamente com um botão.
+640|Digite seu nome para a tabela de recordes.
+641|Você fez a volta mais rápida! 
+642|Você fez a volta mais rápida! 
+643|Você atingiu velocidades recordes! 
+644|Você fez a volta mais rápida! 
+645|Você tem um novo recorde! 
+646|Você fez a volta mais rápida! 
+647|Você fez o tempo mais rápido! 
+648|Você fez o tempo mais rápido! 
+649|volta mais rápida. 
+650|Você fez a volta mais rápida! 
+651| As estatísticas foram enviadas.
+652|Escolha a manobra desejada.
+653|Atinja pelo menos 55 km/h (35 mph), puxe o freio de mão e vire todo o volante para o lado desejado. Quando o carro girar 180 graus, acelere tudo em ré.
+654|Parecido com o giro de 180: ganhe velocidade, puxe o freio de mão e vire. Quando o carro girar 90 graus, acelere tudo para a frente. Para concluir, o carro não pode andar para trás.
+655|Em alta velocidade, puxe o freio de mão e vire todo o volante. Quando o carro girar 180 graus, vire tudo para o lado oposto e engate a ré. Após girar mais 180 graus, acelere tudo.
+656|Atinja a velocidade máxima em ré e vire todo o volante. Quando o carro girar 90 graus, acelere tudo e inverta a direção. É uma manobra difícil com tração traseira.
+657|Segure o freio e acelere tudo, depois solte o freio e vire todo o volante: o carro começará o zerinho. Com tração dianteira, só dá para fazer em ré. Alguns carros 4x4 não conseguem.
+658|Para fazer drift, o carro precisa andar de lado. Ganhe velocidade e entre na curva com agressividade. Mantenha o drift o máximo possível para mais pontos.
+659|Tente combinações diferentes de manobras para ganhar ainda mais pontos.
+660|Você precisa ter um jogo de carreira salvo
+661|Você não tem companheiros suficientes
+662|Você não tem carros suficientes nesta faixa de potência
+663|Você não tem carros suficientes desta região
+664|Você não tem carros suficientes desta marca
+665|Você não tem carros na garagem
+666|Correndo
+667|Esperando
+668|Qualquer
+669|AVISO! Esta corrida vale o carro. Se perder, você fica sem ele!
+670|PARABÉNS! Você ganhou o carro do adversário!
+671|QUE AZAR! Você perdeu seu carro!
+672|Correndo
+673|Esperando
+674|Qualquer
+675|NOVO BHP
+676|NOVA CLASSE
+677|escolha um jogo
+678|criar um jogo
+679|BUSCANDO...
+680|ENTRANDO NO JOGO...
+681|CRIANDO JOGO...
+682|CONECTANDO...
+683|escolha um apelido
+684|digite o apelido
+685|digite um e-mail válido
+686|escolha uma senha
+687|confirme a senha
+688|digite a senha
+689|ARCADE
+690|CARREIRA
+691|Público
+692|Privado
+693|DIGITE O NOME DO JOGO
+694|Cancelar pedido de amizade
+695|Enviar pedido de amizade
+696|Silenciar
+697|Reativar som
+698|Avaliação positiva
+699|Reclamações
+700|Boa atitude
+701|Ótima sessão
+702|Nome ofensivo
+703|Trapaça
+704|Gritaria
+705|Ameaças ou assédio
+706|Palavrões ou obscenidades
+707|Aceitar pedido de amizade
+708|Recusar pedido de amizade
+709|Bloquear pedidos de amizade
+710|Aceitar convite
+711|Recusar convite
+712|Remover amigo
+713|Entrar
+714|Cancelar convite
+715|Enviar convite
+716|GRUPO G
+717|GRUPO F
+718|GRUPO E
+719|GRUPO D
+720|GRUPO C
+721|GRUPO B
+722|GRUPO A
+723|TODOS OS CARROS
+724|REMOVER MOD
+733|Boa. Todos são mecânicos e ex-pilotos de stock car
+734|Boa. Melhores nas arrancadas
+735|Novatos que gostam de se exibir
+736|Excelente. Pilotos de equipe sérios
+737|Moderada. Animados e com dinheiro sobrando
+738|Boa. Bem conhecidos na cena
+739|Excelente
+740|Excelente
+741|Qualquer coisa com rodas
+742|Importados japoneses
+743|Importados japoneses com body kits pesados
+744|Importados Mitsubishi
+745|Importados Toyota
+746|Qualquer
+747|Muscle cars americanos
+748|Qualquer
+749|Vermelho
+750|Azul
+751|Verde
+752|Roxo
+753|Prata
+754|Amarelo
+755|Chamativo
+756|Prata
+757|RODADA
+758|Você precisa aceitar o Contrato de Licença para continuar.
+761|DIREÇÃO DANIFICADA
+762|TURBO DANIFICADO
+763|VAZAMENTO DE NITRO
+764|NEONS DANIFICADOS
+765|O APELIDO não é válido
+766|O E-MAIL não é válido
+767|A SENHA não é válida
+768|Perfil desconhecido
+769|O perfil foi excluído
+770|Falha ao conectar
+771|Não foi possível autenticar este perfil
+772|Vitórias
+773|Derrotas
+774|GANHOS
+775|BLOQUEADO
+776|MULTIPLICADOR DO CARRO
+777|PONTUAÇÃO-ALVO
+778|Logo só para carros protótipo: carros com pelo menos 4 mods protótipo. Eles são ganhos vencendo eventos patrocinados.
+779|Já existem outros dados de recordes. Deseja substituí-los?
+1485|O recorde não foi salvo. Continuar sem salvar?
 1486|DESLIGADO
 1487|BAIXO
 1488|MÉDIO
 1489|ALTO
+1490| para salvar este piloto.
+1491| para salvar este replay.
+1492| para salvar os recordes.
+1493|ONLINE
 1495|KM/H
+1496|Excluído com sucesso!
+1497|Remover adesivos de patrocinadores
+1498|Mostrar adesivos de patrocinadores
+1499|Manutenção completa
+1500|Trocar freios
+1501|Trocar pneus
+1502|Reabastecer nitro
+1503|Ativar o salvamento automático e salvar seu piloto?
+1504|Tem certeza de que quer salvar?
+1507|Código de trapaça inválido.
+1509|Este jogo salva automaticamente. Enquanto o texto SALVANDO AUTOMATICAMENTE estiver na tela, não desligue nem reinicie o aparelho.
+1512|Tem certeza de que quer sair do evento?
+1513|Já existe um piloto com esse nome!
+1516|Reconecte o controle à porta 
+1519|Apresenta:
+1520|MELHORE NOS CIRCUITOS
+1521|MELHORE NAS ARRANCADAS
+1522|MELHORE NAS EXIBIÇÕES
+1523|MELHORE SUA EQUIPE
+1524|MELHORE SEU MELHOR CARRO
+1525|MELHORE SUA COLEÇÃO DE CARROS
+1526|MELHORE SUAS APOSTAS
+1527|ENTRE EM MAIS CORRIDAS VALENDO O CARRO
+1528|Você perderá todo o progresso não salvo. Tem certeza de que quer voltar à tela inicial?
+1531|São necessários 2 jogadores para uma corrida valendo o carro
+1532|O cabo de rede está desconectado.
+1533|PRÓXIMA BATERIA
+1534|CLASSIFICAÇÃO
+1535|Para mudar a configuração de rede, saia da conta no menu Online primeiro.
+1536|Abandonar a configuração e voltar à sala?
+1537|Sair da sessão de jogo?
+1538|Digite um apelido válido.
+1539|Digite um e-mail válido.
+1540|Digite uma senha válida.
+1541|As senhas não coincidem!
+1542|Parabéns! Este agora é um carro protótipo.
+1543|Este carro não é mais um protótipo.
+1544|Salvar e sair do modo carreira?
+1547|TREINO
+1548|NENHUM JOGO ENCONTRADO
+1549|Guarde dinheiro para entrar nas corridas!
+1550|ATIVAR SALVAMENTO AUTOMÁTICO
+1551|aguarde...
+1552|Eu poderia vencer você, mas prefiro entrar na sua equipe. Que tal?
+1553|Perto de mim, Los Gatos parecem gatinhos. Me deixe entrar na sua equipe.
+1554|Você precisa da ajuda de um profissional. Que tal eu entrar na equipe?
+1555|Vamos nos juntar, correr em equipe e faturar alto!
+1556|Me deixe entrar na equipe e levo vocês a outro nível. O que me diz?
+1557|Me deixe entrar na equipe e vamos mostrar como se faz.
+1558|GANHO POSSÍVEL
+1559|APELIDO
+1560|SELECIONAR
+1561|ACESSO
+1562|ALTA VELOCIDADE
+1563|ZERINHO
+1564|CAVALO DE PAU
+1567|BUMERANGUE
+1568|GIRO EM J
+1569|DRIFT
+1570|Sair da corrida
+1571|trocar carro
+1572|Anexo de voz
+1573|Enviar com anexo de voz?
+1574|reproduzir
+1575|parar
+1576|gravar
+1577|ENVIANDO...
+1578|COMPARECER
+1579|aceitar
+1580|OLHAR (ESQ./DIR.)
+1582|SALVAR
+1583|Tem certeza de que quer sair da conta?
+1586|Há um pedido para entrar em um jogo existente. Deseja entrar?
+1588| convida você para entrar em 
+1591|AGUARDE
+1592|O cabo de rede não está conectado. Verifique os cabos e tente de novo.
+1593|REPARAR CARRO
+1594|Você precisa reparar o carro antes de levá-lo a um evento.
+1595|Este carro está danificado demais para correr.
+1596|CLASSIFICAÇÃO
+1597|Corrida em andamento - entrando como espectador
+1598|Se sair agora, a sessão acabará para todos os jogadores. Tem certeza?
+1599|Se sair, você perde a corrida e o carro.
+1600|ÚLTIMA CORRIDA
+1601|Não foi possível carregar o piloto.
+1602|Não foi possível carregar o replay.
+1603|Não foi possível carregar os recordes.
+1604|O salvamento está desativado.
+1605|MELHORES DADOS
+1606|SUA POSIÇÃO
+1607|Sair do modo carreira?
 1608|Sair para o Windows
 1609|RESTAURAR PADRÕES
 1610|BUSCANDO...
 1611|SALVANDO...
+1612|CORRIDAS
+1613|Não é possível comprar. Você atingiu o número máximo de carros.
+1614|Não é possível entrar. Você atingiu o número máximo de carros.
+1615|Bloquear para sempre pedidos de 
+1616|A corrida termina em 
+1617| segundos
+1618| é necessário
+1620|O cabo de conexão pode estar desconectado. Verifique o cabo e tente de novo.
+1621|Acesse www.gamespyid.com para gerenciar sua conta.
+1622|Digite o código de acesso de 
 1623|AJUDA
+1624|Enviar reclamação. Tem certeza?
+1625|Há pilotos demais! Exclua um piloto existente.
+1626|Não é possível mostrar todos os jogos salvos! Mostrando os primeiros 
+1627|Falha ao salvar! Há replays demais!
+1628|Os recordes existentes estão danificados! Substituir?
+1629|Não foi possível obter as estatísticas. Tente mais tarde.
+1630|DANIFICADO
+1631|em uma sessão de jogo
+1633|NOVO LÍDER
 1634|SAIR
+1635|Esta sessão está cheia
+1636|Desafio pelo direito de organizar. Se vencer, você poderá criar seus próprios eventos de corrida.
+1637|Senha inválida para este e-mail
+1638|CHAMANDO
+1639|Página acima
+1640|Página abaixo
+1641|Criar / editar
+1642|Tipo
+1643|Mensagem ofensiva
+1644|Se continuar, os dados da conta Gamespy serão perdidos! Deseja continuar?
+1645|A conexão com o anfitrião falhou.
+1646|Criar/editar configuração de rede
 1647|NOVO JOGO
 1648|detalhes
 1649|OCULTAR
@@ -107,12 +755,111 @@
 1654|PAUSA
 1655|AVANÇAR
 1656|SAIR
+1657|enviar
+1660|Seu apelido não está neste placar!
 1661|MODO LAN
 1662|TOTAL: 
+1663|Aviso. Você vai enviar estes dados pela rede. Tem certeza?
+1665|REPLAY DANIFICADO
 1666|cancelar
 1667|voltar
+1669|Desconectando da rede...
+1670|Entrando na conta...
+1671|O cabo de rede não está conectado. Verifique os cabos e tente de novo.
+1672|Conectando à rede e autenticando usuário e senha...
+1675|Falha na autenticação. Tentar de novo?
 1677|VOLANTE
+1678|Ocorreu um erro de rede.
+1679|Você precisa ganhar o respeito de TK, dos URBAN MAULERZ, vencendo corridas em CIRCUITO. Entre no evento destacado no calendário.
+1680|Você precisa ganhar o respeito de BIGGI, da AWB, vencendo ARRANCADAS ou corridas em CIRCUITO. Entre no evento destacado no calendário.
+1681|Você precisa ganhar o respeito de SUE YEN, das VIXENS, indo a eventos de EXIBIÇÃO. Entre no evento destacado no calendário.
+1682|Você precisa ganhar o respeito de MARIA, das WILD CATS, colocando seus COMPANHEIROS em uma corrida. Entre no evento destacado no calendário.
+1683|Seu MELHOR CARRO se valorizou. Ganhe respeito mostrando-o a JACK, da OMEGA TAU. Entre no evento destacado no calendário.
+1684|Sua COLEÇÃO DE CARROS se valorizou. Ganhe respeito mostrando-a a MELODY, da PUBLIC CHAOS. Entre no evento destacado no calendário.
+1685|Você precisa ganhar o respeito de POPPA ZEE, dos LORDZ, apostando alto em corridas. Entre no evento destacado no calendário.
+1686|Você precisa ganhar o respeito de CARLOS, da LEGION, vencendo corridas VALENDO O CARRO. Use o celular para marcar uma.
+1687|Você está com pouco dinheiro. Entre em eventos grátis para faturar. Entre no evento destacado no calendário.
+1688|Você pode ganhar respeito em um desafio de equipe. Use o celular para marcar.
+1689|Você pode ganhar mods PROTÓTIPO raros em eventos PATROCINADOS. Entre no evento destacado no calendário.
+1690|Você precisa comprar um carro! Vá à concessionária e escolha um.
+1691|Talvez seja hora de melhorar seu carro. Você liberou estes mods.
+1692|Agora que você tem dinheiro, organize seus próprios eventos. Basta escolher um dia vazio no calendário.
+1694|IMPRESSIONE OS URBAN MAULERZ
+1695|IMPRESSIONE A AWB
+1696|IMPRESSIONE AS VIXENS
+1697|IMPRESSIONE AS WILD CATS
+1698|IMPRESSIONE A OMEGA TAU
+1699|IMPRESSIONE A PUBLIC CHAOS
+1700|IMPRESSIONE OS LORDZ
+1701|IMPRESSIONE A LEGION
+1702|GANHE MAIS DINHEIRO
+1703|DESAFIO DE EQUIPE
+1704|MODS PROTÓTIPO
+1705|COMPRE UM CARRO
+1706|MELHORE SEU CARRO
+1707|ORGANIZE SEUS EVENTOS
+1709|Vencendo corridas em circuito, você também ganha respeito de outras equipes.
+1710|Para ir bem nas arrancadas, use NITRO, bons pneus e um aerofólio traseiro.
+1711|Quanto mais valioso o carro, mais pontos você ganha em eventos de EXIBIÇÃO.
+1712|Quanto mais seus COMPANHEIROS correrem, melhores ficarão. Dê bastante treino a eles.
+1713|JACK respeitará você mais a cada melhoria no seu carro.
+1714|Modifique seus carros ou compre novos para valorizar sua COLEÇÃO.
+1715|Para impressionar mesmo, aposte pelo menos 10% do seu dinheiro. Apostando com outros pilotos, você também consegue o telefone deles.
+1716|AVISO: em corridas valendo o carro, os líderes sempre tentam ganhar seu carro mais potente.
+1717|Você também pode ganhar dinheiro apostando em corridas, com outros pilotos ou vendendo carros.
+1718|Cada desafio de equipe concluído aumenta seu respeito mínimo em 50 pontos.
+1719|Com 4 ou mais mods PROTÓTIPO, seu carro é considerado um PROTÓTIPO e pode entrar nos eventos especiais de PROTÓTIPOS.
+1720|Se não puder comprar um carro, aposte em corridas para levantar dinheiro.
+1721|Vencer corridas libera mods mais rápido. Ao modificar, tente deixar o carro no topo da classe. Não é bom correr com um carro no fundo da classe.
+1722|Você lucra mais organizando eventos em pistas mais caras.
+1724|SAIR DO EVENTO
+1725|SELECIONAR
+1726|BODY KIT LIBERADO
+1727|Novo para-choque dianteiro liberado
+1728|Novo para-choque traseiro liberado
+1729|Novo capô liberado
+1731|Nova saia lateral liberada
+1732|NEONS LIBERADOS
+1733|NEONS liberados para
+1734|PINTURA METÁLICA LIBERADA
+1735|PINTURA METÁLICA liberada para
+1736|PINTURA PEROLIZADA LIBERADA
+1737|PINTURA PEROLIZADA liberada para
+1738|Nome inválido.
+1739|DESAFIO
+1740|VALENDO O CARRO
+1741|EXIBIÇÃO
+1742|CORRIDA PONTO A PONTO
+1743|CORRIDA EM CIRCUITO
+1744|CORRIDA DE ARRANCADA
+1745|MISTO
+1746|DESAFIO DE TEMPO DE VOLTA
+1747|DESAFIO DA VOLTA PERFEITA
+1748|DESAFIO DE VELOCIDADE
+1749|DESAFIO DE EXIBIÇÃO
+1750|Ver o novo desempenho no dinamômetro?
+1751|LIBERAR: 
+1752|FILTRO DE AR: aumenta a potência do motor.
+1753|SUSPENSÃO: mais estabilidade. Permite curvas mais rápidas.
+1754|ESCAPAMENTO: aumenta a potência do motor.
+1755|FREIOS: reduzem a distância de parada. Permitem frear mais tarde nas curvas.
+1756|PNEUS: aumentam a aderência. Permitem curvas mais rápidas.
+1757|TURBO: aumenta a potência do motor.
+1758|NITRO: explosões curtas de potência extra.
+1759|PARA-CHOQUE DIANTEIRO: aumenta a pressão aerodinâmica e a aderência.
+1760|CAPÔ: mod de estilo.
+1761|SAIA LATERAL: mod de estilo.
+1762|PARA-CHOQUE TRASEIRO: mod de estilo.
+1763|AEROFÓLIO: aumenta a pressão aerodinâmica e a aderência.
+1764|RODAS: mod de estilo.
+1765|PINTURA: mod de estilo.
+1766|NEON: mod de estilo.
+1767|Habilidade
+1768|Limite de habilidade
+1769|Compostura
+1770|Limite de compostura
 1771|ÚLTIMA VOLTA
+1772|LIBERAR MOD
 1773|PARCIAL
 1774|TERMINOU
 1775|BATEU
@@ -126,19 +873,206 @@
 1783|Ganhando a aposta!
 1784|Perdendo a aposta!
 1785|Dano causado!
+1786|CONFIRMAR NOVA COR DO CARRO
+1787|MUDANÇA DE CLASSE
+1788|NOVOS MODS LIBERADOS
+1789|Mods liberados para 
+1790|ESCOLHA OS PILOTOS: 
+1791|CLASSE
+1792|MELHORIA
+1793|DIRIGIBILIDADE
+1794|Ganhe mods protótipo!
+1795|Só carros protótipo
+1796|CORRIDA DE PROTÓTIPOS
+1797|EVENTO PATROCINADO
+1798|Bem-vindo a 
+1799|Nenhuma melhoria disponível!
+1800|Corra com este carro para liberar ou ganhar mais mods
+1801|O desempenho deste carro está no máximo
+1802|Entrar no evento? Taxa:
+1803|Colecione mais de 50 carros REAIS e mais de 100 mods REAIS.
+1804|Personalize sua máquina de 7,5 TRILHÕES de maneiras.
+1805|Sinta a diferença a cada mudança.
+1806|Negocie e suba na vida na dura cena de Angel City.
+1807|Monte sua equipe e mostre quem manda. 
+1808|Faça por 'respeito' e faça do seu jeito.
+1809|Arrisque seu xodó em um duelo online.
+1810|Agite a galera com zerinhos, cavalos de pau e giros de 360. 
+1811|Abra o capô do verdadeiro jogo de corrida das ruas em maio de 2005.
+1812|Entre no Juiced!
+1814|CORRIDA VALENDO O CARRO
+1815|TEMPO DE VOLTA
+1816|VOLTA PERFEITA
+1817|DESAFIO DE VELOCIDADE
+1818|EXIBIÇÃO
+1819|Faça manobras e truques estilosos!
+1820|Pts
+1821|Meses
+1822|IMPORTANTE: a EQUIPE vencedora é a primeira a cruzar a linha com TODOS os carros.
+1823|TODO O PROGRESSO DO JOGO SERÁ PERDIDO.
+1824|Comprar este celular por 
+1825|Não é possível comprar. Dinheiro insuficiente.
+1826|Criar evento. Custo: 
+1827|Cancelar a criação do evento?
+1828|REEMBOLSO DO MOD ATUAL
+1829|PREÇO DO NOVO MOD
+1830|DIANTEIRA
+1831|TRASEIRA
+1832|4X4
+1833|Instalar mod. Custo 
+1834|CLASSE
+1835|VALOR
+1836|GASTO
+1837|GANHOS
+1838|LUCRO
+1839|TOTAL DE CORRIDAS
+1840|CORRIDAS EM CIRCUITO
+1841|ARRANCADAS
+1842|EXIBIÇÕES
+1843|CORRIDAS VALENDO O CARRO
 1844|REDUZA
 1845|FREIE AGORA!
 1846|IR PARA A CORRIDA!
+1847|NOVO CARRO LIBERADO
+1848|Novo carro liberado na corrida personalizada
+1849|Procure as luzes VERDES nas curvas: elas mostram o ápice.
+1850|O nitro aumenta muito a potência e a aceleração do carro!
+1851|Lembre-se: se bater e danificar outros carros, você perde respeito!
+1852|Nas curvas, a melhor estratégia é entrar devagar e sair rápido.
+1853|Fazer drift nas curvas é bonito, mas costuma frear o carro demais!
+1854|Andar colado nos outros pilotos os deixa estressados. Estressados, eles erram mais!
 1855|Guarde o nitro para as retas de alta velocidade!
+1856|Aerofólios aumentam a pressão aerodinâmica e a aderência, e melhoram curvas e tração em alta velocidade.
+1857|Não gaste todo o nitro de uma vez. Guarde um pouco para a reta final.
+1858|Fique de olho nas dicas das telas de carregamento!! :o)
+1859|Você sabia? - Você pode levar os carros e a equipe da carreira para o online e correr com amigos.
+1860|Você sabia? - Você pode entrar em corridas online valendo o carro e ganhar carros para sua carreira.
+1861|Você sabia? - Você pode se exibir online contra seus amigos.
+1862|Se estiver com pouco dinheiro, você pode vender alguns carros.
+1863|Conclua os desafios dos líderes para ganhar mais respeito. Veja os detalhes no celular.
+1864|Seus pilotos melhoram a cada corrida de que participam.
+1865|Ganhe mods protótipo exclusivos entrando nos eventos patrocinados do calendário.
+1866|Ligue para outros líderes pelo celular para marcar corridas valendo o carro
+1867|Organize seus próprios eventos escolhendo um dia vazio no calendário.
+1868|Aposte com outros pilotos no grid e eles entrarão nos seus contatos.
+1869|Veja os Dados da Carreira para acompanhar seu progresso em detalhes.
+1870|Não sabe o que fazer? Escolha 'Conselho' no menu da carreira.
+1871|A classe depende só da potência. 199 BHP é o topo da classe 8, mas 202 BHP deixa você no fundo da classe 7.
+1872|Mesmo perdendo, não desista. Quanto mais atrás você ficar, mais respeito perderá.
+1873|Ao liderar, aumentar a vantagem rende ainda mais respeito.
+1874|Você sabia? - Você pode só comparecer a um evento e apostar nos outros pilotos.
+1875|Você sabia? - Você não precisa correr sempre. Inscreva um piloto da equipe e assista à ação.
+1876|Cuidado! - Corridas valendo o carro sempre arriscam seu carro mais potente.
+1877|Tente ter carros de todas as classes. Assim você poderá entrar em mais corridas do calendário.
+1878|Procure as áreas de MANOBRA BÔNUS na pista. Complete a manobra para ganhar pontos extras.
+1879|Exiba-se em um carro bem modificado para aumentar o MULTIPLICADOR DO CARRO
+1880|SÓ ASSISTIR
+1881|SEM CARRO DISPONÍVEL - SÓ ASSISTIR
+1882|SEM CARRO
+1883|RESPEITO INSUFICIENTE
+1884|DINHEIRO INSUFICIENTE
+1885|EVENTO ENCERRADO
+1887|FALTAM COMPANHEIROS - SÓ ASSISTIR
+1888|SÉRIE NOVATO
+1889|SÉRIE JUICE GAMES
+1890|SÉRIE MEIA-NOITE
+1891|SÉRIE DE DESAFIOS
+1892|SÉRIE PONTO A PONTO
+1893|SÉRIE IMPORTADOS
+1894|SÉRIE V8 MODERNOS
+1895|SÉRIE TRAÇÃO INTEGRAL
+1896|SÉRIE MUSCLE AMERICANO
+1897|SÉRIE SUPERCARROS JAPONESES
+1898|SÉRIE GRANDE FINAL
+1899|CORRIDA FINAL LIBERADA
+1900|Parabéns, você liberou a corrida final desta série. Há novos carros e pistas na CORRIDA PERSONALIZADA.
+1901|SÉRIE CONCLUÍDA
+1902|Parabéns! Série ARCADE concluída. Há novas pistas bônus na CORRIDA PERSONALIZADA.
+1903|NOVA SÉRIE LIBERADA
+1904|Parabéns, a próxima série ARCADE foi liberada. Há novos carros e pistas na CORRIDA PERSONALIZADA.
+1905|ARCADE CONCLUÍDO!
+1906|Parabéns! SÉRIE BÔNUS DOS DESENVOLVEDORES LIBERADA. Mods protótipo agora na CORRIDA PERSONALIZADA.
 1907|NENHUM
+1908|PADRÃO
+1909|PROTÓTIPO
 1910|TODOS OS CARROS
+1911|VER O TUTORIAL DE EXIBIÇÃO?
 1912|MANOBRA BÔNUS!
 1913|CONTINUAR
 1914|VOZ
 1915|MULTIPLICADOR MÁXIMO
+1916|SALVAR ESTE VISUAL. O VISUAL ATUAL DA EQUIPE SERÁ SUBSTITUÍDO!
+1917|APLIQUE O VISUAL DA EQUIPE A ESTE CARRO.
+1918|ORGANIZE SEU PRÓPRIO EVENTO NESTE DIA.
+1919|ESTE VISUAL JÁ ESTÁ SALVO
+1920|ESTE VISUAL JÁ ESTÁ APLICADO
+1921|IR PARA O EVENTO?
+1922|ENTRAR NA EXIBIÇÃO
+1923|ENTRAR NO DESAFIO
+1924|ENTRAR NA ARRANCADA
+1925|ENTRAR NA CORRIDA
+1926|CORRER VALENDO O CARRO
+1927|ASSISTIR À ARRANCADA
+1928|ASSISTIR À CORRIDA
+1929|APOSTA
+1930|COMPRAR PINTURA
+1931|DESCARTAR MUDANÇAS DE PINTURA
+1933|CRIAR PARTIDA
+1934|Todo o progresso salvo deste piloto será excluído.
+1935|VOCÊ PRECISA DE UM CARRO DA CLASSE 
+1936|APOSTAR NO CARRO
+1937|APOSTAR COM PILOTO
+1938|CARROS COM MODS PROTÓTIPO NÃO PODEM SER VENDIDOS!
+1939|Parabéns! Carreira 100% concluída. Mods protótipo liberados para TODOS os carros! SÉRIE BÔNUS NITRO EXTREMO LIBERADA!
 1940|VOLTA
 1941|MINUTO
+1942|Queda de energia ou de conexão também fará você perder o carro. Deseja mesmo continuar?
+1943|DESENVOLVEDORES BRONZE 1
+1944|DESENVOLVEDORES PRATA 2
+1945|DESENVOLVEDORES OURO 3
+1946|DESAFIO DOS DESENVOLVEDORES 4
+1947|DESAFIO DOS DESENVOLVEDORES 5
+1948|SÉRIE NITRO EXTREMO
+1949|SÉRIE NITRO EXTREMO
+1950|SÉRIE NITRO EXTREMO
+1951|SÉRIE NITRO EXTREMO
+1952|SÉRIE NITRO EXTREMO
 1953|VOLTAR
 1954|DADOS DO PILOTO
+1955|Um benfeitor anônimo doou a você uma grande quantia.
+1956|Um parente rico morreu e deixou para você muito dinheiro e um gato.
+1957|Você vendeu sua coleção de DVDs e levantou uma boa quantia.
+1958|Seus amigos fizeram um evento beneficente para tuneiros necessitados e levantaram uma boa quantia.
+1959|A equipe do Juiced ficou com pena de você, fez uma vaquinha e juntou uma boa quantia.
+1960|Um fanático por carros anônimo teve pena de você e reparou todos os seus carros de graça.
+1961|Você ligou para seu tio rico Bob. Depois de alguma insistência, ele aceitou reparar todos os seus carros.
+1962|Um estranho chamado Sr. Wolf apareceu e pagou o reparo de todos os seus carros.
+1963|Houve relatos de luzes estranhas no céu ontem à noite. Hoje de manhã todos os seus carros estão misteriosamente reparados.
+1964|A equipe do Juiced ficou com pena de você e reparou todos os seus carros de graça.
+1965|VOCÊ PRECISA DE UM CARRO DESTA MARCA
+1966|VOCÊ PRECISA DE UM CARRO DESTA REGIÃO
+1967|OFFLINE
+1968|REPRODUZINDO
+1969|Desafios de equipe. Acesse-os pelo celular. Você precisa ter o carro certo para tentar.
+1970|MENU DA CARREIRA
+1971|remover este amigo da sua lista?
+1972|Ponto a ponto (inv.)
+1973|Sua lista de amigos está vazia.
+1974|Não há outros jogadores.
 1975|DIFÍCIL
+1983|O cabo de rede não está conectado. Verifique os cabos e tente de novo.
+1985|Erro ao conectar ao provedor. Verifique a configuração de rede.
+1996|Não é possível organizar - as outras equipes não têm carros com esses critérios.
+1997|O evento será encerrado e você não poderá voltar.
+1998|Fazer aposta?
+2007|Encerrar corrida
+2008|Sair da sessão
+2011|DETALHES
+2012|VOLANTE 1
+2013|VOLANTE 2
+2014|APLICAR AUTO-MOD AO CARRO?
+2015|Falha ao entrar!
+2016|Desconectar da rede?
 2017|Gerenciar Perfis
+2018|CARREGAR
+2020|Não foi possível acessar o dispositivo de rede externo. Verifique as conexões e reconecte.

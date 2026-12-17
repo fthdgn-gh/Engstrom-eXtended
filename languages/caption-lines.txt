@@ -775,3 +775,10 @@
 772 viewhiscores:0
 773 viewhiscores:4
 774 viewhiscores:8
+775 cmscalendar:22
+776 cmscalendar:23
+777 cmscalendar:24
+778 cmscalendar:25
+779 cmscalendar:26
+780 cmscalendar:27
+781 cmscalendar:28

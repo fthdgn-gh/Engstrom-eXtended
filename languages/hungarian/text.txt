@@ -1,18 +1,26 @@
+0|KILÉPÉS A DEMÓBÓL
+1|KILÉPÉS A KARRIERBŐL
 2|FÉK
 3|GÁZ
 4|KÉZIFÉK
 5|FOKOZAT FEL
 6|FOKOZAT LE / HÁTRAMENET
 7|FOKOZAT LE
+8|FOKOZAT FEL / LE
 9|NITRÓ
 10|KAMERAVÁLTÁS
 11|AUTÓ VISSZAÁLLÍTÁSA
 12|SZÜNET
 13|KORMÁNYZÁS
+14|NÉZÉS (BAL/JOBB/HÁTRA)
+15|GÁZ / FÉK
 16|HÁTRATEKINTÉS
 17|HÁTRAMENET
+18|BALRA NÉZÉS
+19|JOBBRA NÉZÉS
 21|IRÁNYÍTÁS
 22|NYOMD MEG A START GOMBOT
+23|Nyomd meg a START gombot
 24|NYOMJ ENTERT
 29|RAJT
 30|ÚJ LEGJOBB KÖR
@@ -33,7 +41,16 @@
 45|SEBESSÉG ELÉRVE
 46|ÉRD EL A CÉLSEBESSÉGET
 47|GYORSABBAN
+48|HÁZIGAZDA
+49|A házigazda kilépett a játékból
+50|A házigazda előkészíti a versenyt. Kérlek, várj...
+51| kilépett
+52| csatlakozott
+53| (SZÜNET)
 54|Várakozás a játékosokra...
+55|Néző 
+56| megnyerte a versenyt
+57| az 1. helyen áll
 58|válassz helyszínt
 59|válassz útvonalat
 60|körök száma
@@ -49,6 +66,11 @@
 70|ÉJSZAKA
 71|DERÜLT
 72|NEDVES
+73|Vigyázat! - Sprintben csak kézi váltó van.
+74|Teljesíts 1 kört a célidőn belül, ütközés nélkül.
+75|Teljesíts 1 kört végig a célsebesség felett. 10 másodperced van elérni.
+76|Teljesíts 1 kört a célidőn belül.
+77|Mutass be látványos trükköket a pontokért. Próbálj BOOTLEG FORDULÓT, 360-as pördülést vagy FÁNKOT. Részletek a showoff oktatóvideókban.
 78|TÖKÉLETES VÁLTÁS
 79|KORAI VÁLTÁS
 80|KÉSŐI VÁLTÁS
@@ -60,8 +82,27 @@
 86|BIZTOS VAGY BENNE?
 87|KEVÉS A NITRÓ
 88|ELFOGYOTT A NITRÓ
+89|KILÉPSZ, ÉS UTOLSÓ LESZEL?
+90|KILÉPSZ, ÉS ELBUKOD A TÉTET?
+91|Válassz új gumikat
+92|Válassz új turbót
+93|Válassz új nitrórendszert
+94|Válassz új futóművet
+95|Válassz új fékeket
+96|NINCS ELÉRHETŐ
+97|FÉKPADI TESZT INDÍTÁSA
+98|ELŐKÉSZÍTÉS
+99|ELEMZÉS
+100|TESZT KÉSZ
+101|KILÉPÉS A FÉKPADRÓL
+102|GYÁRI
+103|Ez már megvan
+104|Kocsiba
 105|IGEN
 106|NEM
+107|AUTÓ MEGTEKINTÉSE
+108|A játékos csapata
+117|A JÁTÉKOS CSAPATA
 126|ÚTVONAL
 127|Fordított
 128|JANUÁR
@@ -76,27 +117,634 @@
 137|OKTÓBER
 138|NOVEMBER
 139|DECEMBER
+140|Csapatkihívás
+141|Kocsiba
+142|Showoff
+143|Pontból pontba
+144|Körpálya
+145|Sprint
+146|Vegyes
+147|CSAPATKIHÍVÁS
+148|KOCSIBA
+149|SHOWOFF
+150|PONTBÓL PONTBA
+151|KÖRPÁLYA
+152|SPRINT
+153|VEGYES
+154|Pont
+155|KÉSZPÉNZ
+156|Következő esemény
+157|Nincs következő esemény
+158|Nap
+159|Ugrás a következő eseményre
+160|Irány az esemény
+161|OK
+162|válassz versenyt
+163|esemény elhagyása
+164|Nincs
+165|Ingyenes
+166|ESÉLYEK
+167|Játékos
+168|2. játékos
+169|Csapatom
+170|Versenyző
+171|ÖSSZES NYEREMÉNY
+172|Tisztelet
+173|Minimális tisztelet
 174|Körök
 175|KÖRÖK
 176|Pontszám
 177|Idő
 178|Sebesség
 179|NORMÁL
+180|Nyitott karriermód
+181|TÍPUS
+182|NYEREMÉNY
+183|Egy az egyhez
 184|Nincs
+185|Térség
+186|Márka
+187|Modell
+188|Nincs
+189|Japán
+190|USA
+191|Európa
+192|Ausztrália
+193|Nincs
 211|NINCS
+264|Balfék
+265|Menő
+266|Haver
+267|Hős
+268|Az utca istene
+269| RÉSZVÉTELI jogot ad az eseményeire
+270| VERSENYZÉSI jogot ad az eseményein
+271| KOCSIBA menő versenyekre ad jogot
+272| RENDEZÉSI jogot ad neked
+273| visszavonja a RÉSZVÉTELI jogodat
+274| visszavonja a VERSENYZÉSI jogodat
+275| visszavonja a KOCSIBA menő versenyekre szóló jogodat
+276| visszavonja a RENDEZÉSI jogodat
+277| bírja az autógyűjteményedet.
+278| szerint király az autód.
+279| elismeri a csapatodat.
+281| tiszteli a körpályás tudásodat.
+282| szerint király vagy sprintben.
+283| odavan a fogadásaidért.
+284| értékeli a showoff tudásodat.
+285| kedveli a kocsiba menő versenyeidet.
+286| élvezi az eseményeidet.
+287| lenézi az autógyűjteményedet.
+288| szerint gáz az autód.
+289| nincs oda a csapatodért.
+290| utálja, hogy ennyi kárt okozol.
+291| kineveti a körpályás tudásodat.
+292| szerint pocsék vagy sprintben.
+293| nincs oda a fogadásaidért.
+294| szerint pocsék a showoff tudásod.
+295| nem kedveli a kocsiba menő versenyeidet.
+296| nem élvezi az eseményeidet.
+297|Autógyűjtemény
+298|Legjobb autó
+299|Csapatteljesítmény
+301|Körpályás versenyzés
+302|Sprintversenyzés
+303|Fogadás
+304|Showoff tudás
+305|Kocsiba menő versenyek
+306|Menő események
+307|: nőtt a vezetési tudása.
+309|: nőtt a koncentrációja.
+310|: csökkent a vezetési tudása.
+312|: csökkent a koncentrációja.
+313|HÍVÁS VÉGE
+314|NÉVJEGYEK
+315|Felveszed a csapatba?
+319|Beszállsz a csapatomba?
+321|Házigazda-kihívás?
+324|Menjünk kocsiba?
+327|MENJÜNK KOCSIBA.
+328|Vágjunk bele.
+329|Felejtsd el, haver.
+331|KIHÍVÁS ELFOGADÁSA.
+333|Rendben.
+334|EHHEZ A KIHÍVÁSHOZ MEG KELL VENNED A MEGFELELŐ AUTÓT.
+335|ÜZENET TÖRLÉSE
+336|ÚJ ÜZENET
+337|Kombó
+338|Teljesítve
+340|Nagy sebesség
+341|Nagy sebesség (hátra)
+342|Bal fánk
+343|Jobb fánk
+344|Bal fánk (hátra)
+345|Jobb fánk (hátra)
+346|Bootleg forduló
+347|Jobb 360
+348|Bal 360
+349|Jobb 180
+350|Bal 180
+351|Bumeráng
+352|Jobb J-forduló
+353|Bal J-forduló
+354|Drift
+355|Nitrós drift
+356|Bukás!
+357|Óriási bukás!
+358|Totálkár!
+371|Unalmas!!
+372|KÖRIDŐ-KIHÍVÁS
+373|TÖKÉLETES KÖR KIHÍVÁS
+374|SEBESSÉGKIHÍVÁS
+375|SHOWOFF KIHÍVÁS
+376|SZÉP MUNKA
+377|MEGSÉRÜLT AZ AUTÓ
+378|LEJÁRT AZ IDŐ
+379|TÚL LASSÚ VAGY
+380|NEM ÉRTED EL A CÉLSEBESSÉGET
+381|KIHÍVÁS TELJESÍTVE
+382|SIKERTELEN KIHÍVÁS
+383|Hátralévő napok
+384|Legalább ennyi kell
+385|Jelenlegi
+386|Vereségek száma kevesebb mint
+387|Készpénz több mint
+388|Autók száma
+389|Saját autó
+390|Fogadási nyereség több mint
+391|Versenynyeremény több mint
+392|Győzelmek
+393|Versenyek itt:
+394|Megnyert autók
+395|Arcade / egyéni mód megnyitva
+396|Több pénzed lett
+397|Most már mindenki tisztel
+398|Most már minden autó a tiéd
+399|Most már teljes a csapatod
+400|Karaktertesztmód bekapcsolva
+401|Minden verseny megnyerése bekapcsolva
+402|Minden csalás bekapcsolva
+403|Nehéz
+404|Puha
+405|Játékos eltalálva
+406|Szponzorált
+407|Prototípust nyertél
+408|Futómű
+409|Kipufogó
+410|Nitró
+411|Turbó
+412|Felnik
+413|Fékek
+414|Gumik
+415|HANGRENDSZER
+416|Szívórendszer
+417|Váltó
+418|Kocsiba
+419|Kihívás
+420|Házigazdaverseny
+421|Prototípus
+422|Visszalépés
+423|: AUTÓJA
+424|A TE AUTÓD
+425|NYERTES FOGADÁS
+426|VESZTES FOGADÁS
+427|AUTÓT NYERTÉL
+428|ELVESZTETTED AZ AUTÓT
+429|Tuning kész
+430|Karbantartás kész
+431|Nem kell karbantartás
+432|N/A
+433|Kilépsz a visszajátszásból?
+435|Mented a visszajátszást?
+436|Sikeres mentés.
+437| elismeri a magas tétedet.
+438| kineveti az alacsony tétedet.
+439| bosszús, mert visszaléptél.
+440| túl sokat várt.
+441| örül, hogy elfogadtad a tétet.
+442| elismeri a magas tétedet.
+443| elismeri a magas tétedet.
+444| kineveti az alacsony tétedet.
+445|Új
+446|Foglalt
+447|Kitűnő
+448|Jó
+449|Gyenge
+450|autógyűjtemény
+452|autó eladása
+453|AUTÓ SZERVIZELÉSE
+454|AUTÓ MEGVIZSGÁLÁSA
+455|AUTÓ ELADÁSA
+456|Oldal
+457|Autó eladva
+458|Autó megvéve
+459|VÁSÁRLÁS
+460|Megveszed ezt az autót? Ár:
+461|Eladod ezt az autót? Ár:
+462|Megjavíttatod ezt az autót? Ár:
+463|Eladás
+464|Alacsony
+465|Közepes
+466|Magas
+467|Nincs
+468|Enyhe
+469|Mérsékelt
+470|Súlyos
+471|bekerült a telefonod névjegyei közé.
+472|ÚJ VERSENYZŐ NEVE
+473|ÚJ CSAPAT NEVE
+474|Javítás kész
+475|Az autó sérült
+476|Nincs
+477|Nem rendezhetsz - itt nincs elég tiszteleted
+478|Nem rendezhetsz - nincs elég pénzed
+479|Nem rendezhetsz - legalább egy verseny kell
+480|Nem rendezhetsz - legalább 2 csapatnak kell jönnie
+481|Részvétel
+482|Nevezési díj
+483|Különleges esemény: 
+485|Korlátlan
+486|Biztosan kirúgod:
+487|, van egy gyönyörű autóm, ha érdekel.
+488|, van pár menő eladó kocsim. Gyere, nézd meg.
+489|, több erő kell, haver? Gyere, nézd meg a legújabb autóimat.
+490|, ma szuper autóim vannak. Nézd meg őket.
+492|SZÓLÓ
+493|2,2,2 CSAPATVERSENY
+494|3-3 ELLENI CSAPATVERSENY
+495|KÖRIDŐ
+496|TÖKÉLETES KÖR
+497|SEBESSÉG
+498|SZÓLÓ
+499|SHOWOFF
+500|VERSENY
+501|SPRINT
+502|PONTBÓL PONTBA
+503|KOCSIBA
+504|LEJÁTSZÁS
+505|GYORSTEKERÉS
+506|LASSÍTÁS
+507|SZÜNET
+514|Nincs csatlakoztatva a hálózati kábel. Ellenőrizd a kábeleket, és próbáld újra.
+516|Hiba a szolgáltatóhoz való csatlakozáskor. Ellenőrizd a hálózati beállításokat.
+520|Ha továbblépsz, a nem mentett előrehaladás elvész. Folytatod?
+522|Csatlakozás a hálózathoz...
+523|Csatlakozva a hálózathoz.
+527|Hitelesítés kész, kérlek, várj...
+528|TÉT EMELÉSE
+529|TÉT CSÖKKENTÉSE
+530|TÉT ELFOGADÁSA
+531|TÉT ELUTASÍTÁSA
+532|ÁTTEKINTÉS
+533|NŐTT A TISZTELET
+534|CSÖKKENT A TISZTELET
+535|ÚJ JOGOSULTSÁG
+536|ELVESZTETT JOGOSULTSÁG
+537|PROTOTÍPUS ALKATRÉSZT NYERTÉL
+538|MEGNYERT CSAPATKIHÍVÁS
+539|MINIMÁLIS TISZTELET +50
+540|JAVULT A VERSENYZŐ TUDÁSA
+541|ROMLOTT A VERSENYZŐ TUDÁSA
+542|Megnyitva
+543|Auto-tuning megnyitva: 
+544|Pálya megnyitva: 
+545|Autósorozat megnyitva: 
+546|Új útvonalak megnyitva
+547|1. SZINT
+548|2. SZINT
+549|3. SZINT
+550|PROTOTÍPUS
+551|ÚJ VERSENYZŐ LÉTREHOZÁSA
 552|KÉSZ
+553|T.K. autójának javítási számlája 
+554|FUTAM
+555|sprint ranglista
+557|KÖRIDŐ
+559|AUTÓ
+560|PÁLYA
+561|ÚTVONAL
+562|KERÜLET
+563|VILÁGRANG
+564|GYŐZELMEK
+565|VERESÉGEK
+566|SZAKADÁSOK
+567|CSAPAT
+568|PONTSZÁM
+569|KÉSZPÉNZ
+570|ÉRTÉK
+571|SEBESSÉG
+572|SÉRÜLÉS/VERSENY
+573|JAVÍTÁS KÖLTSÉGE
+574|VÉGSEBESSÉG
 575|Nincs
+586|1. útvonal
+587|2. útvonal
+588|3. útvonal
+589|4. útvonal
+590|1. útvonal (F)
+591|2. útvonal (F)
+592|3. útvonal (F)
+593|4. útvonal (F)
+595|Körpálya
+596|Sprint
+597|Showoff
+598|Pontból pontba
+599|Showoff
+600|Sprint
+601|Pontból pontba
+602|Hiba a statisztikák lekérésekor. Próbáld újra később.
+603|Egy különleges eseményt készülsz átugrani a naptárban.
+612|Bármelyik
+613|ÉV
+614|Elhagyod az eseményt, és tiszteletet veszítesz?
+615|FIGYELEM - Rendezési jog elvesztése
+616|FIGYELEM - Kocsiba menő versenyek jogának elvesztése
+617|FIGYELEM - Versenyzési jog elvesztése
+618|FIGYELEM - Részvételi jog elvesztése
+619|Rendezési jog elvesztése
+620|Kocsiba menő versenyek jogának elvesztése
+621|Versenyzési jog elvesztése
+622|Részvételi jog elvesztése
+627|ESEMÉNYNAPTÁR:   Itt böngészheted a versenyeseményeket, és nevezhetsz rájuk.
+628|GARÁZS:    Itt szervizelheted, veheted és adhatod el az autókat.
+629|TISZTELET ÁLLÁSA:   Nézd meg, mit gondolnak rólad a többiek, és tudj meg róluk fontos dolgokat.
+630|CSAPATKÉPERNYŐ:   Tanulmányozd a társaid adatait. Rúgd ki őket, ha nem vagy elégedett.
+631|MOBILTELEFON:   Hívd fel az ismerőseidet. Hívj ki más csapatokat, vagy menj kocsiba egy csapatvezetővel!
+632|RAJTRÁCS:   Nézd meg a többi autót és versenyzőt, a BHP-t és a statisztikákat. Ha van elég pénzed, fogadhatsz is: válassz egy autót a rajtrácsról.
+633|AUTÓVÁLASZTÁS:   Válaszd ki a nevezett autókat, és oszd ki őket a csapatodnak. Újbóli kiválasztással leveheted az autót. Verseny előtt itt is megnézheted és szervizelheted őket.
+634|VERSENYZŐK KIVÁLASZTÁSA:   Válaszd ki, kik induljanak ezen a versenyen. Újbóli kiválasztással leveheted őket.
+635|ESEMÉNYRENDEZÉS:   Az egyik csapat rendezési jogot adott neked. Válassz egy üres napot a naptárban, és rendezd meg a saját versenyedet!
+636|AUTÓVÁLASZTÁS:   Válaszd ki, mely autókat viszed az eseményre.
+637|VERSENYESEMÉNY:   Egy versenyeseményen vagy. Balra a versenyek listáját, jobbra a kijelölt verseny részleteit látod.
+638|VÁLASSZ AUTÓT: Válaszd ki az autót, amelyet vezetni szeretnél. Egyetlen gombnyomással automatikusan tuningolhatod.
+640|Add meg a neved a rekordtáblához.
+641|Új leggyorsabb köridőd van! 
+642|Új leggyorsabb köridőd van! 
+643|Rekordsebességet értél el! 
+644|Új leggyorsabb köridőd van! 
+645|Új rekordod van! 
+646|Új leggyorsabb köridőd van! 
+647|Új leggyorsabb időd van! 
+648|Új leggyorsabb időd van! 
+649|leggyorsabb kör. 
+650|Új leggyorsabb köridőd van! 
+651| A statisztikák feltöltve.
+652|Válaszd ki a kívánt trükköt.
+653|Gyorsíts legalább 55 km/h-ra (35 mph), húzd be a kéziféket, és kormányozz teljesen a kívánt irányba. Amikor az autó 180 fokot fordult, adj teljes gázt hátramenetben.
+654|Hasonló a 180-as pördüléshez: gyorsíts fel, húzd be a kéziféket, és kormányozz. 90 fok után adj teljes gázt előre. A trükkhöz nem szabad hátragurulnod.
+655|Nagy sebességnél húzd be a kéziféket, és kormányozz teljesen. 180 fok után kormányozz teljesen az ellenkező irányba, és tolass. További 180 fok után adj teljes gázt.
+656|Érd el a maximális sebességet hátramenetben, és kormányozz teljesen. 90 fok után adj teljes gázt, és kormányozz ellentétesen. Hátsókerék-hajtással ez nehéz trükk.
+657|Tartsd a féket, és adj teljes gázt, majd engedd el a féket, és kormányozz teljesen: az autó fánkozni kezd. Elsőkerék-hajtással csak hátramenetben megy. Egyes összkerekesek nem képesek rá.
+658|A drifthez oldalazva kell csúsznod. Gyorsíts fel, és vágódj be agresszívan a kanyarba. Minél tovább tartod a driftet, annál több pontot kapsz.
+659|Próbálj ki különböző trükk-kombinációkat a még több pontért.
+660|Szükséged van egy karriermentésre
+661|Nincs elég csapattársad
+662|Nincs elég autód ebben a teljesítménytartományban
+663|Nincs elég autód ebből a térségből
+664|Nincs elég autód ettől a gyártótól
+665|Nincs autó a garázsodban
+666|Versenyez
+667|Vár
+668|Bármelyik
+669|FIGYELEM! Ez a verseny kocsiba megy. Ha veszítesz, elbukod az autódat!
+670|GRATULÁLUNK! Elnyerted az ellenfeled autóját!
+671|PECH! Elvesztetted az autódat!
+672|Versenyez
+673|Vár
+674|Bármelyik
+675|ÚJ BHP
+676|ÚJ OSZTÁLY
+677|válassz játékot
+678|játék létrehozása
+679|KERESÉS...
+680|CSATLAKOZÁS A JÁTÉKHOZ...
+681|JÁTÉK LÉTREHOZÁSA...
+682|CSATLAKOZÁS...
+683|válassz becenevet
+684|add meg a beceneved
+685|adj meg érvényes e-mail-címet
+686|válassz jelszót
+687|jelszó megerősítése
+688|add meg a jelszót
+689|ARCADE
+690|KARRIER
+691|Nyilvános
+692|Privát
+693|ADD MEG A JÁTÉK NEVÉT
+694|Barátkérés visszavonása
+695|Barátkérés küldése
+696|Némítás
+697|Némítás feloldása
+698|Pozitív visszajelzés
+699|Panaszok
+700|Jó hozzáállás
+701|Remek játék
+702|Illetlen név
+703|Csalás
+704|Kiabálás
+705|Fenyegetés vagy zaklatás
+706|Káromkodás vagy trágárság
+707|Barátkérés elfogadása
+708|Barátkérés elutasítása
+709|Barátkérések tiltása
+710|Meghívás elfogadása
+711|Meghívás elutasítása
+712|Barát törlése
+713|Csatlakozás
+714|Meghívás visszavonása
+715|Meghívás küldése
+716|G CSOPORT
+717|F CSOPORT
+718|E CSOPORT
+719|D CSOPORT
+720|C CSOPORT
+721|B CSOPORT
+722|A CSOPORT
+723|ÖSSZES AUTÓ
+724|TUNING LESZERELÉSE
+733|Jó. Mind szerelők és volt stock-car versenyzők
+734|Jó. Sprintben a legjobbak
+735|Újoncok, akik szeretnek villogni
+736|Kitűnő. Komoly csapatversenyzők
+737|Közepes. Lelkesek, és van pénzük bőven
+738|Jó. Jól ismerik őket az utcán
+739|Kitűnő
+740|Kitűnő
+741|Bármi, aminek kereke van
+742|Japán importautók
+743|Japán importautók komoly body kittel
+744|Mitsubishi importautók
+745|Toyota importautók
+746|Bármelyik
+747|Amerikai izomautók
+748|Bármelyik
+749|Piros
+750|Kék
+751|Zöld
+752|Lila
+753|Ezüst
+754|Sárga
+755|Rikító
+756|Ezüst
+757|FORDULÓ
+758|A folytatáshoz el kell fogadnod a licencszerződést.
+761|SÉRÜLT KORMÁNYMŰ
+762|SÉRÜLT TURBÓ
+763|NITRÓSZIVÁRGÁS
+764|SÉRÜLT NEONOK
+765|A BECENÉV érvénytelen
+766|Az E-MAIL érvénytelen
+767|A JELSZÓ érvénytelen
+768|Ismeretlen profil
+769|A profilt törölték
+770|Sikertelen csatlakozás
+771|A profil hitelesítése nem sikerült
+772|Győzelmek
+773|Vereségek
+774|NYEREMÉNY
+775|ZÁROLVA
+776|AUTÓSZORZÓ
+777|CÉLPONTSZÁM
+778|Csak prototípus autók logója: legalább 4 prototípus alkatrész kell hozzá. Ezeket szponzorált eseményeken nyerheted meg.
+779|Már vannak más rekordadatok. Felülírod őket?
+1485|A rekord nincs mentve. Folytatod mentés nélkül?
 1486|KI
 1487|ALACSONY
 1488|KÖZEPES
 1489|MAGAS
+1490| a versenyző mentéséhez.
+1491| a visszajátszás mentéséhez.
+1492| a rekordok mentéséhez.
+1493|ONLINE
 1495|KM/H
+1496|Sikeres törlés!
+1497|Szponzormatricák eltávolítása
+1498|Szponzormatricák megjelenítése
+1499|Teljes karbantartás
+1500|Fékek cseréje
+1501|Gumik cseréje
+1502|Nitró cseréje
+1503|Bekapcsolod az automatikus mentést, és mented a versenyződet?
+1504|Biztosan menteni akarsz?
+1507|Érvénytelen csalókód.
+1509|A játék automatikusan ment. Amíg az AUTOMATIKUS MENTÉS felirat látszik, a játék a lemezre ír. Ne kapcsold ki és ne indítsd újra a gépet.
+1512|Biztosan elhagyod a versenyeseményt?
+1513|Már van ilyen nevű versenyző!
+1516|Csatlakoztasd újra a kontrollert ehhez a porthoz: 
+1519|Bemutatja:
+1520|FEJLŐDJ KÖRPÁLYÁN
+1521|FEJLŐDJ SPRINTBEN
+1522|FEJLŐDJ SHOWOFFBAN
+1523|FEJLESZD A CSAPATODAT
+1524|FEJLESZD A LEGJOBB AUTÓDAT
+1525|FEJLESZD AZ AUTÓGYŰJTEMÉNYEDET
+1526|FOGADJ JOBBAN
+1527|MENJ TÖBBSZÖR KOCSIBA
+1528|Minden nem mentett előrehaladás elvész. Biztosan visszalépsz a címképernyőre?
+1531|Kocsiba menő versenyhez 2 játékos kell
+1532|A hálózati kábel ki van húzva.
+1533|KÖVETKEZŐ FUTAM
+1534|RANGLISTA
+1535|A hálózati beállítások módosításához előbb jelentkezz ki az Online menüben.
+1536|Elhagyod a verseny beállítását, és visszalépsz az előszobába?
+1537|Elhagyod a játékot?
+1538|Adj meg érvényes becenevet.
+1539|Adj meg érvényes e-mail-címet.
+1540|Adj meg érvényes jelszót.
+1541|A jelszavak nem egyeznek!
+1542|Gratulálunk! Ez mostantól prototípus autó.
+1543|Ez az autó már nem prototípus.
+1544|Mentesz, és kilépsz a karriermódból?
+1547|GYAKORLÁS
+1548|NEM TALÁLHATÓ JÁTÉK
+1549|Ne felejts el pénzt félretenni a nevezésekre!
+1550|AUTOMATIKUS MENTÉS BEKAPCSOLÁSA
+1551|kérlek, várj...
+1552|Le tudnálak győzni. De inkább beállnék a csapatodba. Mit szólsz?
+1553|Mellettem Los Gatos csak kiscica. Vegyél be a csapatodba.
+1554|Profi segítségre van szükséged. Mi lenne, ha beállnék a csapatodba?
+1555|Álljunk össze, nyomjuk a csapatversenyeket, és keressünk egy rakás pénzt!
+1556|Vegyél be a csapatodba, és segítek szintet lépni. Mit mondasz?
+1557|Vegyél be a csapatodba, és mutassuk meg nekik, hogy kell ezt csinálni.
+1558|LEHETSÉGES NYEREMÉNY
+1559|BECENÉV
+1560|KIVÁLASZTÁS
+1561|HOZZÁFÉRÉS
+1562|NAGY SEBESSÉG
+1563|FÁNK
+1564|BOOTLEG FORDULÓ
+1567|BUMERÁNG
+1568|J-FORDULÓ
+1569|DRIFT
+1570|Kilépés a versenyből
+1571|autócsere
+1572|Hangmelléklet
+1573|Elküldöd hangmelléklettel?
+1574|lejátszás
+1575|stop
+1576|felvétel
+1577|KÜLDÉS...
+1578|RÉSZVÉTEL
+1579|elfogadás
+1580|NÉZÉS (BAL/JOBB)
+1582|MENTÉS
+1583|Biztosan kijelentkezel?
+1586|Csatlakozási kérés érkezett egy meglévő játékhoz. Csatlakozol?
+1588| meghív ide: 
+1591|KÉRLEK, VÁRJ
+1592|Nincs csatlakoztatva a hálózati kábel. Ellenőrizd a kábeleket, és próbáld újra.
+1593|AUTÓ JAVÍTÁSA
+1594|Meg kell javítanod az autódat, mielőtt versenyeseményre viszed.
+1595|Ez az autó túl sérült a versenyhez.
+1596|RANG
+1597|Verseny folyamatban - nézőként csatlakozol
+1598|Ha most kilépsz, a játék mindenkinek véget ér. Biztosan kilépsz?
+1599|Ha kilépsz, elveszíted a versenyt és az autódat.
+1600|UTOLSÓ FUTAM
+1601|A versenyző nem tölthető be.
+1602|A visszajátszás nem tölthető be.
+1603|A rekordok nem tölthetők be.
+1604|A mentés ki van kapcsolva.
+1605|LEGJOBB ADATOK
+1606|A TE HELYEZÉSED
+1607|Kilépsz a karriermódból?
 1608|Kilépés a Windowsba
 1609|ALAPÉRTÉKEK VISSZAÁLLÍTÁSA
 1610|KERESÉS...
 1611|MENTÉS...
+1612|VERSENYEK
+1613|Nem vehetsz autót. Elérted a megengedett maximumot.
+1614|Nem mehetsz kocsiba. Elérted az autók megengedett maximumát.
+1615|Kérések végleges tiltása tőle: 
+1616|A verseny vége 
+1617| másodperc múlva
+1618| szükséges
+1620|Lehet, hogy kihúzódott az összekötő kábel. Ellenőrizd, és próbáld újra.
+1621|A fiókod kezeléséhez látogass el ide: www.gamespyid.com.
+1622|Add meg a belépőkódot: 
 1623|SÚGÓ
+1624|Panasz küldése. Biztos vagy benne?
+1625|Túl sok a versenyző! Törölj egy meglévőt.
+1626|Nem jeleníthető meg minden mentés! Az első ennyi látszik: 
+1627|Sikertelen mentés! Túl sok a visszajátszás!
+1628|A meglévő rekordok sérültek! Felülírod őket?
+1629|A kért statisztikák nem érhetők el. Próbáld újra később.
+1630|SÉRÜLT
+1631|játékban van
+1633|ÚJ ÉLLOVAS
 1634|KILÉPÉS
+1635|Ez a játék megtelt
+1636|Kihívás a rendezési jogért. Ha megnyered ezt a versenyt, saját versenyeseményeket rendezhetsz.
+1637|Hibás jelszó ehhez az e-mail-címhez
+1638|CSÖRÖG
+1639|Lapozás fel
+1640|Lapozás le
+1641|Létrehozás / szerkesztés
+1642|Típus
+1643|Sértő üzenet
+1644|Ha folytatod, a meglévő Gamespy-fiók adatai elvesznek! Folytatod?
+1645|Nem sikerült csatlakozni a házigazdához.
+1646|Hálózati beállítás létrehozása/szerkesztése
 1647|ÚJ JÁTÉK
 1648|részletek
 1649|ELREJTÉS
@@ -107,12 +755,111 @@
 1654|SZÜNET
 1655|GYORSTEKERÉS
 1656|KILÉPÉS
+1657|küldés
+1660|A beceneved nem szerepel ezen a táblán!
 1661|LAN MÓD
-1662|ÖSSZESEN:
+1662|ÖSSZESEN: 
+1663|Figyelem. Ezeket az adatokat a hálózaton küldöd el. Biztos vagy benne?
+1665|SÉRÜLT VISSZAJÁTSZÁS
 1666|mégse
 1667|vissza
+1669|Lecsatlakozás a hálózatról...
+1670|Bejelentkezés a fiókba...
+1671|Nincs csatlakoztatva a hálózati kábel. Ellenőrizd a kábeleket, és próbáld újra.
+1672|Csatlakozás, a felhasználónév és a jelszó ellenőrzése...
+1675|Sikertelen hitelesítés. Újrapróbálod?
 1677|KORMÁNY
+1678|Hálózati hiba történt.
+1679|Szerezd meg TK, az URBAN MAULERZ vezetőjének tiszteletét: nyerj KÖRPÁLYÁS versenyeket. Ehhez nevezz a naptárban kiemelt eseményre.
+1680|Szerezd meg BIGGI, az AWB vezetőjének tiszteletét: nyerj SPRINT vagy KÖRPÁLYÁS versenyeket. Ehhez nevezz a naptárban kiemelt eseményre.
+1681|Szerezd meg SUE YEN, a VIXENS vezetőjének tiszteletét: járj SHOWOFF eseményekre. Ehhez nevezz a naptárban kiemelt eseményre.
+1682|Szerezd meg MARIA, a THE WILD CATS vezetőjének tiszteletét: indítsd a CSAPATTÁRSAIDAT egy versenyen. Ehhez nevezz a naptárban kiemelt eseményre.
+1683|Nőtt a LEGJOBB AUTÓD értéke. Mutasd meg JACKNEK, az OMEGA TAU vezetőjének, és szerezz tiszteletet. Ehhez nevezz a naptárban kiemelt eseményre.
+1684|Nőtt az AUTÓGYŰJTEMÉNYED értéke. Mutasd meg MELODYNAK, a PUBLIC CHAOS vezetőjének, és szerezz tiszteletet. Ehhez nevezz a naptárban kiemelt eseményre.
+1685|Szerezd meg POPPA ZEE, a THE LORDZ vezetőjének tiszteletét: fogadj nagyban a versenyekre. Ehhez nevezz a naptárban kiemelt eseményre.
+1686|Szerezd meg CARLOS, a LEGION vezetőjének tiszteletét: nyerj KOCSIBA menő versenyeket. Ilyet a mobiltelefonon beszélhetsz meg.
+1687|Fogytán a pénzed. Nevezz ingyenes eseményekre, és próbálj nyerni. Nevezz a naptárban kiemelt eseményre.
+1688|Tiszteletet szerezhetsz csapatkihívással. Ezt a mobiltelefonon beszélheted meg.
+1689|SZPONZORÁLT eseményeken ritka PROTOTÍPUS alkatrészeket nyerhetsz. Ehhez nevezz a naptárban kiemelt eseményre.
+1690|Venned kell egy autót! Menj a kereskedésbe, és szerezz egy járgányt.
+1691|Talán ideje fejleszteni az autódat. Ezek az alkatrészek nyíltak meg.
+1692|Most, hogy van egy kis pénzed, rendezz saját eseményeket. Csak válassz egy üres napot a naptárban.
+1694|NYŰGÖZD LE: URBAN MAULERZ
+1695|NYŰGÖZD LE: AWB
+1696|NYŰGÖZD LE: VIXENS
+1697|NYŰGÖZD LE: THE WILD CATS
+1698|NYŰGÖZD LE: OMEGA TAU
+1699|NYŰGÖZD LE: PUBLIC CHAOS
+1700|NYŰGÖZD LE: THE LORDZ
+1701|NYŰGÖZD LE: LEGION
+1702|KERESS TÖBB PÉNZT
+1703|CSAPATKIHÍVÁS
+1704|PROTOTÍPUS TUNING
+1705|VEGYÉL AUTÓT
+1706|FEJLESZD AZ AUTÓDAT
+1707|RENDEZZ SAJÁT ESEMÉNYEKET
+1709|A körpályás győzelmekkel néhány másik csapat tiszteletét is elnyered.
+1710|Ha jól akarsz szerepelni sprintben, legyen az autódon NITRÓ, jó gumi és hátsó légterelő.
+1711|Minél értékesebb az autód, annál több pontot kapsz a SHOWOFF eseményeken.
+1712|Minél többet versenyeztetd a CSAPATTÁRSAIDAT, annál jobbak lesznek. Adj nekik sok gyakorlást.
+1713|JACK minden fejlesztés után jobban fog tisztelni.
+1714|Tuningold az autóidat, vagy vegyél újakat, hogy nőjön a GYŰJTEMÉNYED értéke.
+1715|Ha igazán le akarod nyűgözni, tedd fel a pénzed legalább 10%-át. Ha más versenyzőkkel fogadsz, a telefonszámukat is megkaphatod.
+1716|FIGYELEM: ha kocsiba mentek, a csapatvezetők mindig a legerősebb autódat akarják elnyerni.
+1717|Pénzt szerezhetsz fogadással is, a versenyekre vagy más versenyzőkkel, illetve autóid eladásával.
+1718|Minden teljesített csapatkihívás 50 ponttal emeli a minimális tiszteletedet.
+1719|Ha az autódon legalább 4 PROTOTÍPUS alkatrész van, PROTOTÍPUSNAK számít. Ilyenkor nevezhetsz a különleges PROTOTÍPUS eseményekre.
+1720|Ha nem futja autóra, fogadj versenyekre, és gyűjts egy kis pénzt.
+1721|A győzelmek gyorsabban nyitják meg az alkatrészeket. Tuningoláskor célozd meg az osztály tetejét. Az osztálya aljára való autóval nem bölcs versenyezni.
+1722|Nagyobb a hasznod, ha drágább pályákon rendezel.
+1724|ESEMÉNY ELHAGYÁSA
+1725|KIVÁLASZTÁS
+1726|BODY KIT MEGNYITVA
+1727|Új első lökhárító megnyitva
+1728|Új hátsó lökhárító megnyitva
+1729|Új motorháztető megnyitva
+1731|Új küszöb megnyitva
+1732|NEONOK MEGNYITVA
+1733|NEONOK megnyitva:
+1734|METÁLFÉNY MEGNYITVA
+1735|METÁLFÉNY megnyitva:
+1736|GYÖNGYHÁZFÉNY MEGNYITVA
+1737|GYÖNGYHÁZFÉNY megnyitva:
+1738|Nem megengedett név.
+1739|KIHÍVÁS
+1740|KOCSIBA
+1741|SHOWOFF
+1742|PONTBÓL PONTBA VERSENY
+1743|KÖRPÁLYÁS VERSENY
+1744|SPRINTVERSENY
+1745|VEGYES
+1746|KÖRIDŐ-KIHÍVÁS
+1747|TÖKÉLETES KÖR KIHÍVÁS
+1748|SEBESSÉGKIHÍVÁS
+1749|SHOWOFF KIHÍVÁS
+1750|Megnézed az új teljesítményt a fékpadon?
+1751|MEGNYITÁS: 
+1752|LÉGSZŰRŐ: növeli a motor teljesítményét.
+1753|FUTÓMŰ: stabilabb irányíthatóság, gyorsabb kanyarvétel.
+1754|KIPUFOGÓ: növeli a motor teljesítményét.
+1755|FÉKEK: rövidebb fékút, későbbi fékezés a kanyarok előtt.
+1756|GUMIK: jobb tapadás, gyorsabb kanyarvétel.
+1757|TURBÓ: növeli a motor teljesítményét.
+1758|NITRÓ: rövid, pluszerőt adó löketek.
+1759|ELSŐ LÖKHÁRÍTÓ: növeli a leszorítóerőt a jobb tapadásért.
+1760|MOTORHÁZTETŐ: külső tuning.
+1761|KÜSZÖB: külső tuning.
+1762|HÁTSÓ LÖKHÁRÍTÓ: külső tuning.
+1763|LÉGTERELŐ: növeli a leszorítóerőt a jobb tapadásért.
+1764|FELNIK: külső tuning.
+1765|FESTÉS: külső tuning.
+1766|NEON: külső tuning.
+1767|Ügyesség
+1768|Ügyesség határa
+1769|Higgadtság
+1770|Higgadtság határa
 1771|UTOLSÓ KÖR
+1772|TUNING MEGNYITÁSA
 1773|RÉSZIDŐ
 1774|BEFEJEZTE
 1775|ÖSSZETÖRT
@@ -126,19 +873,206 @@
 1783|Nyerésre áll a fogadásod!
 1784|Vesztésre áll a fogadásod!
 1785|Kárt okoztál!
+1786|ÚJ AUTÓSZÍN MEGERŐSÍTÉSE
+1787|OSZTÁLYVÁLTÁS
+1788|ÚJ ALKATRÉSZEK MEGNYITVA
+1789|Alkatrészek megnyitva: 
+1790|VÁLASSZ VERSENYZŐKET: 
+1791|OSZTÁLY
+1792|FEJLESZTÉS
+1793|IRÁNYÍTHATÓSÁG
+1794|Nyerj prototípus alkatrészt!
+1795|Csak prototípus autók
+1796|PROTOTÍPUSVERSENY
+1797|SZPONZORÁLT ESEMÉNY
+1798|Üdv itt: 
+1799|Nincs elérhető fejlesztés!
+1800|Versenyezz ezzel az autóval, hogy több alkatrészt szerezz
+1801|Ennek az autónak maximális a teljesítménye
+1802|Nevezel az eseményre? Díj:
+1803|Gyűjts több mint 50 VALÓDI autót és több mint 100 VALÓDI alkatrészt.
+1804|Alakítsd át a járgányodat 7,5 BILLIÓ különböző módon.
+1805|Érezd a különbséget minden változtatás után.
+1806|Üzletelj, és küzdd fel magad Angel City kemény világában.
+1807|Szedd össze a csapatod, és mutasd meg, ki a főnök. 
+1808|Tedd a 'tiszteletért', és tedd a magad módján.
+1809|Kockáztasd a szemed fényét egy online párbajban.
+1810|Szórakoztasd a tömeget fánkokkal, fordulókkal és 360-asokkal. 
+1811|Nyisd fel az utca igazi autós játékának motorháztetejét 2005 májusában.
+1812|Irány a Juiced!
+1814|KOCSIBA MENŐ VERSENY
+1815|KÖRIDŐ
+1816|TÖKÉLETES KÖR
+1817|SEBESSÉGKIHÍVÁS
+1818|SHOWOFF
+1819|Mutass be látványos trükköket!
+1820|Pont
+1821|Hónap
+1822|FONTOS: az a CSAPAT győz, amelynek elsőként ér célba az ÖSSZES autója.
+1823|MINDEN ELŐREHALADÁS ELVÉSZ.
+1824|Megveszed ezt a telefont? Ár: 
+1825|Nem veheted meg ezt a telefont. Nincs elég pénzed.
+1826|Esemény létrehozása. Költség: 
+1827|Megszakítod az esemény előkészítését?
+1828|JELENLEGI ALKATRÉSZ VISSZATÉRÍTÉSE
+1829|ÚJ ALKATRÉSZ ÁRA
+1830|ELSŐ
+1831|HÁTSÓ
+1832|4X4
+1833|Alkatrész beszerelése. Költség 
+1834|OSZTÁLY
+1835|ÉRTÉK
+1836|ELKÖLTVE
+1837|NYEREMÉNY
+1838|HASZON
+1839|ÖSSZES VERSENY
+1840|KÖRPÁLYÁS VERSENYEK
+1841|SPRINTVERSENYEK
+1842|SHOWOFFOK
+1843|KOCSIBA MENŐ VERSENYEK
 1844|LASSÍTS
 1845|FÉKEZZ!
 1846|IRÁNY A VERSENY!
+1847|ÚJ AUTÓ MEGNYITVA
+1848|Új autó nyílt meg az egyéni versenyben
+1849|Figyeld a ZÖLD fényeket a kanyarokban: a kanyar csúcsát jelölik.
+1850|A nitró komolyan megnöveli az autód erejét és gyorsulását!
+1851|Ne feledd: ha másoknak ütközöl és kárt okozol, tiszteletet veszítesz!
+1852|A kanyarokban a legjobb taktika: lassan be, gyorsan ki.
+1853|A driftelés menőn néz ki, de gyakran feleslegesen lelassít!
+1854|Ha a többiek nyakában autózol, idegesek lesznek. Az ideges versenyző többet hibázik!
 1855|Tartogasd a nitrót a gyors egyenesekre!
+1856|A hátsó légterelő növeli a leszorítóerőt és a tapadást, és javítja a kanyarvételt nagy tempónál.
+1857|Ne használd el az összes nitrót egyszerre. Tartogass a célegyenesre is.
+1858|Figyeld a tippeket a töltőképernyőkön!! :o)
+1859|Tudtad? - A karrierautóiddal és a csapatoddal online is versenyezhetsz a barátaid ellen.
+1860|Tudtad? - Online is mehetsz kocsiba, és autókat nyerhetsz a karrieredhez.
+1861|Tudtad? - Online is villoghatsz a barátaid ellen.
+1862|Ha fogytán a pénzed, mindig eladhatsz pár autót.
+1863|Teljesítsd a csapatvezetők kihívásait több tiszteletért. A részletek a mobilodon vannak.
+1864|A csapatod versenyzői minden versennyel fejlődnek.
+1865|Nyerj exkluzív prototípus alkatrészeket a naptár szponzorált eseményein.
+1866|Hívd fel a többi csapatvezetőt, ha kocsiba akarsz menni
+1867|Rendezz saját versenyeseményt: válassz egy üres napot a naptárban.
+1868|Fogadj a rajtrácson álló versenyzőkkel, és bekerülnek a névjegyeid közé.
+1869|Nézd meg a Karrieradatokat, ha részletesen látni akarod a fejlődésedet.
+1870|Nem tudod, mi legyen? Válaszd a 'Tanács' pontot a karriermenüben.
+1871|Az osztály csak a lóerőtől függ. 199 BHP a 8. osztály teteje, de 202 BHP már a 7. osztály alja.
+1872|Akkor se add fel, ha vesztésre állsz. Minél jobban lemaradsz, annál több tiszteletet veszítesz.
+1873|Ha vezetsz, növeld az előnyöd: még több tiszteletet kapsz érte.
+1874|Tudtad? - Nézőként is elmehetsz egy eseményre, és fogadhatsz a többiekre.
+1875|Tudtad? - Nem kell minden versenyen vezetned. Indítsd egy csapattársadat, és nézd végig.
+1876|Vigyázz! - Ha kocsiba mész, mindig a legerősebb autódat kockáztatod.
+1877|Gyűjts autókat minden osztályból. Így több versenyre nevezhetsz a naptárban.
+1878|Figyeld a BÓNUSZ TRÜKK zónákat a pályán. Teljesítsd a trükköt pluszpontokért.
+1879|Villogj egy menőre tuningolt autóval, hogy nőjön az AUTÓSZORZÓ
+1880|CSAK RÉSZVÉTEL
+1881|NINCS AUTÓ - CSAK RÉSZVÉTEL
+1882|NINCS AUTÓ
+1883|NINCS ELÉG TISZTELET
+1884|NINCS ELÉG PÉNZ
+1885|AZ ESEMÉNY VÉGET ÉRT
+1887|TÖBB CSAPATTÁRS KELL - CSAK RÉSZVÉTEL
+1888|KEZDŐ SOROZAT
+1889|JUICE GAMES SOROZAT
+1890|ÉJFÉLI SOROZAT
+1891|KIHÍVÁSSOROZAT
+1892|PONTBÓL PONTBA SOROZAT
+1893|IMPORTAUTÓ-SOROZAT
+1894|MODERN V8 SOROZAT
+1895|ÖSSZKERÉKHAJTÁSÚ SOROZAT
+1896|AMERIKAI IZOMAUTÓ-SOROZAT
+1897|JAPÁN SZUPERAUTÓ-SOROZAT
+1898|NAGYDÖNTŐ-SOROZAT
+1899|DÖNTŐ FUTAM MEGNYITVA
+1900|Gratulálunk, megnyílt a sorozat döntő futama. Új autók és pályák érhetők el az EGYÉNI VERSENYBEN.
+1901|SOROZAT TELJESÍTVE
+1902|Gratulálunk! Teljesítetted az ARCADE sorozatot. Új bónuszpályák érhetők el az EGYÉNI VERSENYBEN.
+1903|ÚJ SOROZAT MEGNYITVA
+1904|Gratulálunk, megnyílt a következő ARCADE sorozat. Új autók és pályák érhetők el az EGYÉNI VERSENYBEN.
+1905|ARCADE TELJESÍTVE!
+1906|Gratulálunk! MEGNYÍLT A FEJLESZTŐK BÓNUSZ ARCADE SOROZATA. Az EGYÉNI VERSENYBEN már prototípus alkatrészek is vannak.
 1907|NINCS
+1908|ALAP
+1909|PROTOTÍPUS
 1910|ÖSSZES AUTÓ
+1911|MEGNÉZED A SHOWOFF OKTATÓT?
 1912|BÓNUSZ TRÜKK!
 1913|TOVÁBB
 1914|HANGCSEVEGÉS
 1915|LEGNAGYOBB KOMBÓSZORZÓ
+1916|STÍLUS MENTÉSE. A CSAPAT JELENLEGI STÍLUSA FELÜLÍRÓDIK!
+1917|A CSAPAT STÍLUSÁNAK ALKALMAZÁSA ERRE AZ AUTÓRA.
+1918|RENDEZZ SAJÁT ESEMÉNYT EZEN A NAPON.
+1919|EZ A STÍLUS MÁR MENTVE VAN
+1920|EZ A STÍLUS MÁR ALKALMAZVA VAN
+1921|INDULSZ AZ ESEMÉNYRE?
+1922|NEVEZÉS SHOWOFFRA
+1923|NEVEZÉS KIHÍVÁSRA
+1924|NEVEZÉS SPRINTRE
+1925|NEVEZÉS VERSENYRE
+1926|IRÁNY KOCSIBA
+1927|SPRINT MEGTEKINTÉSE
+1928|VERSENY MEGTEKINTÉSE
+1929|TÉT
+1930|FESTÉS MEGVÉTELE
+1931|FESTÉS ELVETÉSE
+1933|MECCS LÉTREHOZÁSA
+1934|A versenyző minden mentett előrehaladása törlődik.
+1935|ILYEN OSZTÁLYÚ AUTÓ KELL: 
+1936|FOGADÁS AUTÓRA
+1937|FOGADÁS VERSENYZŐVEL
+1938|PROTOTÍPUS ALKATRÉSZES AUTÓT NEM ADHATSZ EL!
+1939|Gratulálunk! A karrier 100%-ban kész. MINDEN autóhoz megnyíltak a prototípus alkatrészek! MEGNYÍLT AZ EXTRÉM NITRÓ BÓNUSZSOROZAT!
 1940|KÖR
 1941|PERC
+1942|Áramszünet vagy kapcsolati hiba esetén is elveszíted az autódat. Biztosan folytatod?
+1943|FEJLESZTŐCSAPAT BRONZ 1
+1944|FEJLESZTŐCSAPAT EZÜST 2
+1945|FEJLESZTŐCSAPAT ARANY 3
+1946|FEJLESZTŐCSAPAT KIHÍVÁS 4
+1947|FEJLESZTŐCSAPAT KIHÍVÁS 5
+1948|EXTRÉM NITRÓ SOROZAT
+1949|EXTRÉM NITRÓ SOROZAT
+1950|EXTRÉM NITRÓ SOROZAT
+1951|EXTRÉM NITRÓ SOROZAT
+1952|EXTRÉM NITRÓ SOROZAT
 1953|VISSZA
 1954|VERSENYZŐ ADATAI
+1955|Egy névtelen jótevő nagy összeget adományozott neked.
+1956|Meghalt egy gazdag rokonod, és rád hagyott egy rakás pénzt meg egy macskát.
+1957|Eladtad a DVD-gyűjteményedet, és szép összeget kaptál érte.
+1958|A barátaid jótékonysági estet tartottak a rászoruló tuningolóknak, és tekintélyes összeg jött össze.
+1959|A Juiced fejlesztői megsajnáltak, összedobták a pénzt, és szép kis összeg lett belőle.
+1960|Egy névtelen autóőrült megszánt, és ingyen megjavította az összes autódat.
+1961|Felhívtad gazdag nagybátyádat, Bobot, aki némi rábeszélésre vállalta az összes autód javítását.
+1962|Beugrott egy idegen, aki Mr. Wolfnak nevezte magát, és kifizette az összes autód javítását.
+1963|Az éjjel furcsa fényeket láttak az égen. Reggelre az összes autód rejtélyes módon megjavult.
+1964|A Juiced fejlesztői megsajnáltak, és ingyen megjavították az összes autódat.
+1965|ILYEN MÁRKÁJÚ AUTÓ KELL
+1966|EBBŐL A TÉRSÉGBŐL SZÁRMAZÓ AUTÓ KELL
+1967|OFFLINE
+1968|LEJÁTSZÁS
+1969|Csapatkihívások. A mobiltelefonodon éred el őket. Csak a megfelelő autóval próbálkozhatsz.
+1970|KARRIERMENÜ
+1971|törlöd ezt a barátot a listádról?
+1972|Pontból pontba (ford.)
+1973|A barátlistád üres.
+1974|Nincsenek más játékosok.
 1975|NEHÉZ
+1983|Nincs csatlakoztatva a hálózati kábel. Ellenőrizd a kábeleket, és próbáld újra.
+1985|Hiba a szolgáltatóhoz való csatlakozáskor. Ellenőrizd a hálózati beállításokat.
+1996|Nem rendezhetsz - a többi csapatnak nincs megfelelő autója.
+1997|Az esemény lezárul, és nem térhetsz vissza.
+1998|Megteszed a tétet?
+2007|Verseny befejezése
+2008|Játék elhagyása
+2011|RÉSZLETEK
+2012|1. KORMÁNY
+2013|2. KORMÁNY
+2014|AUTOMATIKUSAN TUNINGOLOD AZ AUTÓT?
+2015|Sikertelen bejelentkezés!
+2016|Lecsatlakozol a hálózatról?
 2017|Profilkezelő
+2018|BETÖLTÉS
+2020|A külső hálózati eszköz nem érhető el. Ellenőrizd a csatlakozásokat, és csatlakozz újra.
