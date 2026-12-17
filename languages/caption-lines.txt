@@ -1,0 +1,777 @@
+# Where each caption of the languages' captions.txt goes: its number, then
+# every window and line (from 0) of the game's that shows it.
+0 arcade_championship:0 cmschallengeresults:9
+1 arcade_championship:1 instant_selcar:4 instant_setup:3 split_selcar:8 split_selcar:9
+2 arcade_championship:2 arcade_championship:3 arcade_championship:4 arcade_championship:5 arcade_championship:6 arcade_championship:7 arcade_championship:8 arcade_championship:9 arcade_championship:10 arcade_championship:11 arcade_championship:12
+3 arcade_championship:13 arcade_race:20 arcade_results:0 car_rolling:29 car_stats2:20 car_stats2purple:20 carsel:18 character:8 cmsadvice:3 cmsatmeeting:1 cmscalendar:14 cmscalendarhelp:4 cmscarcollection2:9 cmscardealership:9 cmschallengeresults:10 cmschooselogo:21 cmscrewracesetup:0 cmsgridwalk:30 cmshostmeetingsetup:8 cmshostmeetingsetuprace:10 cmshostmeetingsummary:20 cmsmainmenu:3 cmsmobilechoose:0 cmsmobilephone:2 cmsnewcont:5 cmsonlinecrewracesetup:1 cmsonlinegridwalk:19 cmsonlineracesetup:33 cmsracesetup:26 cmsstatsmenu:1 demomenu:3 driver:2 extras:8 hud_challenge_results:4 hud_cruise_results:5 hud_pause:7 hud_race_results:10 hud_sprint_results:10 instant:0 instant_manu:0 instant_selcar:8 instant_selgears:0 instant_seltype:0 instant_setup:0 keyboard:44 link_lobby:0 link_search:0 link_selcar:0 menu:8 modshop:26 msgbox:4 online_connect_gs:0 online_create_gs:0 online_friend_options:0 online_friends:0 online_logon_gs:0 online_mode:2 online_player_options:0 online_players:0 opts_bg:0 opts_ingame_bg:0 test:4 vid_demo:3 vid_extras:6 vid_tutorial:11 videos:5
+4 arcade_championship:14 arcade_race:21 car_rolling:30 car_stats2:21 car_stats2purple:21 carbuy:5 carsel:17 character:10 cmscalendar:16 cmscarcollection2:10 cmscardealership:10 cmscareersummary:20 cmscheats:5 cmschooselogo:20 cmscrew:12 cmscrewracesetup:1 cmscutscene:2 cmsgridwalk:31 cmshostmeetingsetup:9 cmsmobilechoose:1 cmsmobilephone:3 cmsnewcont:4 cmsonlinecrewracesetup:2 cmsonlinegridwalk:20 cmsonlineracesetup:34 cmsracesetup:27 cmsrespect:10 cmsrespecthelp:8 cmsrespectoverview:5 cmsrespectoverview:6 cmsstats:1 cmsstatscarcollection:0 cmsstatsmenu:2 credits:0 demomenu:4 driver:3 extras:9 instant:1 instant_manu:1 instant_selcar:9 instant_selgears:1 instant_seltype:1 instant_setup:1 keyboard:45 link_lobby:1 link_search:1 link_selcar:1 loadreplay:8 menu:9 modshop:27 msgbox_critical:2 msgbox_network:2 multi:0 netcnf:14 online_advanced:1 online_arcade_create:12 online_arcade_results:1 online_arcade_search:1 online_career_create:1 online_career_results:1 online_career_search:1 online_connect_gs:1 online_create_gs:1 online_friend_options:1 online_friends:1 online_logon_gs:1 online_logon_xbox:2 online_main:1 online_mode:3 online_passcode_xbox:1 online_player_options:1 online_players:1 online_quick:1 online_stats:1 online_voice:1 opts_bg:1 opts_ingame_bg:1 split_selcar:12 vid_demo:4 vid_extras:7 vid_tutorial:12 videos:6 viewhiscores:7
+5 arcade_championship:15 menu:1
+6 arcade_championship:16
+7 arcade_loader_anim:0 cmsloader:0 custom_loader_anim:0 loader_anim:0 restart_race:0
+8 arcade_loading:0 custom_loader:1
+9 arcade_loading:1 cmsadvice:0 custom_loader:0 loader:0
+10 arcade_race:0
+11 arcade_race:1
+12 arcade_race:2
+13 arcade_race:3
+14 arcade_race:4
+15 arcade_race:5
+16 arcade_race:6
+17 arcade_race:7 cmshostmeetingsetuprace:4 link_career_selcar:4 link_selcar:4 loadreplay:3
+18 arcade_race:9 cmsraceresults:3 cmsraceresults:4 cmsraceresults:16 hud_cruise_incar:6 hud_race_incar:2 hud_solo_incar:4 hud_sprint_incar:3 hudcolourmenu:0
+19 arcade_race:10
+20 arcade_race:11
+21 arcade_race:12
+22 arcade_race:13
+23 arcade_race:15 cmshostmeetingsummary:16
+24 arcade_race:16 online_stats:15
+25 arcade_race:17
+26 arcade_race:18
+27 arcade_race:19
+28 arcade_results:1
+29 arcade_results:2
+30 arcade_results:3
+31 autosave:0
+32 blank:0 blank_tactics:0 buymod:0 cmscarclass:36 cmsdriverdriverbet:1 cmsgotomeeting:9 cmsgotomeeting2:16 cmshub:15 cmsnewpriv:1 link_career_selcar:7 loadhighscores:0 newhighscore:48 newhighscore_cms:0 online_create_game:8 opts_music:20 savehighscores:0
+33 blank_split:0 bootupcheck:0 byebye:0 cmsatmeetingsubmenu:0 exhaustmenu:0 hornmenu:0 hud_race_complete:0 icemenu:0 juicesplash:0 loading:0 modmenu:0 online_bg:0 online_ingame_bg:0 performmod:0 performtype:0 saveprofile:0 savereplay:0 skippable:0 splash:0 start:0 suppliers:0 wheelcolourmenu:0 wheelsmenu:0
+34 car_rolling:6 hud_cruise:13 hud_cruise_incar:0 hud_race:13 hud_race_incar:14 hud_solo:12 hud_solo_incar:0 hud_sprint:17 hud_sprint_incar:0 hudcolourmenu:3 opts_game:8 opts_game_pc:6 opts_ingame_game:6
+35 car_rolling:7 car_rolling:23
+36 car_rolling:8 car_rolling:21
+37 car_rolling:9
+38 car_rolling:11
+39 car_rolling:12
+40 car_rolling:13
+41 car_rolling:16 car_rolling:22
+42 car_rolling:19
+43 car_rolling:24
+44 car_rolling:25
+45 car_rolling:27
+46 car_rolling:28 carsel:8
+47 car_stats2:0 car_stats2purple:0
+48 car_stats2:1 car_stats2purple:1
+49 car_stats2:2 car_stats2purple:2
+50 car_stats2:3 car_stats2purple:3
+51 car_stats2:5 car_stats2purple:5 cmscarclass:3
+52 car_stats2:7 car_stats2purple:7
+53 car_stats2:9 car_stats2purple:13
+54 car_stats2:10 car_stats2purple:14
+55 car_stats2:13 car_stats2purple:9 carsel:2 cmscarcollection2:13 cmsracesetup:32
+56 car_stats2:14 car_stats2purple:10
+57 car_stats2:15 car_stats2purple:11
+58 car_stats2:16 car_stats2purple:12
+59 car_stats2:17 car_stats2purple:17
+60 car_stats2:18 car_stats2purple:18
+61 car_stats2:19 car_stats2purple:19
+62 car_statslogos:0 car_statslogos:1 car_statslogos:2 car_statslogos:3 car_statslogos:4 car_statslogos:5 car_statslogos:6
+63 carbuy:1 character:11 cmsraceresults:11
+64 carbuy:2 modshop:13
+65 carbuy:4
+66 carbuy:6
+67 careerload:0 closedown:0 garageload:0 restart_replay:0 start_replay:0
+68 carsel:0
+69 carsel:1
+70 carsel:3
+71 carsel:4
+72 carsel:5
+73 carsel:6
+74 carsel:7
+75 carsel:9
+76 carsel:10
+77 carsel:11
+78 carsel:12
+79 carsel:13
+80 carsel:14
+81 carsel:15
+82 carsel:16
+83 carsel:19 cmscarcollection2:2 cmscardealership:2 modshop:10
+84 carsel:20 cmscarcollection2:3 cmscardealership:3 cmsonlineracesetup:3 cmsracesetup:0
+85 carsel:23 cmsrespect:9 tuningmenu:10
+86 character:0
+87 character:1
+88 character:4
+89 character:6
+90 character:7
+91 character:9
+92 character:12 cmsrespect:6
+93 character:14 characterpostrace:4
+94 characterpostrace:0 cmscarclass:0 cmscareerchallenge:0 cmsgotomeeting:2 cmsgotomeeting2:0 cmshub:0 cmsonlineracesetup:6 cmsonlineracesetup:8 cmsonlineracesetup:10 cmsonlineracesetup:12 cmsonlineracesetup:14 cmsonlineracesetup:16 cmsonlineracesetup:18 cmsonlineracesetup:20 cmsonlineracesetup:22 cmsonlineracesetup:24 cmsonlineracesetup:26 cmsonlineracesetup:28 cmsracesetup:3 cmsracesetup:5 cmsracesetup:7 cmsracesetup:9 cmsracesetup:11 cmsracesetup:13 cmsracesetup:15 cmsracesetup:17 cmsracesetup:19 cmsracesetup:21 cmsracesetup:23 cmsracesetup:25 netcnf:4 netcnf:6 netcnf:8 netcnf:10 netcnf:12 newhighscore:0 online_create:0 online_create_game:0 online_results:0 online_search:0 opts_music:0 opts_music:1 opts_music:9 opts_music:11 opts_music:13 opts_music:15 opts_music:17 opts_music:19
+95 characterpostrace:1
+96 characterpostrace:2
+97 characterpostrace:3 cmscrewracesetup:9 cmscutscene:1 cmsonlinecrewracesetup:9 cmsraceresults:15 eula_ps2:0 hud_challenge_results:2 hud_cruise_results:3 hud_pause:0 hud_race_results:8 msgbox:2 msgbox_critical:0 msgbox_network:0 test:2
+98 cmsadvice:1
+99 cmsadvice:2
+100 cmsadvice:4
+101 cmsatmeeting:0
+102 cmsatmeeting:2
+103 cmsatmeeting:3
+104 cmsatmeeting:4 cmscalendar:1
+105 cmsatmeeting:5 cmscalendar:2
+106 cmsatmeeting:6
+107 cmsatmeeting:7
+108 cmsatmeeting:8
+109 cmsatmeeting:10 cmscalendar:8
+110 cmsatmeeting:11
+111 cmsatmeeting:13 cmscalendar:18
+112 cmsatmeeting:14
+113 cmsatmeeting:15
+114 cmsatmeeting:16 cmshostmeetingsetuprace:3 link_career_selcar:3 link_selcar:3 loadreplay:1
+115 cmsatmeeting:18
+116 cmsatmeeting:19
+117 cmsbet:0
+118 cmsbet:3
+119 cmsbet:5 cmshostmeetingsetuprace:11 cmshostmeetingsummary:21 dnas:3 msgbox:3 test:3
+120 cmsbet:6 cmsgridwalk:20 cmsgridwalk:21 cmsgridwalk:22 cmsgridwalk:23 cmsgridwalk:24 cmsgridwalk:25
+121 cmsbet:7
+122 cmscalendar:3
+123 cmscalendar:5
+124 cmscalendar:6
+125 cmscalendar:9
+126 cmscalendar:12
+127 cmscalendar:13
+128 cmscalendar:15 cmsrespectchanges:11 cmsrespectmsg:4 cmsrespectoverview:3 cmsstats:10
+129 cmscalendar:17
+130 cmscalendar:19
+131 cmscalendar:20
+132 cmscalendar:64
+133 cmscalendar:66
+134 cmscalendar:67
+135 cmscalendar:68
+136 cmscalendar:69
+137 cmscalendar:70 cmsmainmenu:20
+138 cmscalendarhelp:0
+139 cmscalendarhelp:1
+140 cmscalendarhelp:2
+141 cmscalendarhelp:3
+142 cmscalendarhelp:5
+143 cmscarclass:1 cmscareerchallenge:1 cmschallengeresults:0 cmsgotomeeting:3 cmsgotomeeting2:1 cmshub:1 link_career_selcar:1 newhighscore:1 online_create:1 online_create_game:1 online_results:1 online_search:1 opts_music:2
+144 cmscarclass:2
+145 cmscarclass:4
+146 cmscarclass:5
+147 cmscarclass:6
+148 cmscarclass:23
+149 cmscarclass:24
+150 cmscarclass:25 cmsgotomeeting2:4
+151 cmscarclass:26 cmsgotomeeting2:5 enginechip:1 opts_music:5
+152 cmscarclass:27 cmsstatscarcollection:18
+153 cmscarcollection2:0 cmsonlineracesetup:5 cmsstatscarcollection:12
+154 cmscarcollection2:1 cmscardealership:1
+155 cmscarcollection2:4 cmscardealership:4
+156 cmscarcollection2:5 cmscardealership:5
+157 cmscarcollection2:6 cmscardealership:6
+158 cmscarcollection2:8 cmscardealership:8
+159 cmscarcollection2:11 cmsstatsmenu:5
+160 cmscarcollection2:12 cmscardealership:12 cmsonlineracesetup:35 cmsracesetup:33
+161 cmscardealership:0
+162 cmscardealership:11
+163 cmscareerchallenge:2
+164 cmscareerchallenge:3 link_career_selcar:0
+165 cmscareergameover:2 cmscareersummary:21 cmscheats:4 hud_replay:3 loadreplay:7 multi:1 netcnf:13 online_advanced:0 online_arcade_results:0 online_career_results:0 online_career_search:0 online_logon_xbox:1 online_main:0 online_passcode_xbox:0 online_quick:0 online_voice:0
+166 cmscareergameover:3 cmsmeetingsummary:0 cmsrespectchanges:8
+167 cmscareergameover:4
+168 cmscareersummary:0
+169 cmscareersummary:1
+170 cmscareersummary:22
+171 cmschallengeresults:1
+172 cmschallengeresults:2
+173 cmschallengeresults:3
+174 cmschallengeresults:7
+175 cmschallengeresults:11 hud_challenge_results:3 hud_cruise_results:4 hud_race_results:9 hud_sprint_results:9 online_results:2
+176 cmscheats:6 extras:5
+177 cmschooselogo:0 cmschooselogo:1 cmschooselogo:2 cmschooselogo:3 cmschooselogo:4 cmschooselogo:5 cmschooselogo:6 cmschooselogo:7 cmschooselogo:8 cmschooselogo:9 cmschooselogo:10 cmschooselogo:11 cmschooselogo:12 cmschooselogo:13 cmschooselogo:14 cmschooselogo:15 cmschooselogo:16 cmschooselogo:17 cmschooselogo:18 cmschooselogo:19 cmsmobilephonecontacts:0 cmsonlineracesetup:7 cmsonlineracesetup:9 cmsonlineracesetup:11 cmsonlineracesetup:13 cmsonlineracesetup:15 cmsonlineracesetup:17 cmsonlineracesetup:19 cmsonlineracesetup:21 cmsonlineracesetup:23 cmsonlineracesetup:25 cmsonlineracesetup:27 cmsracesetup:4 cmsracesetup:6 cmsracesetup:8 cmsracesetup:10 cmsracesetup:12 cmsracesetup:14 cmsracesetup:16 cmsracesetup:18 cmsracesetup:20 cmsracesetup:22 cmsracesetup:24 netcnf:3 netcnf:5 netcnf:7 netcnf:9 netcnf:11 opts_music:8 opts_music:10 opts_music:12 opts_music:14 opts_music:16 opts_music:18
+178 cmschooselogo:22
+179 cmscrew:3
+180 cmscrew:4
+181 cmscrew:5 cmsgridwalk:14 cmsgridwalk:15 cmsgridwalk:16 cmsgridwalk:17 cmsgridwalk:18 cmsgridwalk:19
+182 cmscrew:6 cmsgridwalk:8 cmsgridwalk:9 cmsgridwalk:10 cmsgridwalk:11 cmsgridwalk:12 cmsgridwalk:13
+183 cmscrew:7
+184 cmscrew:13
+185 cmscrew:14
+186 cmscrew:16 viewhiscores:3
+187 cmscrew:17
+188 cmscrew:18
+189 cmscrew:19
+190 cmscrewracesetup:2 cmsonlinecrewracesetup:0
+191 cmscrewracesetup:3 cmsonlinecrewracesetup:8
+192 cmscrewracesetup:4 cmsonlinecrewracesetup:7
+193 cmscrewracesetup:5 cmscrewracesetup:6 cmscrewracesetup:8
+194 cmscrewracesetup:7 cmsonlinecrewracesetup:3 cmsonlinecrewracesetup:4 cmsonlinecrewracesetup:5 cmsonlinecrewracesetup:6 cmsonlinegridwalk:7 cmsonlinegridwalk:8 cmsonlinegridwalk:9 cmsonlinegridwalk:10 cmsonlinegridwalk:11 cmsonlinegridwalk:12 cmsonlineracesetup:0 cmsonlineracesetup:1
+195 cmscutscene:0
+196 cmsdriverdriverbet:0
+197 cmsgarage:0
+198 cmsgotomeeting:0 cmshub:3
+199 cmsgotomeeting:1 cmshub:2
+200 cmsgotomeeting:4
+201 cmsgotomeeting:5
+202 cmsgotomeeting:6
+203 cmsgotomeeting:7
+204 cmsgotomeeting:8
+205 cmsgotomeeting2:3
+206 cmsgotomeeting2:6
+207 cmsgotomeeting2:7
+208 cmsgotomeeting2:8
+209 cmsgotomeeting2:9 demoloader_ps2:4 demoloader_xbox:2 test2:4
+210 cmsgotomeeting2:12
+211 cmsgotomeeting2:13
+212 cmsgotomeeting2:14
+213 cmsgotomeeting2:15
+214 cmsgridwalk:6
+215 cmsgridwalk:7
+216 cmsgridwalk:26
+217 cmsgridwalk:27
+218 cmsgridwalk:29 cmsrespectoverview:4
+219 cmsgridwalk:32 cmsonlinegridwalk:21
+220 cmshostmeetingsetup:0
+221 cmshostmeetingsetup:1 cmsrespect:1 link_career_selcar:2 loadreplay:0
+222 cmshostmeetingsetup:2 online_arcade_search:5
+223 cmshostmeetingsetup:3 online_career_results:10 online_results:11
+224 cmshostmeetingsetup:4 online_career_results:11 online_results:12
+225 cmshostmeetingsetup:6 cmshostmeetingsetuprace:7 cmshostmeetingsummary:25
+226 cmshostmeetingsetup:7
+227 cmshostmeetingsetup:10
+228 cmshostmeetingsetuprace:5
+229 cmshostmeetingsetuprace:6
+230 cmshostmeetingsetuprace:9 cmshostmeetingsummary:15
+231 cmshostmeetingsetuprace:12
+232 cmshostmeetingsetuprace:13 loadreplay:2
+233 cmshostmeetingsummary:7 instant_seltype:10
+234 cmshostmeetingsummary:8 viewhiscores:2
+235 cmshostmeetingsummary:9 hud_race:26 hud_race_incar:1 hud_split:14 hud_split:17
+236 cmshostmeetingsummary:10 cmshub:11 cmsmainmenu:14
+237 cmshostmeetingsummary:11 cmsraceresults:0 hud_race_results:0 hud_sprint_results:0
+238 cmshostmeetingsummary:12 cmsraceresults:1 hud_race_results:1 hud_sprint_results:4
+239 cmshostmeetingsummary:13 cmsraceresults:2 hud_race_results:2 hud_sprint_results:5
+240 cmshostmeetingsummary:17
+241 cmshostmeetingsummary:18
+242 cmshostmeetingsummary:19
+243 cmshostmeetingsummary:22
+244 cmshub:4
+245 cmshub:5
+246 cmshub:6
+247 cmshub:7
+248 cmshub:8
+249 cmshub:9
+250 cmshub:10
+251 cmshub:12
+252 cmshub:13 cmsmainmenu:16
+253 cmshub:14
+254 cmsmainmenu:1
+255 cmsmainmenu:2 menu:0
+256 cmsmainmenu:4
+257 cmsmainmenu:5
+258 cmsmainmenu:6
+259 cmsmainmenu:7
+260 cmsmainmenu:8
+261 cmsmainmenu:9
+262 cmsmainmenu:10 cmsrespectmsg:12 hud_race:24
+263 cmsmainmenu:11
+264 cmsmainmenu:12
+265 cmsmainmenu:13
+266 cmsmainmenu:15
+267 cmsmainmenu:17
+268 cmsmainmenu:18
+269 cmsmainmenu:19
+270 cmsmeetingsummary:1
+271 cmsmobilechoose:2
+272 cmsmobilechoose:3
+273 cmsmobilechoose:4
+274 cmsmobilechoose:5
+275 cmsmobilechoose:6
+276 cmsmobilechoose:7
+277 cmsmobilechoose:8
+278 cmsmobilephone:0
+279 cmsmobilephone:1
+280 cmsmobilephone:4
+281 cmsmobilephonemenu:0
+282 cmsmobilephonemenu:1
+283 cmsmobilephonemenu:2
+284 cmsnewcont:0
+285 cmsnewcont:1
+286 cmsnewcont:2 link_search:2
+287 cmsnewcont:3
+288 cmsnewpriv:0
+289 cmsonlinegridwalk:0 split_selcar:4 split_selcar:7 split_selcar:11
+290 cmsonlinegridwalk:13 cmsonlinegridwalk:14 cmsonlinegridwalk:15 cmsonlinegridwalk:16 cmsonlinegridwalk:17 cmsonlinegridwalk:18
+291 cmsonlineracesetup:2
+292 cmsonlineracesetup:29 cmsonlineracesetup:30 cmsonlineracesetup:31
+293 cmsonlineracesetup:32 cmsracesetup:31 split_selcar:10
+294 cmsraceresults:5 cmsraceresults:6 cmsraceresults:7
+295 cmsraceresults:8 cmsraceresults:9 cmsraceresults:10
+296 cmsraceresults:12
+297 cmsraceresults:14
+298 cmsraceresults:17
+299 cmsracesetup:2 online_arcade_create:17
+300 cmsracesetup:28 cmsracesetup:29 cmsracesetup:30
+301 cmsracesetup:34
+302 cmsrespect:0
+303 cmsrespect:2
+304 cmsrespect:3
+305 cmsrespect:4
+306 cmsrespect:5
+307 cmsrespect:7
+308 cmsrespect:8
+309 cmsrespect:11
+310 cmsrespectchanges:9
+311 cmsrespectchanges:10
+312 cmsrespectchanges:13 cmsrespectmsg:5 cmsrespectoverview:2 cmsstats:9
+313 cmsrespectchanges:15 cmsrespectmsg:6 cmsrespectoverview:1 cmsstats:8 instant_seltype:2
+314 cmsrespectchanges:17 cmsrespectmsg:7 cmsrespectoverview:0 cmsstats:7
+315 cmsrespectchanges:19
+316 cmsrespectchanges:21
+317 cmsrespecthelp:1
+318 cmsrespecthelp:2
+319 cmsrespecthelp:3
+320 cmsrespecthelp:4
+321 cmsrespecthelp:5
+322 cmsrespecthelp:6
+323 cmsrespecthelp:7
+324 cmsrespecthelp:9
+325 cmsrespectmsg:0
+326 cmsrespectmsg:1
+327 cmsrespectoverview:11
+328 cmsstats:0
+329 cmsstats:2 cmsstatsmenu:4
+330 cmsstatscarcollection:1
+331 cmsstatscarcollection:2
+332 cmsstatscarcollection:3
+333 cmsstatscarcollection:4
+334 cmsstatscarcollection:5
+335 cmsstatscarcollection:6
+336 cmsstatscarcollection:7
+337 cmsstatscarcollection:8
+338 cmsstatscarcollection:9
+339 cmsstatscarcollection:10
+340 cmsstatscarcollection:11
+341 cmsstatscarcollection:13
+342 cmsstatscarcollection:17 viewhiscores:5
+343 cmsstatscarcollection:19
+344 cmsstatscarcollection:20 cmsstatscarcollection:22
+345 cmsstatscarcollection:21
+346 cmsstatscarcollection:27
+347 cmsstatscarcollection:28
+348 cmsstatsmenu:3
+349 cmsstatsmenu:6
+350 colourchoose:0 colourfocus:3 decalmenu:0
+351 colourfocus:2
+352 colourmenu:0
+353 colourmenu:1
+354 colourmenu:2
+355 colourmenu:3
+356 colourmenu:4
+357 colourmenu:5
+358 colourmenu:6
+359 colourmenu:7
+360 credits:1 extras:4
+361 credits:2
+362 custmenu:0
+363 custmenu:1
+364 custmenu:2
+365 demoflyby:0
+366 demoloader_ps2:0 demoloader_xbox:0 test2:0
+367 demoloader_ps2:1 demoloader_xbox:3 test2:1
+368 demoloader_ps2:2 demoloader_xbox:8 test2:2
+369 demoloader_ps2:3 test2:3
+370 demoloader_ps2:5 demoloader_xbox:4 test2:5
+371 demoloader_ps2:6 demoloader_xbox:6 test2:6
+372 demoloader_ps2:7 demoloader_xbox:1 test2:7
+373 demoloader_ps2:8 test2:8
+374 demoloader_ps2:9 demoloader_xbox:9 test2:9
+375 demoloader_ps2:10 demoloader_xbox:5 test2:10
+376 demoloader_xbox:7
+377 demomenu:0
+378 demomenu:1 hud_pause:4 menu:5 online_player_options:2 opts_ingame_menu:9 opts_menu:9
+379 demomenu:2
+380 disclaimer:0
+381 disclaimer:1
+382 disclaimer:2
+383 disclaimer:3
+384 driver:0
+385 driver:1 loadreplay:6
+386 driver:4
+387 enginechip:2
+388 enginechip:3
+389 eula_ps2:1
+390 eula_ps2:2
+391 extras:0 vid_tutorial:0
+392 extras:1
+393 extras:2
+394 extras:3
+395 extras:6 keyboard:0 newhighscore:2 opts_audio:0 opts_audio_ps2:0 opts_ctl_port:5 opts_game:0 opts_game_pc:0 opts_graphics:0 opts_ingame_audio:0 opts_ingame_game:0 opts_ingame_game_ply2:0 opts_ingame_menu:7 opts_live:0 opts_menu:7 opts_voice:3 opts_wheel_dx9:3 vid_extras:5 vid_tutorial:10
+396 extras:7 menu:6 vid_extras:8 videos:2
+397 gearboxmenu:0 hud_solo:14
+398 gearboxmenu:1
+399 hud_challenge_results:0 hud_cruise_results:1 hud_race_results:6
+400 hud_challenge_results:1 hud_cruise_results:2 hud_race_results:7
+401 hud_cruise:1
+402 hud_cruise:3 hud_race:17 hud_solo:5 hud_split:22 hud_split:24 hud_sprint:3
+403 hud_cruise:5
+404 hud_cruise:8 hud_race:19 hud_solo:7 hud_sprint:5
+405 hud_cruise:9 hud_race:18 hud_solo:6 hud_sprint:4
+406 hud_cruise:14 vid_tutorial:3
+407 hud_cruise:15
+408 hud_cruise:16
+409 hud_cruise:17
+410 hud_cruise:19
+411 hud_cruise_incar:7
+412 hud_cruise_incar:8
+413 hud_cruise_incar:12
+414 hud_cruise_incar:13 hud_race_incar:11 hud_solo_incar:7 hud_sprint_incar:10
+415 hud_cruise_results:0
+416 hud_pause:1 link_lobby:21 online_friends:8 online_main:8
+417 hud_pause:2 link_lobby:22 online_players:8
+418 hud_pause:3
+419 hud_pause:5
+420 hud_pause:6
+421 hud_race:4 hud_race_incar:6 hud_split:7 hud_split:10 hud_sprint:13 hud_sprint_incar:7
+422 hud_race:5 hud_sprint:8
+423 hud_race:6 hud_sprint:9
+424 hud_race:7 hud_sprint:10
+425 hud_race:9 hud_replay:2 hud_spectator:0 hud_sprint:18
+426 hud_race:20
+427 hud_race:21 hud_solo:9 hud_split:4 hud_split:5 hud_sprint:7
+428 hud_race:23
+429 hud_race:25 hud_sprint:19
+430 hud_race_incar:10 hud_solo_incar:5 hud_sprint_incar:8
+431 hud_race_incar:12 hud_sprint_incar:12
+432 hud_race_results:3 hud_sprint_results:6
+433 hud_race_results:4
+434 hud_race_results:5
+435 hud_replay:0
+436 hud_replay:1
+437 hud_replay:4
+438 hud_solo:1 hud_solo:8 hud_split:2 hud_split:3
+439 hud_split:0 hud_split:1
+440 hud_sprint:6
+441 hud_sprint_results:1
+442 hud_sprint_results:2
+443 hud_sprint_results:7
+444 hud_sprint_results:8
+445 instant_manu:2
+446 instant_manu:3
+447 instant_manu:4
+448 instant_manu:5
+449 instant_manu:6
+450 instant_manu:7
+451 instant_manu:9
+452 instant_manu:10
+453 instant_manu:11
+454 instant_manu:12 online_arcade_create:13
+455 instant_manu:13 online_arcade_create:14
+456 instant_manu:14 online_arcade_create:15
+457 instant_manu:15 online_arcade_create:16
+458 instant_selcar:0 split_selcar:0 sponsordecalmenu:4
+459 instant_selcar:1 split_selcar:1
+460 instant_selcar:2 split_selcar:2
+461 instant_selcar:3
+462 instant_selcar:5
+463 instant_selcar:7 link_selcar:7
+464 instant_selcar:10
+465 instant_selgears:2
+466 instant_selgears:3
+467 instant_selgears:4
+468 instant_seltype:3
+469 instant_seltype:4
+470 instant_seltype:5
+471 instant_seltype:6
+472 instant_seltype:7
+473 instant_seltype:8
+474 instant_seltype:9
+475 instant_setup:2
+476 keyboard:37 newhighscore:45
+477 keyboard:41 newhighscore:43
+478 keyboard:42
+479 keyboard:43 newhighscore:13
+480 keyboard:46 newhighscore:44
+481 legal_car1:0
+482 legal_car1:1
+483 legal_car1:2
+484 legal_car1:3
+485 legal_car1:4
+486 legal_car1:5
+487 legal_car2:0
+488 legal_car2:1
+489 legal_car2:2
+490 legal_car2:3
+491 legal_car2:4
+492 legal_car3:0
+493 legal_car3:1
+494 legal_car3:2
+495 legal_car3:3
+496 legal_car3:4
+497 legal_car3:5
+498 legals:0
+499 legals:1
+500 legals:2
+501 legals:3
+502 legals:4
+503 legals:5
+504 legals:6
+505 legals:7
+506 link_career_selcar:5
+507 link_career_selcar:6
+508 link_lobby:2
+509 link_lobby:3 link_lobby:6 link_lobby:7 link_lobby:8 link_lobby:9 link_lobby:10
+510 link_lobby:4 link_lobby:11 link_lobby:12 link_lobby:13 link_lobby:14 link_lobby:15
+511 link_lobby:5 link_lobby:16 link_lobby:17 link_lobby:18 link_lobby:19 link_lobby:20 online_friends:3 online_stats:4
+512 link_lobby:23
+513 link_search:3 online_advanced:10 online_arcade_search:14 online_career_search:12 online_main:4 online_search:2
+514 link_selcar:2
+515 loadreplay:4
+516 loadreplay:9
+517 menu:2 online_mode:0
+518 menu:3
+519 menu:4 online_main:14
+520 menu:7
+521 modshop:0
+522 modshop:1
+523 modshop:2
+524 modshop:3
+525 modshop:4
+526 modshop:5
+527 modshop:6
+528 modshop:7
+529 modshop:8
+530 modshop:14
+531 modshop:15
+532 modshop:16
+533 modshop:17
+534 modshop:18
+535 modshop:28
+536 modshop:29
+537 modshop:30
+538 modshop:31
+539 modshop:32
+540 msgbox:0 online_logon_gs:9 opts_game:3 opts_game:4 opts_game:6 opts_game:11 opts_game:15 opts_game:17 opts_game_pc:3 opts_game_pc:4 opts_game_pc:9 opts_game_pc:14 opts_graphics:3 opts_graphics:9 opts_graphics:10 opts_graphics:11 opts_ingame_game:3 opts_ingame_game:4 opts_ingame_game:10 opts_ingame_game_ply2:2 opts_live:2 opts_live:4 test:0
+541 msgbox:1 online_logon_gs:8 test:1
+542 msgbox_critical:1 msgbox_network:1
+543 msgbox_network:3
+544 msgbox_network:4
+545 multi:2
+546 multi:3
+547 multi:4
+548 multi:5
+549 multi:6
+550 neonmenu:0 sponsordecalmenu:0
+551 neonmenu:1 online_advanced:9 online_arcade_create:10 online_arcade_search:13 online_career_create:10 online_career_search:11 online_create:9 online_quick:9 online_search:10
+552 netcnf:0
+553 netcnf:1
+554 netcnf:2
+555 netcnf:15
+556 newhighscore:46
+557 newhighscore:47
+558 online_advanced:2 online_arcade_create:0 online_arcade_create:11 online_arcade_search:0 online_arcade_search:2 online_career_create:0 online_career_create:2 online_career_search:2 online_connect_gs:2 online_create:5 online_create_game:3 online_create_gs:2 online_quick:2 online_search:3
+559 online_advanced:3 online_arcade_search:3 online_career_search:3 online_quick:3 online_search:4
+560 online_advanced:4 online_quick:4 online_search:5
+561 online_advanced:5 online_arcade_results:5 online_career_results:5 online_quick:5 online_search:6
+562 online_arcade_create:1 online_career_create:3 online_create:6
+563 online_arcade_create:2 online_arcade_results:8 online_arcade_search:6
+564 online_arcade_create:3
+565 online_arcade_create:4 online_arcade_results:11 online_arcade_search:7 online_career_create:12 online_career_search:13
+566 online_arcade_create:9 online_arcade_results:14 online_career_results:20 online_main:6
+567 online_arcade_results:2 online_career_results:2
+568 online_arcade_results:3 online_career_results:3 online_results:4
+569 online_arcade_results:4 online_career_results:4 online_results:5
+570 online_arcade_results:6 online_career_results:6 online_results:7
+571 online_arcade_results:7
+572 online_arcade_results:13 online_career_results:19
+573 online_arcade_results:15 online_career_results:21
+574 online_arcade_search:4 online_career_search:9
+575 online_career_create:4 online_career_results:7 online_career_search:4 online_results:8
+576 online_career_create:5 online_career_results:8 online_career_search:5
+577 online_career_create:6 online_career_results:9 online_career_search:6
+578 online_career_create:7 online_career_search:7
+579 online_career_create:8 online_career_search:8
+580 online_career_create:9 online_career_search:10
+581 online_career_create:11 online_create_game:2
+582 online_career_results:12
+583 online_connect_gs:3 online_create_gs:3
+584 online_connect_gs:4 online_create_gs:4
+585 online_connect_gs:5 online_create_gs:5
+586 online_connect_gs:6 online_logon_gs:10
+587 online_create:7
+588 online_create:8
+589 online_create_game:4
+590 online_create_game:5 online_results:3
+591 online_create_game:6
+592 online_create_game:7
+593 online_create_gs:6
+594 online_create_gs:7
+595 online_friends:2
+596 online_friends:4
+597 online_friends:5
+598 online_friends:6
+599 online_friends:9 opts_ingame_menu:2 opts_menu:2
+600 online_logon_gs:2
+601 online_logon_gs:3
+602 online_logon_gs:4
+603 online_logon_gs:5
+604 online_logon_gs:6
+605 online_logon_gs:7
+606 online_main:2
+607 online_main:3
+608 online_main:5
+609 online_main:7
+610 online_main:9
+611 online_main:10 online_stats:18
+612 online_main:11
+613 online_main:12
+614 online_main:13
+615 online_mode:1
+616 online_mode:4
+617 online_passcode_xbox:2
+618 online_passcode_xbox:3
+619 online_players:2
+620 online_players:3
+621 online_players:4
+622 online_players:5
+623 online_players:6
+624 online_quick:10
+625 online_results:6
+626 online_results:9
+627 online_results:10
+628 online_results:13
+629 online_results:20
+630 online_results:21
+631 online_stats:0
+632 online_stats:2
+633 online_stats:5
+634 online_stats:6 viewhiscores:6
+635 online_stats:7
+636 online_stats:8
+637 online_stats:9
+638 online_stats:10
+639 online_stats:11
+640 online_stats:12 online_stats:14 viewhiscores:1
+641 online_stats:13
+642 online_stats:16
+643 online_stats:17
+644 online_voice:2
+645 opts_audio:1 opts_audio_ps2:1 opts_ingame_audio:1
+646 opts_audio:2 opts_audio_ps2:2 opts_ingame_audio:2
+647 opts_audio:3 opts_audio_ps2:3 opts_ingame_audio:3
+648 opts_audio:4
+649 opts_audio:5 opts_audio_ps2:8 opts_ingame_audio:4
+650 opts_audio_ps2:4
+651 opts_audio_ps2:5
+652 opts_audio_ps2:6
+653 opts_audio_ps2:7
+654 opts_ctl_pc:0 opts_ctl_ps2:0 opts_ctl_xbox:0
+655 opts_ctl_port:0 opts_ingame_menu:4 opts_menu:4
+656 opts_ctl_port:1
+657 opts_ctl_port:2
+658 opts_ctl_port:3
+659 opts_ctl_port:4
+660 opts_ctl_ps2:1 opts_ctl_xbox:1
+661 opts_ctl_ps2:2 opts_ctl_xbox:2
+662 opts_ctl_ps2:3 opts_ctl_xbox:3
+663 opts_ctl_ps2:4 opts_ctl_xbox:4
+664 opts_game:1
+665 opts_game:2 opts_game_pc:2 opts_ingame_game:2
+666 opts_game:5 opts_game_pc:13
+667 opts_game:7 opts_game_pc:5 opts_ingame_game:5
+668 opts_game:9 opts_game_pc:7 opts_ingame_game:7 opts_ingame_game_ply2:3
+669 opts_game:10 opts_game_pc:8 opts_ingame_game:9
+670 opts_game:12 opts_game_pc:10 opts_ingame_game:11
+671 opts_game:13 opts_game_pc:11 opts_ingame_game:12
+672 opts_game:14
+673 opts_game:16 opts_game_pc:1 opts_ingame_game:1 opts_ingame_game_ply2:1
+674 opts_game_pc:12 opts_ingame_game:8 opts_wheel_dx9:6
+675 opts_graphics:1
+676 opts_graphics:2
+677 opts_graphics:4
+678 opts_graphics:5
+679 opts_graphics:6
+680 opts_graphics:7
+681 opts_graphics:8
+682 opts_graphics:12
+683 opts_graphics:13
+684 opts_ingame_menu:0 opts_menu:0
+685 opts_ingame_menu:1 opts_menu:1
+686 opts_ingame_menu:3 opts_menu:3
+687 opts_ingame_menu:5 opts_menu:5
+688 opts_ingame_menu:6 opts_menu:6
+689 opts_ingame_menu:8 opts_menu:8
+690 opts_live:1
+691 opts_live:3
+692 opts_music:4
+693 opts_music:6
+694 opts_playlist:0
+695 opts_songlist:0
+696 opts_songlist:1
+697 opts_songlist:2
+698 opts_voice:0
+699 opts_voice:1
+700 opts_voice:2
+701 opts_voice:4 opts_voice:5
+702 opts_wheel_dx9:0
+703 opts_wheel_dx9:1
+704 opts_wheel_dx9:2
+705 opts_wheel_dx9:4
+706 opts_wheel_dx9:5
+707 performance:0
+708 performance:1
+709 performance:2
+710 performance:3
+711 schememenu:0
+712 schememenu:1
+713 schememenu:2
+714 schememenu:3
+715 split_selcar:3 split_selcar:6
+716 split_selcar:5
+717 sponsordecalmenu:1
+718 sponsordecalmenu:2
+719 sponsordecalmenu:3
+720 sponsordecalmenu:5
+721 startup:0
+722 stylingmenu:0
+723 stylingmenu:1
+724 stylingmenu:2
+725 stylingmenu:3
+726 stylingmenu:4
+727 stylingmenu:5
+728 stylingmenu:6
+729 stylingmenu:7
+730 stylingmenu:8
+731 stylingmenu:9
+732 stylingmenu:10
+733 stylingmenu:11
+734 stylingmenu:12
+735 stylingmenu:13
+736 stylingmenu:14
+737 suspensionmenu:0
+738 suspensionmenu:1
+739 tintsmenu:0
+740 tintsmenu:1
+741 tuningmenu:0
+742 tuningmenu:1
+743 tuningmenu:2
+744 tuningmenu:3
+745 tuningmenu:4
+746 tuningmenu:5
+747 tuningmenu:6
+748 tuningmenu:7
+749 tuningmenu:8
+750 tuningmenu:9
+751 vid_demo:0
+752 vid_demo:1
+753 vid_demo:2
+754 vid_demo:5
+755 vid_extras:0
+756 vid_extras:1
+757 vid_extras:2
+758 vid_extras:3
+759 vid_extras:4
+760 vid_tutorial:1
+761 vid_tutorial:2
+762 vid_tutorial:4
+763 vid_tutorial:5
+764 vid_tutorial:6
+765 vid_tutorial:7
+766 vid_tutorial:8
+767 vid_tutorial:9
+768 videos:0
+769 videos:1
+770 videos:3
+771 videos:4
+772 viewhiscores:0
+773 viewhiscores:4
+774 viewhiscores:8

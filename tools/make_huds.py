@@ -1,6 +1,5 @@
 """Writes the HUDs mod (mods/HUDs): for each design, its race HUD windows
-(options/design/<id>/ui/windows/*.ui), their English captions, and the
-panels' pictures (ui/textures/exhud_*.png, white: the windows tint them).
+(options/design/<id>/ui/windows/*.ui), and the panels' pictures (ui/textures/exhud_*.png, white: the windows tint them).
 
     python tools/make_huds.py
 
@@ -35,14 +34,24 @@ def font(face, px, argb="255 255 255 255"):
 GAME_MSG, GAME_SMALL = "goodtime14_outline 255 255 255 255", "goodtime11 255 255 255 255"
 
 
+# The windows' words, by name: config/strings.toml has them in the game's
+# languages, and a language mod adds its own by the same names (no need for
+# either mod to know the other). Each a name of its own: a short form has to
+# stay short.
+TEXTS = {
+    "LAP": "lap", "POSITION": "position", "POS": "position_short", "P": "position_letter", "CURRENT": "current",
+    "TIME": "time", "BEST": "best", "LAP RECORD": "lap_record", "RECORD": "record", "REC": "record_short",
+    "SCORE": "score", "COMBO": "combo", "MOVE POINTS": "move_points", "BONUS MOVE": "bonus_move", "SPEED": "speed",
+    "RESPECT": "respect", "N2O": "n2o", "WINNER": "winner",
+}
+
+
 class Window:
     def __init__(self):
         self.elements = []
-        self.captions = []
 
     def caption(self, text):
-        self.captions.append(text)
-        return "%06d" % (len(self.captions) - 1)
+        return "@ex-huds." + TEXTS[text]
 
     def add(self, kind, id_, box, touch=None, **props):
         self.elements.append((kind, id_, box, touch, props))
@@ -76,10 +85,6 @@ class Window:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="ascii", newline="\r\n") as f:
             f.write("\n".join(lines) + "\n")
-        eng = os.path.join(os.path.dirname(path), "english", os.path.basename(path)[:-3] + ".eng")
-        os.makedirs(os.path.dirname(eng), exist_ok=True)
-        with open(eng, "wb") as f:
-            f.write(("\r\n".join(self.captions + ["END"]) + "\r\n").encode("utf-16-le"))
 
 
 def moved(box, dx, dy):
@@ -188,15 +193,16 @@ GREY = "255 185 192 204"
 
 
 COMMON = {"COUNTDOWN1", "CARAHEAD", "CARBEHIND", "SPLIT1", "WRONGWAY1", "DRIVERAID1", "MSG1"}
-JUICED_SIZE = 0.8  # the game's pieces at its size looked too big drawn sharp
+JUICED_SIZE = 0.9  # the game's own size looked too big drawn sharp, 0.8 too small
+JUICED_TOUCH_SIZE = {"sprint": 0.8, "cruise": 0.8}  # on touch, where 0.9 would reach the keys
 
 
-def shrink(win, k, skip=()):
+def shrink(win, k, skip=(), touch_k=None):
     """Every element (but `skip`) at `k` of its size towards its screen
-    corner (by its centre), its fonts too; a touch place towards the top or
-    bottom middle, where the touch forms gather between the keys."""
+    corner (by its centre), its fonts too; a touch place (at `touch_k` of its
+    size, else `k`) towards the top or bottom middle, where the touch forms gather between the keys."""
 
-    def toward(b, middle=False):
+    def toward(b, k, middle=False):
         x, y, w, h = b
         ax = W / 2 if middle else 0 if x + w / 2 < W / 2 else W
         ay = 0 if y + h / 2 < H / 2 else H
@@ -205,8 +211,8 @@ def shrink(win, k, skip=()):
     out = []
     for kind, id_, box, touch, props in win.elements:
         if id_ not in skip:
-            box = toward(box)
-            touch = toward(touch, middle=True) if touch else None
+            box = toward(box, k)
+            touch = toward(touch, touch_k or k, middle=True) if touch else None
             font_ = props.get("Font")
             if font_ and "@" in font_.split()[0]:
                 name, size = font_.split()[0].split("@")
@@ -417,7 +423,7 @@ def juiced(mode):
     dial("Meter", "NOSMETER1", nos, Colour=NOS, MeterType="HORIZONTAL", MeterBackColour="0 0 0 0")
     dial("Text", "NOSBG", (c[0], c[1] + c[2] * 0.83, c[2], 18), Colour="0 0 0 0", Caption=win.caption("N2O"), Font=font(HEAVY, 13, "255 255 143 229"), Align="Centre")
     drop(win, mode)
-    shrink(win, JUICED_SIZE, skip=COMMON | {"MENU"})
+    shrink(win, JUICED_SIZE, skip=COMMON | {"MENU"}, touch_k=JUICED_TOUCH_SIZE.get(mode))
     return win
 
 
@@ -671,7 +677,6 @@ def split_window(design, middle=200):
     k = SPLIT_SIZE
     win = Window()
     race = design("race")
-    win.captions = list(race.captions)
     win.add("Box", "DIVIDER", (0, 268, 960, 4), None, Colour="255 0 0 0")
     for seat, top in ((1, 0), (2, 270)):
         for kind, id_, (x, y, w, h), _touch, props in race.elements:

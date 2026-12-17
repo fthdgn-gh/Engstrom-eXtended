@@ -1,0 +1,63 @@
+# The languages this mod adds (Engstrom's config/languages.toml). Written by
+# tools/make_languages.py from languages/: change those, not this.
+
+[[language]]
+id = "turkish"
+name = "TÜRKÇE"
+label = "DİL"
+extension = "tur"
+letters = "ğĞşŞıİçöüâîû"
+thousands = "."
+text = "turkish.txt"
+captions = "turkish"
+messages = "jettext_turkish.txt"
+plain-dates = true
+
+[[language]]
+id = "portuguese"
+name = "PORTUGUÊS (BRASIL)"
+label = "IDIOMA"
+extension = "por"
+letters = "ãõçáéíóúâêôà"
+thousands = "."
+text = "portuguese.txt"
+captions = "portuguese"
+messages = "jettext_portuguese.txt"
+plain-dates = true
+
+[[language]]
+id = "ukrainian"
+name = "УКРАЇНСЬКА"
+label = "МОВА"
+extension = "ukr"
+letters = "абвгґдеєжзиіїйклмнопрстуфхцчшщьюяАБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ"
+font = "russoone"
+thousands = " "
+text = "ukrainian.txt"
+captions = "ukrainian"
+messages = "jettext_ukrainian.txt"
+plain-dates = true
+
+[[language]]
+id = "romanian"
+name = "ROMÂNĂ"
+label = "LIMBA"
+extension = "rom"
+letters = "ăĂâîșȘțȚ"
+thousands = "."
+text = "romanian.txt"
+captions = "romanian"
+messages = "jettext_romanian.txt"
+plain-dates = true
+
+[[language]]
+id = "hungarian"
+name = "MAGYAR"
+label = "NYELV"
+extension = "hun"
+letters = "áéíóöőŐúüűŰ"
+thousands = " "
+text = "hungarian.txt"
+captions = "hungarian"
+messages = "jettext_hungarian.txt"
+plain-dates = true

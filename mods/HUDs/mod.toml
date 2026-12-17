@@ -4,10 +4,10 @@
 # pictures.
 id          = "ex-huds"
 name        = "HUDs"
-version     = "0.1.1"
+version     = "0.2.0"
 author      = "The Engstrom contributors"
 description = "The race HUD in a design of your choice: Juiced (the game's own, redrawn), Arc, Minimal or Dash Strip."
-engstrom    = "0.2.1"
+engstrom    = "0.2.2"
 
 [[option]]
 id      = "design"

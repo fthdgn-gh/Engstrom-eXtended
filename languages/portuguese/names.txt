@@ -1,0 +1,90 @@
+not_yet|Ainda não disponível no Engstrom
+online.server|SERVIDOR
+online.no_server|NENHUM
+online.server_title|digite o domínio dos servidores
+online.set_server|Escolha SERVIDOR primeiro: o domínio dos servidores online a usar.
+career_failed|Não foi possível ler os arquivos da carreira
+display.menu|TELA
+display.title|OPÇÕES DE TELA
+display.resolution|RESOLUÇÃO
+display.mode|EXIBIÇÃO
+display.widescreen|TELA LARGA
+display.antialiasing|ANTISSERRILHADO
+display.window|JANELA
+display.fullscreen|TELA CHEIA
+display.keep|Manter esta tela? Ela volta em 15 segundos.
+touch.menu|TOQUE
+touch.title|OPÇÕES DE TOQUE
+touch.style|ESTILO DAS TECLAS
+touch.steering|DIREÇÃO
+touch.keys|TECLAS DE TOQUE
+touch.steering.tilt|INCLINAÇÃO
+touch.steering.pad|ÁREA DESLIZANTE
+touch.steering.buttons|BOTÕES
+controls.preset|PREDEFINIÇÃO
+controls.brake_reverses|SEGURE O FREIO PARA RÉ
+controls.keyboard|TECLADO
+controls.pad|CONTROLE
+controls.press_key|PRESSIONE UMA TECLA (ESC: CANCELAR)
+controls.press_pad|PRESSIONE UM BOTÃO OU MOVA UM DIRECIONAL (ESC: CANCELAR)
+controls.preset.classic|CLÁSSICO
+controls.preset.modern|MODERNO
+controls.preset.custom|PERSONALIZADO
+control.STEERING|VIRAR À ESQUERDA
+control.STEERING.2|VIRAR À DIREITA
+control.THROTTLE|ACELERADOR
+control.BRAKE|FREIO
+control.HANDBRAKE|FREIO DE MÃO
+control.REVERSE|RÉ
+control.NITRO|NITRO
+control.GEAR_UP|SUBIR MARCHA
+control.GEAR_DOWN|REDUZIR MARCHA
+control.CHANGE_CAMERA|MUDAR CÂMERA
+control.REAR_VIEW|VISÃO TRASEIRA
+control.DRIVER_HORN|BUZINA
+control.RESET|REPOSICIONAR CARRO
+ex-huds.lap|VOLTA
+ex-huds.position|POSIÇÃO
+ex-huds.position_short|POS
+ex-huds.position_letter|P
+ex-huds.current|ATUAL
+ex-huds.time|TEMPO
+ex-huds.best|MELHOR
+ex-huds.lap_record|RECORDE DE VOLTA
+ex-huds.record|RECORDE
+ex-huds.record_short|REC
+ex-huds.score|PONTOS
+ex-huds.combo|COMBO
+ex-huds.move_points|PONTOS DA MANOBRA
+ex-huds.bonus_move|MANOBRA BÔNUS
+ex-huds.speed|VELOC.
+ex-huds.respect|RESPEITO
+ex-huds.n2o|N2O
+ex-huds.winner|VENCEDOR
+mods.menu|MODS
+mods.title|MODS
+mods.installed|INSTALADOS:
+mods.order|ORDEM DE CARREGAMENTO
+mods.first|CARREGADOS PRIMEIRO:
+mods.packs|POR PACOTE
+mods.new|NOVO
+mods.none|Nenhum mod instalado. Coloque-os em:
+mods.manifest|Não é possível ler o mod.toml dele
+mods.needs|Precisa de %s, que não está carregado
+mods.conflicts|Conflita com %s, carregado antes dele
+mods.version|Precisa do Engstrom %s ou mais recente
+mods.failed|Um mod impediu o jogo de carregar, por isso ele roda sem mods:
+mods.write_failed|Não é possível salvar a ordem de carregamento
+mods.get|OBTER MODS
+mods.available|DISPONÍVEIS:
+mods.refresh|ATUALIZAR LISTA
+mods.loading|Carregando...
+mods.unreachable|Não é possível ler: %s
+mods.install|INSTALAR
+mods.update|ATUALIZAR PARA %s
+mods.uptodate|INSTALADO
+mods.remove|SELECIONE DE NOVO PARA REMOVER
+mods.byhand|SEU (NÃO É DAQUI)
+mods.getting|BAIXANDO %s
+mods.get_failed|Falhou: %s
+mods.stopping|Parando...

@@ -1,0 +1,11 @@
+32|Încărcare reușită!
+33|Salvare reușită!
+82|Pilotul există deja. Îl înlocuiești pe cel anterior?
+83|Se încarcă datele...
+84|Se salvează datele...
+86|Încărcare reușită
+87|Salvare reușită
+90|Încărcare eșuată! Eroare de citire.
+91|Salvare eșuată! Eroare de scriere
+93|Încărcare eșuată! Salvarea este coruptă
+95|Sigur vrei să ștergi pilotul 

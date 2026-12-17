@@ -1,0 +1,11 @@
+32|Carregado com sucesso!
+33|Salvo com sucesso!
+82|O piloto já existe. Substituir o anterior?
+83|Carregando dados...
+84|Salvando dados...
+86|Carregado com Sucesso
+87|Salvo com Sucesso
+90|Falha ao carregar! Erro de leitura.
+91|Falha ao salvar! Erro de gravação
+93|Falha ao carregar! Jogo salvo corrompido
+95|Tem certeza de que quer excluir o piloto 

@@ -1,0 +1,90 @@
+not_yet|Încă nu există în Engstrom
+online.server|SERVER
+online.no_server|NICIUNUL
+online.server_title|introdu domeniul serverelor
+online.set_server|Alege mai întâi SERVER: domeniul serverelor online.
+career_failed|Fișierele carierei nu pot fi citite
+display.menu|ECRAN
+display.title|OPȚIUNI ECRAN
+display.resolution|REZOLUȚIE
+display.mode|AFIȘARE
+display.widescreen|ECRAN LAT
+display.antialiasing|ANTI-ALIASING
+display.window|FEREASTRĂ
+display.fullscreen|ECRAN COMPLET
+display.keep|Păstrezi acest ecran? Revine în 15 secunde.
+touch.menu|TACTIL
+touch.title|OPȚIUNI TACTILE
+touch.style|STIL TASTE
+touch.steering|DIRECȚIE
+touch.keys|TASTE TACTILE
+touch.steering.tilt|ÎNCLINARE
+touch.steering.pad|ZONĂ GLISANTĂ
+touch.steering.buttons|BUTOANE
+controls.preset|PRESETARE
+controls.brake_reverses|ȚINE FRÂNA PENTRU MARȘARIER
+controls.keyboard|TASTATURĂ
+controls.pad|GAMEPAD
+controls.press_key|APASĂ O TASTĂ (ESC: ANULARE)
+controls.press_pad|APASĂ UN BUTON SAU MIȘCĂ UN STICK (ESC: ANULARE)
+controls.preset.classic|CLASIC
+controls.preset.modern|MODERN
+controls.preset.custom|PERSONALIZAT
+control.STEERING|VIRAJ STÂNGA
+control.STEERING.2|VIRAJ DREAPTA
+control.THROTTLE|ACCELERAȚIE
+control.BRAKE|FRÂNĂ
+control.HANDBRAKE|FRÂNĂ DE MÂNĂ
+control.REVERSE|MARȘARIER
+control.NITRO|NITRO
+control.GEAR_UP|TREAPTĂ SUPERIOARĂ
+control.GEAR_DOWN|TREAPTĂ INFERIOARĂ
+control.CHANGE_CAMERA|SCHIMBĂ CAMERA
+control.REAR_VIEW|VEDERE ÎN SPATE
+control.DRIVER_HORN|CLAXON
+control.RESET|RESETEAZĂ MAȘINA
+ex-huds.lap|TUR
+ex-huds.position|POZIȚIE
+ex-huds.position_short|POZ
+ex-huds.position_letter|P
+ex-huds.current|ACTUAL
+ex-huds.time|TIMP
+ex-huds.best|RECORD
+ex-huds.lap_record|RECORD DE TUR
+ex-huds.record|RECORD
+ex-huds.record_short|REC
+ex-huds.score|SCOR
+ex-huds.combo|COMBO
+ex-huds.move_points|PUNCTE FIGURĂ
+ex-huds.bonus_move|FIGURĂ BONUS
+ex-huds.speed|VITEZĂ
+ex-huds.respect|RESPECT
+ex-huds.n2o|N2O
+ex-huds.winner|CÂȘTIGĂTOR
+mods.menu|MODURI
+mods.title|MODURI
+mods.installed|INSTALATE:
+mods.order|ORDINEA DE ÎNCĂRCARE
+mods.first|ÎNCĂRCATE PRIMELE:
+mods.packs|PE PACHETE
+mods.new|NOU
+mods.none|Niciun mod instalat. Pune-le în:
+mods.manifest|Fișierul său mod.toml nu poate fi citit
+mods.needs|Are nevoie de %s, care nu este încărcat
+mods.conflicts|Intră în conflict cu %s, încărcat înaintea lui
+mods.version|Necesită Engstrom %s sau mai nou
+mods.failed|Un mod a împiedicat încărcarea jocului, care rulează fără moduri:
+mods.write_failed|Ordinea de încărcare nu poate fi salvată
+mods.get|OBȚINE MODURI
+mods.available|DISPONIBILE:
+mods.refresh|REÎMPROSPĂTEAZĂ
+mods.loading|Se încarcă...
+mods.unreachable|Nu poate fi citit: %s
+mods.install|INSTALEAZĂ
+mods.update|ACTUALIZEAZĂ LA %s
+mods.uptodate|INSTALAT
+mods.remove|SELECTEAZĂ DIN NOU PENTRU A ELIMINA
+mods.byhand|AL TĂU (NU DE AICI)
+mods.getting|SE DESCARCĂ %s
+mods.get_failed|Eșuat: %s
+mods.stopping|Se oprește...

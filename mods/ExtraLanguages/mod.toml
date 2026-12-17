@@ -1,0 +1,9 @@
+# Extra Languages: languages the game never had, picked on OPTIONS, GAME,
+# LANGUAGE. Written by tools/make_languages.py from languages/ (its text a
+# language does not have yet shows in English).
+id          = "ex-languages"
+name        = "Extra Languages"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Turkish, Portuguese (Brazil), Ukrainian, Romanian and Hungarian: pick one on OPTIONS, GAME, LANGUAGE."
+engstrom    = "0.2.2"

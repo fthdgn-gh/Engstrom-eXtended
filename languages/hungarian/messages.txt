@@ -1,0 +1,11 @@
+32|Sikeres betöltés!
+33|Sikeres mentés!
+82|Már van ilyen versenyző. Felülírod a korábbit?
+83|Adatok betöltése...
+84|Adatok mentése...
+86|Sikeres betöltés
+87|Sikeres mentés
+90|Sikertelen betöltés! Olvasási hiba.
+91|Sikertelen mentés! Írási hiba
+93|Sikertelen betöltés! A mentés sérült
+95|Biztosan törlöd ezt a versenyzőt: 

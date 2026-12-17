@@ -14,7 +14,7 @@
 
 	BeginText PLABEL 0.3900 0.0241 0.0135 0.0481
 		 Colour 0 0 0 0
-		 Caption 000000
+		 Caption @ex-huds.position_letter
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -38,7 +38,7 @@
 
 	BeginText LAPLABEL 0.4614 0.0241 0.0298 0.0481
 		 Colour 0 0 0 0
-		 Caption 000001
+		 Caption @ex-huds.lap
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -152,7 +152,7 @@
 
 	BeginText PLABEL_P2 0.3900 0.5241 0.0135 0.0481
 		 Colour 0 0 0 0
-		 Caption 000000
+		 Caption @ex-huds.position_letter
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -177,7 +177,7 @@
 
 	BeginText LAPLABEL_P2 0.4614 0.5241 0.0298 0.0481
 		 Colour 0 0 0 0
-		 Caption 000001
+		 Caption @ex-huds.lap
 		 Font saira-bold@8.6 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -295,7 +295,7 @@
 
 	BeginText WINNER1 0.2000 0.2500 0.6000 0.1000
 		 Colour 0 0 0 0
-		 Caption 000004
+		 Caption @ex-huds.winner
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
 		 HudColour bright
@@ -308,7 +308,7 @@
 
 	BeginText WINNER2 0.2000 0.6852 0.6000 0.1000
 		 Colour 0 0 0 0
-		 Caption 000005
+		 Caption @ex-huds.winner
 		 Font saira-extrabold@32 255 255 255 255
 		 Align Centre
 		 HudColour bright

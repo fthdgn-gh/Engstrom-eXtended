@@ -1,0 +1,90 @@
+not_yet|Engstrom'da henüz yok
+online.server|SUNUCU
+online.no_server|YOK
+online.server_title|sunucuların alan adını gir
+online.set_server|Önce SUNUCU seç: kullanılacak çevrimiçi sunucuların alan adı.
+career_failed|Kariyer dosyaları okunamıyor
+display.menu|EKRAN
+display.title|EKRAN SEÇENEKLERİ
+display.resolution|ÇÖZÜNÜRLÜK
+display.mode|GÖRÜNTÜ
+display.widescreen|GENİŞ EKRAN
+display.antialiasing|KENAR YUMUŞATMA
+display.window|PENCERE
+display.fullscreen|TAM EKRAN
+display.keep|Bu görüntü kalsın mı? 15 saniye sonra eskisine döner.
+touch.menu|DOKUNMATİK
+touch.title|DOKUNMATİK SEÇENEKLERİ
+touch.style|TUŞ STİLİ
+touch.steering|DİREKSİYON
+touch.keys|DOKUNMATİK TUŞLAR
+touch.steering.tilt|EĞİM
+touch.steering.pad|KAYDIRMA ALANI
+touch.steering.buttons|TUŞLAR
+controls.preset|HAZIR AYAR
+controls.brake_reverses|GERİ İÇİN FRENE BASILI TUT
+controls.keyboard|KLAVYE
+controls.pad|OYUN KOLU
+controls.press_key|BİR TUŞA BAS (ESC: İPTAL)
+controls.press_pad|BİR DÜĞMEYE BAS VEYA ÇUBUĞU OYNAT (ESC: İPTAL)
+controls.preset.classic|KLASİK
+controls.preset.modern|MODERN
+controls.preset.custom|ÖZEL
+control.STEERING|SOLA DÖN
+control.STEERING.2|SAĞA DÖN
+control.THROTTLE|GAZ
+control.BRAKE|FREN
+control.HANDBRAKE|EL FRENİ
+control.REVERSE|GERİ VİTES
+control.NITRO|NİTRO
+control.GEAR_UP|VİTES YÜKSELT
+control.GEAR_DOWN|VİTES DÜŞÜR
+control.CHANGE_CAMERA|KAMERA DEĞİŞTİR
+control.REAR_VIEW|ARKA GÖRÜŞ
+control.DRIVER_HORN|KORNA
+control.RESET|ARABAYI SIFIRLA
+ex-huds.lap|TUR
+ex-huds.position|SIRA
+ex-huds.position_short|SIRA
+ex-huds.position_letter|S
+ex-huds.current|ŞİMDİKİ
+ex-huds.time|SÜRE
+ex-huds.best|EN İYİ
+ex-huds.lap_record|TUR REKORU
+ex-huds.record|REKOR
+ex-huds.record_short|REK
+ex-huds.score|PUAN
+ex-huds.combo|KOMBO
+ex-huds.move_points|HAREKET PUANI
+ex-huds.bonus_move|BONUS HAREKET
+ex-huds.speed|HIZ
+ex-huds.respect|SAYGI
+ex-huds.n2o|N2O
+ex-huds.winner|KAZANAN
+mods.menu|MODLAR
+mods.title|MODLAR
+mods.installed|YÜKLÜ:
+mods.order|YÜKLEME SIRASI
+mods.first|İLK YÜKLENEN:
+mods.packs|PAKETLERE GÖRE
+mods.new|YENİ
+mods.none|Yüklü mod yok. Modları buraya koy:
+mods.manifest|mod.toml dosyası okunamıyor
+mods.needs|%s gerekli ama yüklenmedi
+mods.conflicts|Daha önce yüklenen %s ile çakışıyor
+mods.version|Engstrom %s veya üstü gerekli
+mods.failed|Bir mod oyunun yüklenmesini engelledi, oyun modsuz çalışıyor:
+mods.write_failed|Yükleme sırası kaydedilemiyor
+mods.get|MOD İNDİR
+mods.available|MEVCUT:
+mods.refresh|YENİLE
+mods.loading|Yükleniyor...
+mods.unreachable|Okunamıyor: %s
+mods.install|YÜKLE
+mods.update|GÜNCELLE: %s
+mods.uptodate|YÜKLÜ
+mods.remove|KALDIRMAK İÇİN TEKRAR SEÇ
+mods.byhand|SENİN (BURADAN DEĞİL)
+mods.getting|İNDİRİLİYOR: %s
+mods.get_failed|Başarısız: %s
+mods.stopping|Durduruluyor...

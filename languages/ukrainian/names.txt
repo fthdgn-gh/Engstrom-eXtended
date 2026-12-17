@@ -1,0 +1,90 @@
+not_yet|В Engstrom цього ще немає
+online.server|СЕРВЕР
+online.no_server|НЕМАЄ
+online.server_title|введіть домен серверів
+online.set_server|Спершу оберіть СЕРВЕР: домен онлайн-серверів.
+career_failed|Не вдається прочитати файли кар'єри
+display.menu|ЕКРАН
+display.title|НАЛАШТУВАННЯ ЕКРАНА
+display.resolution|РОЗДІЛЬНІСТЬ
+display.mode|РЕЖИМ
+display.widescreen|ШИРОКИЙ ЕКРАН
+display.antialiasing|ЗГЛАДЖУВАННЯ
+display.window|ВІКНО
+display.fullscreen|ПОВНИЙ ЕКРАН
+display.keep|Залишити цей режим? Він повернеться за 15 секунд.
+touch.menu|СЕНСОР
+touch.title|НАЛАШТУВАННЯ СЕНСОРА
+touch.style|СТИЛЬ КНОПОК
+touch.steering|КЕРМУВАННЯ
+touch.keys|СЕНСОРНІ КНОПКИ
+touch.steering.tilt|НАХИЛ
+touch.steering.pad|СЕНСОРНА ЗОНА
+touch.steering.buttons|КНОПКИ
+controls.preset|ПРЕСЕТ
+controls.brake_reverses|УТРИМУЙТЕ ГАЛЬМО ДЛЯ ЗАДНЬОГО ХОДУ
+controls.keyboard|КЛАВІАТУРА
+controls.pad|ГЕЙМПАД
+controls.press_key|НАТИСНІТЬ КЛАВІШУ (ESC: СКАСУВАТИ)
+controls.press_pad|НАТИСНІТЬ КНОПКУ АБО РУХНІТЬ СТІК (ESC: СКАСУВАТИ)
+controls.preset.classic|КЛАСИЧНИЙ
+controls.preset.modern|СУЧАСНИЙ
+controls.preset.custom|ВЛАСНИЙ
+control.STEERING|ЛІВОРУЧ
+control.STEERING.2|ПРАВОРУЧ
+control.THROTTLE|ГАЗ
+control.BRAKE|ГАЛЬМО
+control.HANDBRAKE|РУЧНЕ ГАЛЬМО
+control.REVERSE|ЗАДНІЙ ХІД
+control.NITRO|НІТРО
+control.GEAR_UP|ПЕРЕДАЧА ВГОРУ
+control.GEAR_DOWN|ПЕРЕДАЧА ВНИЗ
+control.CHANGE_CAMERA|ЗМІНИТИ ВИД
+control.REAR_VIEW|ВИД НАЗАД
+control.DRIVER_HORN|СИГНАЛ
+control.RESET|ПОВЕРНУТИ АВТО
+ex-huds.lap|КОЛО
+ex-huds.position|ПОЗИЦІЯ
+ex-huds.position_short|ПОЗ
+ex-huds.position_letter|П
+ex-huds.current|ПОТОЧНЕ
+ex-huds.time|ЧАС
+ex-huds.best|КРАЩЕ
+ex-huds.lap_record|РЕКОРД КОЛА
+ex-huds.record|РЕКОРД
+ex-huds.record_short|РЕК
+ex-huds.score|ОЧКИ
+ex-huds.combo|КОМБО
+ex-huds.move_points|ОЧКИ ЗА ТРЮК
+ex-huds.bonus_move|БОНУСНИЙ ТРЮК
+ex-huds.speed|ШВИДКІСТЬ
+ex-huds.respect|ПОВАГА
+ex-huds.n2o|N2O
+ex-huds.winner|ПЕРЕМОЖЕЦЬ
+mods.menu|МОДИ
+mods.title|МОДИ
+mods.installed|ВСТАНОВЛЕНІ:
+mods.order|ПОРЯДОК ЗАВАНТАЖЕННЯ
+mods.first|ЗАВАНТАЖУЮТЬСЯ ПЕРШИМИ:
+mods.packs|ЗА ПАКЕТАМИ
+mods.new|НОВИЙ
+mods.none|Модів не встановлено. Покладіть їх сюди:
+mods.manifest|Його mod.toml не читається
+mods.needs|Потрібен %s, який не завантажено
+mods.conflicts|Конфліктує з %s, завантаженим раніше
+mods.version|Потрібен Engstrom %s або новіший
+mods.failed|Мод завадив завантаженню гри, тому вона працює без модів:
+mods.write_failed|Не вдається зберегти порядок завантаження
+mods.get|ОТРИМАТИ МОДИ
+mods.available|ДОСТУПНІ:
+mods.refresh|ОНОВИТИ СПИСОК
+mods.loading|Завантаження...
+mods.unreachable|Не вдається прочитати: %s
+mods.install|ВСТАНОВИТИ
+mods.update|ОНОВИТИ ДО %s
+mods.uptodate|ВСТАНОВЛЕНО
+mods.remove|ОБЕРІТЬ ЩЕ РАЗ, ЩОБ ВИДАЛИТИ
+mods.byhand|ВАШ (НЕ ЗВІДСИ)
+mods.getting|ЗАВАНТАЖЕННЯ %s
+mods.get_failed|Помилка: %s
+mods.stopping|Зупинка...

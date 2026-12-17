@@ -1,0 +1,90 @@
+not_yet|Az Engstromban még nincs
+online.server|SZERVER
+online.no_server|NINCS
+online.server_title|add meg a szerverek domainjét
+online.set_server|Előbb válaszd a SZERVER pontot: a használandó szerverek domainje.
+career_failed|A karrier fájljai nem olvashatók
+display.menu|KÉPERNYŐ
+display.title|KÉPERNYŐ-BEÁLLÍTÁSOK
+display.resolution|FELBONTÁS
+display.mode|MEGJELENÍTÉS
+display.widescreen|SZÉLESVÁSZNÚ
+display.antialiasing|ÉLSIMÍTÁS
+display.window|ABLAK
+display.fullscreen|TELJES KÉPERNYŐ
+display.keep|Megtartod ezt a beállítást? 15 másodperc múlva visszaáll.
+touch.menu|ÉRINTÉS
+touch.title|ÉRINTÉSI BEÁLLÍTÁSOK
+touch.style|GOMBOK STÍLUSA
+touch.steering|KORMÁNYZÁS
+touch.keys|ÉRINTŐGOMBOK
+touch.steering.tilt|DÖNTÉS
+touch.steering.pad|CSÚSZTATÓ FELÜLET
+touch.steering.buttons|GOMBOK
+controls.preset|SABLON
+controls.brake_reverses|FÉK NYOMVA TARTÁSA: TOLATÁS
+controls.keyboard|BILLENTYŰZET
+controls.pad|KONTROLLER
+controls.press_key|NYOMJ MEG EGY BILLENTYŰT (ESC: MÉGSE)
+controls.press_pad|NYOMJ MEG EGY GOMBOT VAGY MOZDÍTS EGY KART (ESC: MÉGSE)
+controls.preset.classic|KLASSZIKUS
+controls.preset.modern|MODERN
+controls.preset.custom|EGYÉNI
+control.STEERING|KORMÁNY BALRA
+control.STEERING.2|KORMÁNY JOBBRA
+control.THROTTLE|GÁZ
+control.BRAKE|FÉK
+control.HANDBRAKE|KÉZIFÉK
+control.REVERSE|HÁTRAMENET
+control.NITRO|NITRÓ
+control.GEAR_UP|FOKOZAT FEL
+control.GEAR_DOWN|FOKOZAT LE
+control.CHANGE_CAMERA|KAMERAVÁLTÁS
+control.REAR_VIEW|HÁTRATEKINTÉS
+control.DRIVER_HORN|DUDA
+control.RESET|AUTÓ VISSZAÁLLÍTÁSA
+ex-huds.lap|KÖR
+ex-huds.position|HELYEZÉS
+ex-huds.position_short|HELY
+ex-huds.position_letter|H
+ex-huds.current|JELENLEGI
+ex-huds.time|IDŐ
+ex-huds.best|LEGJOBB
+ex-huds.lap_record|KÖRREKORD
+ex-huds.record|REKORD
+ex-huds.record_short|REK
+ex-huds.score|PONT
+ex-huds.combo|KOMBÓ
+ex-huds.move_points|TRÜKKPONT
+ex-huds.bonus_move|BÓNUSZ TRÜKK
+ex-huds.speed|SEBESSÉG
+ex-huds.respect|TISZTELET
+ex-huds.n2o|N2O
+ex-huds.winner|GYŐZTES
+mods.menu|MODOK
+mods.title|MODOK
+mods.installed|TELEPÍTVE:
+mods.order|BETÖLTÉSI SORREND
+mods.first|ELSŐKÉNT BETÖLTVE:
+mods.packs|CSOMAG SZERINT
+mods.new|ÚJ
+mods.none|Nincs telepített mod. Ide tedd őket:
+mods.manifest|A mod.toml fájlja nem olvasható
+mods.needs|Szükséges hozzá: %s, de nincs betöltve
+mods.conflicts|Ütközik ezzel: %s, amely előbb töltődik be
+mods.version|Engstrom %s vagy újabb szükséges
+mods.failed|Egy mod megakadályozta a játék betöltését, ezért modok nélkül fut:
+mods.write_failed|A betöltési sorrend nem menthető
+mods.get|MODOK LETÖLTÉSE
+mods.available|ELÉRHETŐ:
+mods.refresh|FRISSÍTÉS
+mods.loading|Betöltés...
+mods.unreachable|Nem olvasható: %s
+mods.install|TELEPÍTÉS
+mods.update|FRISSÍTÉS: %s
+mods.uptodate|TELEPÍTVE
+mods.remove|VÁLASZD ÚJRA AZ ELTÁVOLÍTÁSHOZ
+mods.byhand|SAJÁT (NEM INNEN)
+mods.getting|LETÖLTÉS: %s
+mods.get_failed|Sikertelen: %s
+mods.stopping|Leállítás...

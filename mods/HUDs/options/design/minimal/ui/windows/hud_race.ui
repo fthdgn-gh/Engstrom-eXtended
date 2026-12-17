@@ -52,7 +52,7 @@
 	BeginText PLABEL 0.3307 0.0370 0.0208 0.0741
 		 TouchPlace 0.3307 0.1148 0.0208 0.0741
 		 Colour 0 0 0 0
-		 Caption 000000
+		 Caption @ex-huds.position_letter
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -80,7 +80,7 @@
 	BeginText LAPLABEL 0.4406 0.0370 0.0458 0.0741
 		 TouchPlace 0.4406 0.1148 0.0458 0.0741
 		 Colour 0 0 0 0
-		 Caption 000001
+		 Caption @ex-huds.lap
 		 Font saira-bold@13.3 255 255 255 255
 		 Align Right
 		 HudColour bright
@@ -116,7 +116,7 @@
 	BeginText BESTLABEL 0.3958 0.1148 0.1000 0.0333
 		 TouchPlace 0.3958 0.1926 0.1000 0.0333
 		 Colour 0 0 0 0
-		 Caption 000002
+		 Caption @ex-huds.best
 		 Font saira-bold@9.3 255 185 192 204
 		 Align Right
 	EndText
@@ -146,7 +146,7 @@
 	BeginText RESPECT_TEXT 0.8417 0.0952 0.1604 0.0259
 		 TouchPlace 0.6521 0.1730 0.1604 0.0259
 		 Colour 0 0 0 0
-		 Caption 000003
+		 Caption @ex-huds.respect
 		 Font saira-extrabold@7 255 255 255 255
 		 Align Centre
 		 HudColour bright

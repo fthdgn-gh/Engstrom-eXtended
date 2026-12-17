@@ -1,0 +1,11 @@
+32|Yükleme başarılı!
+33|Kaydetme başarılı!
+82|Sürücü zaten var. Önceki sürücünün üzerine yazılsın mı?
+83|Veriler yükleniyor...
+84|Veriler kaydediliyor...
+86|Yükleme Başarılı
+87|Kaydetme Başarılı
+90|Yükleme başarısız! Veri okuma hatası.
+91|Kaydetme başarısız! Veri yazma hatası
+93|Yükleme başarısız! Kayıt bozuk
+95|Şu sürücüyü silmek istediğinden emin misin: 

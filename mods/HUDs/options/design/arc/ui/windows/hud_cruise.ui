@@ -34,7 +34,7 @@
 	BeginText SCORETITLE 0.0542 0.0593 0.1521 0.0315
 		 TouchPlace 0.3186 0.0172 0.1252 0.0259
 		 Colour 0 0 0 0
-		 Caption 000001
+		 Caption @ex-huds.score
 		 Font saira-extrabold@8.7 255 185 192 204
 		 Align Left
 	EndText
@@ -50,7 +50,7 @@
 	BeginText COMBOTITLE 0.0542 0.1519 0.1521 0.0315
 		 TouchPlace 0.3186 0.0935 0.1252 0.0259
 		 Colour 0 0 0 0
-		 Caption 000002
+		 Caption @ex-huds.combo
 		 Font saira-extrabold@8.7 255 185 192 204
 		 Align Left
 	EndText
@@ -66,7 +66,7 @@
 	BeginText T_POINTS 0.0542 0.2444 0.1521 0.0315
 		 TouchPlace 0.3186 0.1697 0.1252 0.0259
 		 Colour 0 0 0 0
-		 Caption 000003
+		 Caption @ex-huds.move_points
 		 Font saira-extrabold@8.7 255 185 192 204
 		 Align Left
 	EndText
@@ -89,7 +89,7 @@
 	BeginText BONUS_TEXT 0.0542 0.7704 0.2458 0.0333
 		 TouchPlace 0.0513 0.3419 0.1891 0.0256
 		 Colour 0 0 0 0
-		 Caption 000004
+		 Caption @ex-huds.bonus_move
 		 Font saira-extrabold@8.7 255 185 192 204
 		 Align Left
 	EndText
@@ -124,7 +124,7 @@
 	BeginText LR_LAPTIME1 0.7604 0.1148 0.1250 0.0370
 		 TouchPlace 0.5479 0.0778 0.1250 0.0370
 		 Colour 0 0 0 0
-		 Caption 000005
+		 Caption @ex-huds.record
 		 Font saira-bold@10 255 185 192 204
 		 Align Right
 	EndText
@@ -154,7 +154,7 @@
 	BeginText RESPECT_TEXT 0.7937 0.2400 0.1833 0.0296
 		 TouchPlace 0.5750 0.1844 0.1833 0.0296
 		 Colour 0 0 0 0
-		 Caption 000006
+		 Caption @ex-huds.respect
 		 Font saira-extrabold@8 255 255 255 255
 		 Align Centre
 		 HudColour bright
