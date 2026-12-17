@@ -615,15 +615,83 @@ def strip(mode):
 DESIGNS = {"juiced": juiced, "arc": arc, "minimal": minimal, "strip": strip}
 
 
+# --- Split screen ------------------------------------------------------------
+# hud_split: player 1 in the top half, player 2 in the bottom one. Each half
+# is the design's circuit HUD without the map, the best lap and the record,
+# at SPLIT_SIZE towards its half's corners (pieces in the middle stay in the
+# middle). Player 2's ids are the game's second seat's (SPEED1 -> SPEED2;
+# the race's SeatWindow::seatId), the design's own made unique, and its
+# HUD-coloured pieces take player 2's colour (HudSeat 2).
+
+SPLIT_SIZE = 0.65
+SPLIT_DROP = MAP_IDS | BEST_IDS | COMMON | {
+    "LR_TIME1", "LR_LAPTIME1", "DIGITAL_BG_RECORD1", "TIMELABEL1", "TIMEPANEL1", "TIMEFRAME1",
+    "RESPECT", "RESPECT_ICON", "RESPECT_TEXT", "MENU"}
+
+
+def seat_id(id_):
+    """Player 2's id for player 1's (as the race maps them)."""
+    if id_ in ("NOSBG", "CURVEWARNING", "LAPSTXT", "NEWBOX", "CURRENT"):
+        return id_ + "2"
+    if len(id_) >= 2 and id_[-1] == "1" and not id_[-2].isdigit():
+        return id_[:-1] + "2"
+    return id_
+
+
+# How far from the middle a piece keeps to it (the strip: the whole bar).
+SPLIT_MIDDLE = {"strip": W / 2}
+
+
+def split_window(design, middle=200):
+    k = SPLIT_SIZE
+    win = Window()
+    race = design("race")
+    win.captions = list(race.captions)
+    win.add("Box", "DIVIDER", (0, 268, 960, 4), None, Colour="255 0 0 0")
+    for seat, top in ((1, 0), (2, 270)):
+        for kind, id_, (x, y, w, h), _touch, props in race.elements:
+            if id_ in SPLIT_DROP:
+                continue
+            cx = x + w / 2
+            ax = W / 2 if abs(cx - W / 2) <= middle else 0 if cx < W / 2 else W
+            ay = 0 if y + h / 2 < H / 2 else H
+            box = (ax + (x - ax) * k, top + ay / 2 + (y - ay) * k, w * k, h * k)
+            props = dict(props)
+            font_ = props.get("Font")
+            if font_ and "@" in font_.split()[0]:
+                name, size = font_.split()[0].split("@")
+                props["Font"] = " ".join(["%s@%g" % (name, round(float(size) * k, 1))] + font_.split()[1:])
+            if seat == 2:
+                new = seat_id(id_)
+                id_ = new if new != id_ else id_ + "_P2"
+                if "HudColour" in props:
+                    props["HudSeat"] = "2"
+            win.add(kind, id_, box, None, **props)
+        # The seat's messages across its half, its countdown (placed by the
+        # race), and its WINNER (the box the race moves over its half).
+        n = str(seat)
+        win.box("COUNTDOWN" + n, (438, top + 63, 75, 55))
+        win.add("Text", "MSG" + n, (0, top + 70, 960, 27), None, Colour="0 0 0 0", Font="goodtime12_outline 255 255 255 255", Align="Centre")
+        win.add("Text", "WRONGWAY" + n, (300, top + 43, 360, 21), None, Colour="0 0 0 0", Font="goodtime11 255 255 255 255", Align="Centre")
+        win.add("Text", "SPLIT" + n, (0, top + 100, 960, 21), None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
+        win.add("Text", "DRIVERAID" + n, (300, top + 122, 360, 21), None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
+    for seat, y in ((1, 135), (2, 370)):
+        win.add("Box", "WINNERBOX%d" % seat, (0, 675, 960, 268), None, InactivePos="0.000 0.000", Colour="150 8 12 22")
+        win.add("Text", "WINNER%d" % seat, (192, y, 576, 54), None, Colour="0 0 0 0", Caption=win.caption("WINNER"),
+                Font=font(HEAVY, 48), Align="Centre", HudColour="text", **({"HudSeat": "2"} if seat == 2 else {}))
+    return win
+
+
 def main():
     for id_, make in DESIGNS.items():
         for mode, window in WINDOWS.items():
             make(mode).write(os.path.join(MOD, "options", "design", id_, "ui", "windows", window + ".ui"))
+        split_window(make, SPLIT_MIDDLE.get(id_, 200)).write(os.path.join(MOD, "options", "design", id_, "ui", "windows", "hud_split.ui"))
     out = os.path.join(MOD, "ui", "textures")
     os.makedirs(out, exist_ok=True)
     for name, img in TEXTURES.items():
         img.save(os.path.join(out, name + ".png"))
-    print("%d designs x %d windows, %d pictures" % (len(DESIGNS), len(WINDOWS), len(TEXTURES)))
+    print("%d designs x %d windows, %d pictures" % (len(DESIGNS), len(WINDOWS) + 1, len(TEXTURES)))
 
 
 if __name__ == "__main__":

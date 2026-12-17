@@ -1,0 +1,312 @@
+;; Jet UI Window File
+;; Engstrom eXtended, HUDs (tools/make_huds.py)
+[BeginUI]
+
+	BeginBox DIVIDER 0.0000 0.4963 1.0000 0.0074
+		 Colour 255 0 0 0
+	EndBox
+
+	BeginBox PILL 0.3818 0.0241 0.2363 0.0481
+		 Colour 168 8 12 22
+		 Texture exhud_pill
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginText PLABEL 0.3900 0.0241 0.0135 0.0481
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+		 HudColour text
+	EndText
+
+	BeginText POS1 0.4062 0.0241 0.0108 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText POSNUM1 0.4198 0.0241 0.0271 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginBox SEP1 0.4536 0.0361 0.0010 0.0241
+		 Colour 77 255 255 255
+	EndBox
+
+	BeginText LAPLABEL 0.4614 0.0241 0.0298 0.0481
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+		 HudColour text
+	EndText
+
+	BeginText LAP1 0.4939 0.0241 0.0095 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText LAPNUM1 0.5061 0.0241 0.0244 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginBox SEP2 0.5372 0.0361 0.0010 0.0241
+		 Colour 77 255 255 255
+	EndBox
+
+	BeginText TIME1 0.5450 0.0241 0.0650 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText SPEED1 0.4188 0.3531 0.1165 0.0722
+		 Colour 0 0 0 0
+		 Font saira-extrabold@26 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText GEAR1 0.5406 0.3580 0.0271 0.0337
+		 Colour 0 0 0 0
+		 Font saira-extrabold@11.2 255 255 255 255
+		 Align Left
+		 HudColour text
+	EndText
+
+	BeginText MPH1 0.5406 0.3941 0.0406 0.0193
+		 Colour 0 0 0 0
+		 Font saira-extrabold@5.2 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginMeter REVS1 0.4188 0.4350 0.1625 0.0072
+		 Colour 255 255 255 255
+		 MeterType HORIZONTAL
+		 MeterSegments 16 0.2
+		 MeterBackColour 51 255 255 255
+		 MeterRedFrom 0.8125 255 255 64 64
+		 HudColour bright
+	EndMeter
+
+	BeginBox NOSBG 0.4594 0.4494 0.0813 0.0036
+		 Colour 46 255 255 255
+	EndBox
+
+	BeginMeter NOSMETER1 0.4594 0.4494 0.0813 0.0036
+		 Colour 255 255 64 208
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+	BeginBox TURBO1 0.4594 0.4567 0.0813 0.0024
+		 Colour 40 255 255 255
+	EndBox
+
+	BeginMeter TURBO1 0.4594 0.4567 0.0813 0.0024
+		 Colour 255 255 170 60
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+	BeginBox COUNTDOWN1 0.4562 0.1167 0.0781 0.1019
+		 Colour 255 255 255 255
+	EndBox
+
+	BeginText MSG1 0.0000 0.1296 1.0000 0.0500
+		 Colour 0 0 0 0
+		 Font goodtime12_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText WRONGWAY1 0.3125 0.0796 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText SPLIT1 0.0000 0.1852 1.0000 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText DRIVERAID1 0.3125 0.2259 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox PILL_P2 0.3818 0.5241 0.2363 0.0481
+		 Colour 168 8 12 22
+		 Texture exhud_pill
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginText PLABEL_P2 0.3900 0.5241 0.0135 0.0481
+		 Colour 0 0 0 0
+		 Caption 000000
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+		 HudColour text
+		 HudSeat 2
+	EndText
+
+	BeginText POS2 0.4062 0.5241 0.0108 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText POSNUM2 0.4198 0.5241 0.0271 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginBox SEP2 0.4536 0.5361 0.0010 0.0241
+		 Colour 77 255 255 255
+	EndBox
+
+	BeginText LAPLABEL_P2 0.4614 0.5241 0.0298 0.0481
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+		 HudColour text
+		 HudSeat 2
+	EndText
+
+	BeginText LAP2 0.4939 0.5241 0.0095 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText LAPNUM2 0.5061 0.5241 0.0244 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginBox SEP2_P2 0.5372 0.5361 0.0010 0.0241
+		 Colour 77 255 255 255
+	EndBox
+
+	BeginText TIME2 0.5450 0.5241 0.0650 0.0481
+		 Colour 0 0 0 0
+		 Font saira-bold@8.6 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText SPEED2 0.4188 0.8531 0.1165 0.0722
+		 Colour 0 0 0 0
+		 Font saira-extrabold@26 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText GEAR2 0.5406 0.8580 0.0271 0.0337
+		 Colour 0 0 0 0
+		 Font saira-extrabold@11.2 255 255 255 255
+		 Align Left
+		 HudColour text
+		 HudSeat 2
+	EndText
+
+	BeginText MPH2 0.5406 0.8941 0.0406 0.0193
+		 Colour 0 0 0 0
+		 Font saira-extrabold@5.2 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginMeter REVS2 0.4188 0.9350 0.1625 0.0072
+		 Colour 255 255 255 255
+		 MeterType HORIZONTAL
+		 MeterSegments 16 0.2
+		 MeterBackColour 51 255 255 255
+		 MeterRedFrom 0.8125 255 255 64 64
+		 HudColour bright
+		 HudSeat 2
+	EndMeter
+
+	BeginBox NOSBG2 0.4594 0.9494 0.0813 0.0036
+		 Colour 46 255 255 255
+	EndBox
+
+	BeginMeter NOSMETER2 0.4594 0.9494 0.0813 0.0036
+		 Colour 255 255 64 208
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+	BeginBox TURBO2 0.4594 0.9567 0.0813 0.0024
+		 Colour 40 255 255 255
+	EndBox
+
+	BeginMeter TURBO2 0.4594 0.9567 0.0813 0.0024
+		 Colour 255 255 170 60
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+	BeginBox COUNTDOWN2 0.4562 0.6167 0.0781 0.1019
+		 Colour 255 255 255 255
+	EndBox
+
+	BeginText MSG2 0.0000 0.6296 1.0000 0.0500
+		 Colour 0 0 0 0
+		 Font goodtime12_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText WRONGWAY2 0.3125 0.5796 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText SPLIT2 0.0000 0.6852 1.0000 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText DRIVERAID2 0.3125 0.7259 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox WINNERBOX1 0.0000 1.2500 1.0000 0.4963
+		 InactivePos 0.000 0.000
+		 Colour 150 8 12 22
+	EndBox
+
+	BeginText WINNER1 0.2000 0.2500 0.6000 0.1000
+		 Colour 0 0 0 0
+		 Caption 000004
+		 Font saira-extrabold@32 255 255 255 255
+		 Align Centre
+		 HudColour text
+	EndText
+
+	BeginBox WINNERBOX2 0.0000 1.2500 1.0000 0.4963
+		 InactivePos 0.000 0.000
+		 Colour 150 8 12 22
+	EndBox
+
+	BeginText WINNER2 0.2000 0.6852 0.6000 0.1000
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font saira-extrabold@32 255 255 255 255
+		 Align Centre
+		 HudColour text
+		 HudSeat 2
+	EndText
+
+[EndUI]
