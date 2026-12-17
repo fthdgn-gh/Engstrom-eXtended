@@ -217,7 +217,7 @@ def shrink(win, k, skip=()):
 def juiced():
     """Loyal: the game's own pieces in its places, drawn sharp."""
     win = Window()
-    common(win, touch_dx=70)  # on touch clear of the times under LAP
+    common(win, touch_dx=90)  # on touch clear of the times under LAP
     lap_d, pos_d = (230, -16), (-230, -16)
     skew = panel("exhud_skew_panel", 340, 104, radius=0.08, skew=0.25)
     skew_frame = panel("exhud_skew_frame", 340, 104, radius=0.08, skew=0.25, outline=0.04)
@@ -259,8 +259,8 @@ def juiced():
             ("Box", frame_id, (40, y + 17, 200, 36), dict(Colour="255 255 255 255", Texture=row_frame, UVs="0.00 1.00 0.00 1.00", HudColour="panel")),
             ("Text", id_, (58, y + 17, 176, 36), dict(Colour="0 0 0 0", Font=font(BOLD, 22), Align="Left")),
         ]
-    # On touch the times shrink to 60 % under the LAP box (their letters too).
-    times, times_t = (40, 110, 200, 170), (270, 92, 120, 102)
+    # On touch the times shrink to 80 % under the LAP box (their letters too).
+    times, times_t = (40, 110, 200, 170), (270, 92, 160, 136)
     for kind, id_, b, props in items:
         win.add(kind, id_, b, scaled(b, times, times_t), **props)
 
