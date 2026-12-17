@@ -157,15 +157,18 @@ def panel(name, w, h, radius=0.0, skew=0.0, outline=0.0):
 
 # --- The pieces every design has ---------------------------------------------
 
-def common(win):
-    # Placed by the HUD's code (the countdown) or centred across the screen.
+def common(win, top=104, touch_dx=0):
+    """The messages, centred across the screen under the design's top band
+    (from `top`), above the car: the gaps and the split as the game stacks
+    them, then wrong way and the driver aid, then the race's messages."""
     win.box("COUNTDOWN1", (443, 139, 74, 54))
-    win.add("Text", "MSG1", (78, 175, 804, 31), None, Colour="0 0 0 0", Font=GAME_MSG, Align="Centre")
+    for i, id_ in enumerate(("CARAHEAD", "CARBEHIND", "SPLIT1")):
+        b = (0, top + 23 * i, 960, 23)
+        win.add("Text", id_, b, moved(b, touch_dx, 0) if touch_dx else None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
     for id_ in ("WRONGWAY1", "DRIVERAID1"):
-        win.add("Text", id_, (300, 159, 369, 21), None, Colour="0 0 0 0", Font=GAME_MSG, Align="Centre")
-    win.add("Text", "SPLIT1", (0, 97, 960, 23), None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
-    win.add("Text", "CARAHEAD", (0, 238, 960, 23), None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
-    win.add("Text", "CARBEHIND", (0, 261, 960, 23), None, Colour="0 0 0 0", Font=GAME_SMALL, Align="Centre")
+        b = (300, top + 74, 360, 21)
+        win.add("Text", id_, b, moved(b, touch_dx, 0) if touch_dx else None, Colour="0 0 0 0", Font=GAME_MSG, Align="Centre")
+    win.add("Text", "MSG1", (78, top + 98, 804, 31), None, Colour="0 0 0 0", Font=GAME_MSG, Align="Centre")
 
 
 def race_map(win, box, touch, frame, frame_touch=None, inset=0.08):
@@ -186,7 +189,7 @@ GREY = "255 185 192 204"
 def juiced():
     """Loyal: the game's own pieces in its places, drawn sharp."""
     win = Window()
-    common(win)
+    common(win, touch_dx=70)  # on touch clear of the times under LAP
     lap_d, pos_d = (230, -16), (-230, -16)
     skew = panel("exhud_skew_panel", 340, 104, radius=0.08, skew=0.25)
     skew_frame = panel("exhud_skew_frame", 340, 104, radius=0.08, skew=0.25, outline=0.04)
@@ -352,14 +355,12 @@ def minimal():
 def strip():
     """Everything in one bar across the top, the rev bar along its edge."""
     win = Window()
-    common(win)
-    S, St = (24, 18, 912, 58), (128, 68, 704, 58)
+    common(win, top=136)
+    S, St = (24, 18, 912, 58), (128, 68, 704, 58 * 704 / 912)
 
     def on_strip(b):
-        # Across: its centre carried with the bar; its size kept.
-        x, y, w, h = b
-        k = St[2] / S[2]
-        return (St[0] + (x + w / 2 - S[0]) * k - w / 2, y + St[1] - S[1], w, h)
+        # The whole bar shrunk to fit between the corner keys, letters too.
+        return scaled(b, S, St)
 
     def put(kind, id_, b, **props):
         win.add(kind, id_, b, on_strip(b), **props)
@@ -368,7 +369,7 @@ def strip():
     bar_frame = panel("exhud_strip_frame", 1824, 116, radius=0.17, outline=0.02)
     win.add("Box", "STRIP", S, St, Colour="190 8 12 22", Texture=bar, UVs="0.00 1.00 0.00 1.00")
     win.add("Box", "STRIPFRAME", S, St, Colour="36 255 255 255", Texture=bar_frame, UVs="0.00 1.00 0.00 1.00")
-    win.add("Meter", "REVS1", (S[0] + 8, S[1] + 1, S[2] - 16, 5), (St[0] + 8, St[1] + 1, St[2] - 16, 5),
+    win.add("Meter", "REVS1", (S[0] + 8, S[1] + 1, S[2] - 16, 5), on_strip((S[0] + 8, S[1] + 1, S[2] - 16, 5)),
             Colour="255 255 255 255", MeterType="HORIZONTAL", MeterSegments="24 0.12", MeterBackColour="40 255 255 255",
             MeterRedFrom="0.833 255 255 64 64", HudColour="bright")
     row = (S[1] + 8, 46)
