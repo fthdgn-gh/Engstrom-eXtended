@@ -4,7 +4,7 @@
 # screen (Engstrom's docs/port/modding.md, "Mods on disk").
 id          = "ex"
 name        = "Engstrom eXtended"
-version     = "0.1.0"
+version     = "0.2.0"
 author      = "The Engstrom contributors"
 description = "Engstrom's own additions to Juiced, as mods you switch on and off."
 engstrom    = "0.2.1"
