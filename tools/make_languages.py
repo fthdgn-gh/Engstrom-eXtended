@@ -1,4 +1,4 @@
-"""Writes the Extra Languages mod (mods/ExtraLanguages) from languages/<id>/,
+"""Writes the Language Pack mod (mods/LanguagePack) from languages/<id>/,
 the translations as people edit them, UTF-8, `<key>|<text>` a line:
 
     captions.txt   the windows' captions, by the numbers of caption-lines.txt
@@ -19,7 +19,7 @@ import shutil
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SOURCE = os.path.join(ROOT, "languages")
-MOD = os.path.join(ROOT, "mods", "ExtraLanguages")
+MOD = os.path.join(ROOT, "mods", "LanguagePack")
 
 CYRILLIC = "абвгґдеєжзиіїйклмнопрстуфхцчшщьюяАБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ"
 # As the GAME page's LANGUAGE row shows them (`name`, `label`), with the
