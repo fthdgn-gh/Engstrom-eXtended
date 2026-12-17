@@ -1,0 +1,20 @@
+# Menu Sounds: the menus' sounds in a style of your choice, made by
+# tools/make_menu_sounds.py from oscillators and noise (nothing recorded).
+# Each style is options/style/<id>/sounds/ui/, laid over this mod; a sound
+# replaces the game's of the same name (Engstrom's docs/port/modding.md,
+# "Sound packs"). README.md shows how to make your own.
+id          = "ex-menu-sounds"
+name        = "Menu Sounds"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "The menus' sounds in a style of your choice: Chrome, Retro or Glass."
+engstrom    = "0.2.2"
+
+[[option]]
+id      = "style"
+name    = "Style"
+choices = [
+    { id = "chrome", name = "Chrome" },
+    { id = "retro",  name = "Retro" },
+    { id = "glass",  name = "Glass" },
+]
