@@ -186,6 +186,34 @@ DARK = "170 8 12 22"
 GREY = "255 185 192 204"
 
 
+COMMON = {"COUNTDOWN1", "CARAHEAD", "CARBEHIND", "SPLIT1", "WRONGWAY1", "DRIVERAID1", "MSG1"}
+JUICED_SIZE = 0.8  # the game's pieces at its size looked too big drawn sharp
+
+
+def shrink(win, k, skip=()):
+    """Every element (but `skip`) at `k` of its size towards its screen
+    corner (by its centre), its fonts too; a touch place towards the top or
+    bottom middle, where the touch forms gather between the keys."""
+
+    def toward(b, middle=False):
+        x, y, w, h = b
+        ax = W / 2 if middle else 0 if x + w / 2 < W / 2 else W
+        ay = 0 if y + h / 2 < H / 2 else H
+        return (ax + (x - ax) * k, ay + (y - ay) * k, w * k, h * k)
+
+    out = []
+    for kind, id_, box, touch, props in win.elements:
+        if id_ not in skip:
+            box = toward(box)
+            touch = toward(touch, middle=True) if touch else None
+            font_ = props.get("Font")
+            if font_ and "@" in font_.split()[0]:
+                name, size = font_.split()[0].split("@")
+                props = dict(props, Font=" ".join(["%s@%g" % (name, round(float(size) * k, 1))] + font_.split()[1:]))
+        out.append((kind, id_, box, touch, props))
+    win.elements = out
+
+
 def juiced():
     """Loyal: the game's own pieces in its places, drawn sharp."""
     win = Window()
@@ -266,6 +294,7 @@ def juiced():
     dial("Box", "NOSBG", nos, Colour="40 255 255 255")
     dial("Meter", "NOSMETER1", nos, Colour="255 255 64 208", MeterType="HORIZONTAL", MeterBackColour="0 0 0 0")
     dial("Text", "NOSBG", (c[0], c[1] + c[2] * 0.83, c[2], 18), Colour="0 0 0 0", Caption=win.caption("N2O"), Font=font(HEAVY, 13, "255 255 143 229"), Align="Centre")
+    shrink(win, JUICED_SIZE, skip=COMMON)
     return win
 
 
