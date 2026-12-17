@@ -7,35 +7,35 @@
 	EndBox
 
 	BeginText CARAHEAD 0.0000 0.1926 1.0000 0.0426
-		 TouchPlace 0.0938 0.1926 1.0000 0.0426
-		 Colour 0 0 0 0
-		 Font goodtime11 255 255 255 255
-		 Align Centre
-	EndText
-
-	BeginText CARBEHIND 0.0000 0.2352 1.0000 0.0426
-		 TouchPlace 0.0938 0.2352 1.0000 0.0426
-		 Colour 0 0 0 0
-		 Font goodtime11 255 255 255 255
-		 Align Centre
-	EndText
-
-	BeginText SPLIT1 0.0000 0.2778 1.0000 0.0426
 		 TouchPlace 0.0938 0.2778 1.0000 0.0426
 		 Colour 0 0 0 0
 		 Font goodtime11 255 255 255 255
 		 Align Centre
 	EndText
 
+	BeginText CARBEHIND 0.0000 0.2352 1.0000 0.0426
+		 TouchPlace 0.0938 0.3204 1.0000 0.0426
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText SPLIT1 0.0000 0.2778 1.0000 0.0426
+		 TouchPlace 0.0938 0.3630 1.0000 0.0426
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
 	BeginText WRONGWAY1 0.3125 0.3296 0.3750 0.0389
-		 TouchPlace 0.4062 0.3296 0.3750 0.0389
+		 TouchPlace 0.4062 0.4148 0.3750 0.0389
 		 Colour 0 0 0 0
 		 Font goodtime14_outline 255 255 255 255
 		 Align Centre
 	EndText
 
 	BeginText DRIVERAID1 0.3125 0.3296 0.3750 0.0389
-		 TouchPlace 0.4062 0.3296 0.3750 0.0389
+		 TouchPlace 0.4062 0.4148 0.3750 0.0389
 		 Colour 0 0 0 0
 		 Font goodtime14_outline 255 255 255 255
 		 Align Centre
@@ -220,6 +220,29 @@
 		 Align Left
 	EndText
 
+	BeginBox RESPECT_ICON 0.8667 0.1659 0.0300 0.0533
+		 TouchPlace 0.4733 0.1244 0.0300 0.0533
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginText RESPECT 0.8997 0.1659 0.0525 0.0533
+		 TouchPlace 0.5063 0.1244 0.0525 0.0533
+		 Colour 0 0 0 0
+		 Font saira-extrabold@12.5 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText RESPECT_TEXT 0.8217 0.2219 0.1650 0.0267
+		 TouchPlace 0.4283 0.1804 0.1650 0.0267
+		 Colour 0 0 0 0
+		 Caption 000005
+		 Font saira-extrabold@7.2 255 255 255 255
+		 Align Centre
+		 HudColour text
+	EndText
+
 	BeginBox MAPGLOW 0.0233 0.7096 0.1450 0.2578
 		 TouchPlace 0.3455 0.7683 0.1257 0.2234
 		 Colour 140 255 255 255
@@ -306,6 +329,18 @@
 		 HudColour text
 	EndText
 
+	BeginBox TURBO1 0.8593 0.8911 0.0613 0.0074
+		 TouchPlace 0.5567 0.9129 0.0533 0.0064
+		 Colour 40 255 255 255
+	EndBox
+
+	BeginMeter TURBO1 0.8593 0.8911 0.0613 0.0074
+		 TouchPlace 0.5567 0.9129 0.0533 0.0064
+		 Colour 255 255 170 60
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
 	BeginBox NOSBG 0.8593 0.9102 0.0613 0.0104
 		 TouchPlace 0.5567 0.9295 0.0533 0.0090
 		 Colour 40 255 255 255
@@ -321,7 +356,7 @@
 	BeginText NOSBG 0.8133 0.9211 0.1533 0.0267
 		 TouchPlace 0.5167 0.9390 0.1333 0.0232
 		 Colour 0 0 0 0
-		 Caption 000005
+		 Caption 000006
 		 Font saira-extrabold@7 255 255 143 229
 		 Align Centre
 	EndText

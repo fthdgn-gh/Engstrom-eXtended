@@ -1,0 +1,197 @@
+;; Jet UI Window File
+;; Engstrom eXtended, HUDs (tools/make_huds.py)
+[BeginUI]
+
+	BeginBox COUNTDOWN1 0.4615 0.2574 0.0771 0.1000
+		 Colour 255 255 255 255
+	EndBox
+
+	BeginText CARAHEAD 0.0000 0.1926 1.0000 0.0426
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText CARBEHIND 0.0000 0.2352 1.0000 0.0426
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText SPLIT1 0.0000 0.2778 1.0000 0.0426
+		 Colour 0 0 0 0
+		 Font goodtime11 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText WRONGWAY1 0.3125 0.3296 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime14_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText DRIVERAID1 0.3125 0.3296 0.3750 0.0389
+		 Colour 0 0 0 0
+		 Font goodtime14_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText MSG1 0.0813 0.3741 0.8375 0.0574
+		 Colour 0 0 0 0
+		 Font goodtime14_outline 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText POS1 0.0417 0.0519 0.0417 0.0963
+		 TouchPlace 0.3438 0.0111 0.0417 0.0963
+		 Colour 0 0 0 0
+		 Font saira-extrabold@34.7 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText POSNUM1 0.0854 0.0741 0.0625 0.0667
+		 TouchPlace 0.3875 0.0333 0.0625 0.0667
+		 Colour 0 0 0 0
+		 Font saira-bold@16 255 185 192 204
+		 Align Left
+	EndText
+
+	BeginText TIME1 0.7604 0.0519 0.1979 0.0630
+		 TouchPlace 0.5479 0.0148 0.1979 0.0630
+		 Colour 0 0 0 0
+		 Font saira-bold@20 255 255 255 255
+		 Align Right
+	EndText
+
+	BeginText LR_LAPTIME1 0.7604 0.1148 0.1250 0.0370
+		 TouchPlace 0.5479 0.0778 0.1250 0.0370
+		 Colour 0 0 0 0
+		 Caption 000001
+		 Font saira-bold@10 255 185 192 204
+		 Align Right
+	EndText
+
+	BeginText LR_TIME1 0.8875 0.1148 0.0708 0.0370
+		 TouchPlace 0.6750 0.0778 0.0708 0.0370
+		 Colour 0 0 0 0
+		 Font saira-bold@10 255 185 192 204
+		 Align Right
+	EndText
+
+	BeginBox RESPECT_ICON 0.8438 0.1778 0.0333 0.0593
+		 TouchPlace 0.6250 0.1222 0.0333 0.0593
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginText RESPECT 0.8804 0.1778 0.0583 0.0593
+		 TouchPlace 0.6617 0.1222 0.0583 0.0593
+		 Colour 0 0 0 0
+		 Font saira-extrabold@13.9 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText RESPECT_TEXT 0.7937 0.2400 0.1833 0.0296
+		 TouchPlace 0.5750 0.1844 0.1833 0.0296
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font saira-extrabold@8 255 255 255 255
+		 Align Centre
+		 HudColour text
+	EndText
+
+	BeginBox MAPPANEL 0.0417 0.6778 0.1562 0.2778
+		 TouchPlace 0.8438 0.1370 0.1354 0.2407
+		 Colour 158 8 12 22
+		 Texture exhud_square
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	Begin3d MAP3D 0.0510 0.6944 0.1375 0.2444
+		 TouchPlace 0.8519 0.1515 0.1192 0.2119
+		 Colour 0 0 0 0
+		 MoveMode MODEL_AUTO
+		 CameraPosition 0.00 2000.00 0.00
+		 CameraLookAt 0.00 0.00 0.00
+		 Atmosphere default
+	End3d
+
+	BeginBox MAPFRAME 0.0417 0.6778 0.1562 0.2778
+		 TouchPlace 0.8438 0.1370 0.1354 0.2407
+		 Colour 72 255 255 255
+		 Texture exhud_square_frame
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginBox CLUSTERDISC 0.3958 0.5741 0.2083 0.3704
+		 TouchPlace 0.4089 0.6176 0.1823 0.3241
+		 Colour 140 8 12 22
+		 Texture exhud_disc
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginMeter REVS1 0.3958 0.5741 0.2083 0.3704
+		 TouchPlace 0.4089 0.6176 0.1823 0.3241
+		 Colour 255 255 255 255
+		 MeterArc -120 240 0.16
+		 MeterSegments 20 0.17
+		 MeterBackColour 46 255 255 255
+		 MeterRedFrom 0.85 255 255 64 64
+		 HudColour bright
+	EndMeter
+
+	BeginText SPEED1 0.3750 0.6704 0.2500 0.1185
+		 TouchPlace 0.3906 0.7019 0.2188 0.1037
+		 Colour 0 0 0 0
+		 Font saira-extrabold@42.7 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginText MPH1 0.3750 0.7889 0.2500 0.0333
+		 TouchPlace 0.3906 0.8056 0.2188 0.0292
+		 Colour 0 0 0 0
+		 Font saira-extrabold@9.3 255 185 192 204
+		 Align Centre
+	EndText
+
+	BeginBox GEARPLATE 0.4760 0.8389 0.0479 0.0741
+		 TouchPlace 0.4790 0.8493 0.0419 0.0648
+		 Colour 255 255 255 255
+		 Texture exhud_plate
+		 UVs 0.00 1.00 0.00 1.00
+		 HudColour panel
+	EndBox
+
+	BeginText GEAR1 0.4760 0.8389 0.0479 0.0741
+		 TouchPlace 0.4790 0.8493 0.0419 0.0648
+		 Colour 0 0 0 0
+		 Font saira-extrabold@18.7 255 255 255 255
+		 Align Centre
+	EndText
+
+	BeginBox TURBO1 0.4302 0.9593 0.1396 0.0074
+		 TouchPlace 0.4389 0.9546 0.1221 0.0065
+		 Colour 40 255 255 255
+	EndBox
+
+	BeginMeter TURBO1 0.4302 0.9593 0.1396 0.0074
+		 TouchPlace 0.4389 0.9546 0.1221 0.0065
+		 Colour 255 255 170 60
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+	BeginBox NOSBG 0.4302 0.9759 0.1396 0.0111
+		 TouchPlace 0.4389 0.9692 0.1221 0.0097
+		 Colour 46 255 255 255
+	EndBox
+
+	BeginMeter NOSMETER1 0.4302 0.9759 0.1396 0.0111
+		 TouchPlace 0.4389 0.9692 0.1221 0.0097
+		 Colour 255 255 64 208
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
+
+[EndUI]

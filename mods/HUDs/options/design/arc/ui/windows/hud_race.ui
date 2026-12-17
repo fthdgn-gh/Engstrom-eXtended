@@ -101,6 +101,29 @@
 		 Align Right
 	EndText
 
+	BeginBox RESPECT_ICON 0.8438 0.1778 0.0333 0.0593
+		 TouchPlace 0.6250 0.1222 0.0333 0.0593
+		 Colour 255 255 255 255
+		 Texture ui_hud_r
+		 UVs 0.00 1.00 0.00 1.00
+	EndBox
+
+	BeginText RESPECT 0.8804 0.1778 0.0583 0.0593
+		 TouchPlace 0.6617 0.1222 0.0583 0.0593
+		 Colour 0 0 0 0
+		 Font saira-extrabold@13.9 255 255 255 255
+		 Align Left
+	EndText
+
+	BeginText RESPECT_TEXT 0.7937 0.2400 0.1833 0.0296
+		 TouchPlace 0.5750 0.1844 0.1833 0.0296
+		 Colour 0 0 0 0
+		 Caption 000002
+		 Font saira-extrabold@8 255 255 255 255
+		 Align Centre
+		 HudColour text
+	EndText
+
 	BeginBox MAPPANEL 0.0417 0.6778 0.1562 0.2778
 		 TouchPlace 0.8438 0.1370 0.1354 0.2407
 		 Colour 158 8 12 22
@@ -169,6 +192,18 @@
 		 Font saira-extrabold@18.7 255 255 255 255
 		 Align Centre
 	EndText
+
+	BeginBox TURBO1 0.4302 0.9593 0.1396 0.0074
+		 TouchPlace 0.4389 0.9546 0.1221 0.0065
+		 Colour 40 255 255 255
+	EndBox
+
+	BeginMeter TURBO1 0.4302 0.9593 0.1396 0.0074
+		 TouchPlace 0.4389 0.9546 0.1221 0.0065
+		 Colour 255 255 170 60
+		 MeterType HORIZONTAL
+		 MeterBackColour 0 0 0 0
+	EndMeter
 
 	BeginBox NOSBG 0.4302 0.9759 0.1396 0.0111
 		 TouchPlace 0.4389 0.9692 0.1221 0.0097
