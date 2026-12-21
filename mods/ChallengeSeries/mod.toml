@@ -1,0 +1,10 @@
+# Challenge Series: 75 challenges in series of five, on the main menu's
+# CHALLENGE SERIES (which Engstrom shows when a mod brings some). Its
+# config/challenge-series.toml is the list, ui/textures/ the pictures.
+# README.md: how the targets are set and the pictures made.
+id          = "ex-challenge-series"
+name        = "Challenge Series"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "75 challenges in five kinds, easy to hard: time trials, perfect laps, speed challenges, speed sprints and showoffs."
+engstrom    = "0.2.5"
