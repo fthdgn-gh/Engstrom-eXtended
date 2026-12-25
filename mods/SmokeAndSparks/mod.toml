@@ -1,0 +1,18 @@
+# Smoke & Sparks: thicker tyre smoke, more sparks and bigger nitrous flames.
+# Each strength is options/strength/<id>/effects/smoke_and_sparks.txt, in the
+# game's own effect format, written by tools/make_smoke_and_sparks.py.
+id          = "ex-smoke-and-sparks"
+name        = "Smoke & Sparks"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Thicker tyre smoke, more sparks and bigger nitrous flames, as strong as you like."
+engstrom    = "0.2.2"
+
+[[option]]
+id      = "strength"
+name    = "Strength"
+choices = [
+    { id = "more",    name = "More" },
+    { id = "heavy",   name = "Heavy" },
+    { id = "extreme", name = "Extreme" },
+]

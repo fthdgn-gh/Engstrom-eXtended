@@ -1,0 +1,58 @@
+// Written by tools/make_smoke_and_sparks.py.
+
+[BeginEffect] skid_tarmac
+SAME_AS skid_base
+NUM_POINTS 36
+START_SIZE 55
+GROWTH_RATE 175
+COLOUR_START 150 150 150 98
+COLOUR_END 150 150 150 0
+COLOUR_VARY 30 30 30 0
+MAX_VIS_SIZE 0.21
+[EndEffect]
+
+[BeginEffect] skid_sand
+SAME_AS skid_sand
+NUM_POINTS 36
+START_SIZE 31
+GROWTH_RATE 290
+MAX_VIS_SIZE 0.21
+[EndEffect]
+
+[BeginEffect] chassis_sparks
+SAME_AS chassis_sparks
+NUM_POINTS 300
+START_SIZE 10
+GROWTH_RATE 0.03
+EMIT_SPEED 1300
+[EndEffect]
+
+[BeginEffect] explode_sparks
+SAME_AS explode_sparks
+NUM_POINTS 140
+START_SIZE 10
+GROWTH_RATE 0.02
+EMIT_SPEED 1400
+[EndEffect]
+
+[BeginEffect] chassis_smoke
+SAME_AS chassis_smoke
+NUM_POINTS 60
+START_SIZE 35
+GROWTH_RATE 0.12
+[EndEffect]
+
+[BeginEffect] explode_smoke
+SAME_AS explode_smoke
+NUM_POINTS 60
+START_SIZE 35
+GROWTH_RATE 0.12
+[EndEffect]
+
+[BeginEffect] nitro
+SAME_AS nitro
+NUM_POINTS 62
+START_SIZE 36
+GROWTH_RATE 0.11
+EMIT_SPEED 140
+[EndEffect]

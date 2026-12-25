@@ -43,6 +43,8 @@ Ids are unique across EX; give a mod inside a pack an id that says so
 | Language Pack | `mods/LanguagePack` | 0.2.2 | Turkish, Portuguese (Brazil), Ukrainian, Romanian and Hungarian on OPTIONS, GAME, LANGUAGE: every menu, option, message and the race HUD (the credits, legal notices and names stay as they are). The translations are `languages/<id>/*.txt` (corrections welcome), the mod written by `tools/make_languages.py`; Russo One font under the SIL OFL |
 | Menu Sounds | `mods/MenuSounds` | 0.2.2 | The menus' sounds (select, click, swoosh, no, warning) in a style picked on the MODS screen: Chrome, Retro or Glass. Made by `tools/make_menu_sounds.py` from oscillators and noise, nothing recorded; the mod's README shows how to make your own |
 | Challenge Series | `mods/ChallengeSeries` | 0.2.5 | 75 challenges on the main menu's CHALLENGE SERIES: Time Trial, Perfect Lap, Speed Challenge, Speed Sprint and Showoff, each in an easy, a normal and a hard series of five. Its README says how the targets are set (`tools/challenge_targets.py`) and the pictures drawn (`tools/make_challenge_art.py`) |
+| Ghosts | `mods/Ghosts` | 0.2.5 | Race your own best run, a see-through car, in time trials, perfect laps and speed sprints (the arcade's and the Challenge Series'), in Ice, Gold, Green or Pink |
+| Smoke & Sparks | `mods/SmokeAndSparks` | 0.2.2 | Thicker tyre smoke and dust, more sparks and bigger nitrous flames: More, Heavy or Extreme. Written by `tools/make_smoke_and_sparks.py` |
 | Holden Commodore | `mods/Commodore` | 0.2.1 | The Holden Commodore cut from Juiced, in custom races (GROUP B and ALL CARS). Its model and physics are your install's own; the mod adds its entry, on the Monaro's bonnet, bumpers and wheels |
 
 ## Installing
