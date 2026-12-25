@@ -1,0 +1,9 @@
+# Free roam: a whole district to drive alone, all its routes at once. The
+# rules are Engstrom's (its docs/port/free-roam.md); config/free-roam.toml
+# offers it.
+id          = "ex-free-roam"
+name        = "Free Roam"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Pick a district and drive all of it: every route open at once, no clock and no rivals. CUSTOM RACE > FREE ROAM."
+engstrom    = "0.2.5"
