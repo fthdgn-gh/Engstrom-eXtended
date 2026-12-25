@@ -1,0 +1,3 @@
+# The race types with a ghost (Engstrom's docs/port/ghosts.md).
+races   = ["TimedLap", "PerfectLap", "SpeedSprint"]
+opacity = 0.6

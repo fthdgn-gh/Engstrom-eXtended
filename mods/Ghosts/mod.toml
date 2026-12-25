@@ -1,0 +1,20 @@
+# Ghosts: the player's best run of a time trial, a perfect lap or a speed
+# sprint, driven again beside them. The rules are Engstrom's (its
+# docs/port/ghosts.md); config/ghosts.toml switches them on, each colour's
+# options/colour/<id>/config/ghosts.toml paints them.
+id          = "ex-ghosts"
+name        = "Ghosts"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Race your own best run in time trials, perfect laps and speed sprints."
+engstrom    = "0.2.5"
+
+[[option]]
+id      = "colour"
+name    = "Colour"
+choices = [
+    { id = "ice",   name = "Ice" },
+    { id = "gold",  name = "Gold" },
+    { id = "green", name = "Green" },
+    { id = "pink",  name = "Pink" },
+]
