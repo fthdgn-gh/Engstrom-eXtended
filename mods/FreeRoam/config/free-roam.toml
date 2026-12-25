@@ -1,2 +1,7 @@
 # FREE ROAM in CUSTOM RACE, under SOLO.
 offered = true
+
+# The nitrous fills again by itself: this many seconds after it was last
+# fired, from empty in this many (0: never).
+nitrous_wait = 5
+nitrous_fill = 15
