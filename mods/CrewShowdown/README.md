@@ -6,12 +6,12 @@ against the whole crew, and its leader alone.
 
 | Crew | Leader | The leader's car | Where |
 |---|---|---|---|
-| Urban Maulerz | T.K. | Honda CRX | Engstrom District |
+| Urban Maulerz | T.K. | Honda CRX | San Ricardo |
 | Angel West Brotherhood | Biggi Mombassa | Subaru Impreza | Campbell Hills |
 | Vixens | Sue Yen | Ford Mustang | Downtown |
 | The Wild Cats | Maria | Mitsubishi Lancer Evo VIII | Angel North Central |
 | Omega Tau | Jack Walker | Toyota Supra | Angel Westside |
-| Public Chaos | Melody | Mazda RX-7 | SouthSide Beach |
+| Public Chaos | Melody | Mazda RX-7 | Southside Beach |
 | The Lordz | Poppa Zee | Chevrolet Corvette Z06 | East Angel Island |
 | Legion | Carlos Carillos | Nissan Skyline GT-R | West Anderson |
 
@@ -27,7 +27,9 @@ the start, still from its first opponent up.
 
     racecheck <game folder> --rivals <an empty file> --file mods/CrewShowdown/config/arcade-series.toml [race numbers, from 1]
 
-`skill` is set so that the AI in the player's car wins the first three crews'
-duels narrowly and runs level with the others. Not yet settled by play.
+Each opponent is better than the one before: `skill` is one number for a whole
+crew, its leader's 5 above (Biggi's 10: the game has him under Brother Clide),
+and the player's cars are chosen so that the AI's lead in them shrinks from race
+to race. It wins 35 of the 40. Not yet settled by play.
 
 `tools/make_challenge_art.py --only ex_showdown` draws the pictures.
