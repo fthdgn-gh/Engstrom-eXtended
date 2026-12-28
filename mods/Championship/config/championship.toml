@@ -1,0 +1,15 @@
+# CHAMPIONSHIP in CUSTOM RACE, under RACE.
+custom_race = true
+
+# One in this many of the career races that can be one (0: none).
+career = 4
+
+# HOST on the career's calendar offers it as a RACE TYPE.
+hosting = true
+
+# How many races one can have, and the points by place.
+races  = [2, 3, 4, 5]
+points = [10, 8, 6, 4, 2, 1]
+
+# A career one's prizes: the event's own x this x its races.
+prize = 1.5

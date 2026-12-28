@@ -1,0 +1,26 @@
+# Championship: where the race type is offered. The rule is Engstrom's (its
+# docs/port/championship.md); config/championship.toml says where.
+id          = "ex-championship"
+name        = "Championship"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Several races, points for every place, and the most points wins. A race type in Custom Race, some of the career's races, and one to HOST yourself."
+engstrom    = "0.2.5"
+
+[[option]]
+id      = "custom"
+name    = "Custom Race"
+choices = [
+    { id = "on",  name = "On" },
+    { id = "off", name = "Off" },
+]
+
+# Of the career's circuits and point-to-points that can be one.
+[[option]]
+id      = "career"
+name    = "Career"
+choices = [
+    { id = "some",  name = "Some Races" },
+    { id = "often", name = "Every Other Race" },
+    { id = "off",   name = "Off" },
+]
