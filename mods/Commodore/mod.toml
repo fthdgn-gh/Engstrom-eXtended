@@ -5,8 +5,8 @@
 # Monaro's wheels, borrowed from the player's cars/monaro.dat), its class and
 # its custom race groups. Stock only: no body kits yet.
 id          = "ex-commodore"
-name        = "Holden Commodore"
+name        = "Holden Commodore (Experimental)"
 version     = "0.1.0"
 author      = "The Engstrom contributors"
-description = "The Holden Commodore cut from Juiced, drivable in custom races."
+description = "Experimental: stock only, with some gaps in the bodywork. The Holden Commodore cut from Juiced, drivable in custom races."
 engstrom    = "0.2.1"
