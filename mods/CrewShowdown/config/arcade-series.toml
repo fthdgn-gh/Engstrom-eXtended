@@ -11,6 +11,9 @@
 #             crew, its leader a little more, so that each is better than the
 #             one before
 #
+# A member's car is the same in the duel and in THE CREW, and the player has
+# one car for a whole crew.
+#
 # After changing a race run Engstrom's racecheck over it (README.md).
 
 menu   = "CREW SHOWDOWN"
@@ -30,13 +33,13 @@ route   = "Engstrom_R3"
 laps    = 3
 time    = "Afternoon"
 weather = "Dry"
-car     = "golf"
+car     = "focus"
 mods    = 1
 colour  = [20, 60, 170]
 skill   = -25
 crew_colours = true
 rivals  = [
-    { crew = 1, member = 2, car = "integra", mods = 1 },
+    { crew = 1, member = 2, car = "punto", mods = 1 },
 ]
 
 [[series.race]]
@@ -45,13 +48,13 @@ type    = "P2P"
 route   = "Engstrom_P2P01"
 time    = "Morning"
 weather = "Dry"
-car     = "prelude"
+car     = "focus"
 mods    = 1
-colour  = [190, 30, 30]
+colour  = [20, 60, 170]
 skill   = -25
 crew_colours = true
 rivals  = [
-    { crew = 1, member = 3, car = "civicR", mods = 1 },
+    { crew = 1, member = 3, car = "clio", mods = 1 },
 ]
 
 [[series.race]]
@@ -60,13 +63,13 @@ type    = "Sprint"
 route   = "Engstrom_Sprint01"
 time    = "Evening"
 weather = "Dry"
-car     = "celica"
+car     = "focus"
 mods    = 1
-colour  = [230, 190, 20]
+colour  = [20, 60, 170]
 skill   = -25
 crew_colours = true
 rivals  = [
-    { crew = 1, member = 4, car = "focus", mods = 1 },
+    { crew = 1, member = 4, car = "neon", mods = 1 },
 ]
 
 [[series.race]]
@@ -76,15 +79,15 @@ route   = "Engstrom_R1"
 laps    = 3
 time    = "Afternoon"
 weather = "Dry"
-car     = "mr2"
+car     = "focus"
 mods    = 1
-colour  = [230, 230, 235]
+colour  = [20, 60, 170]
 skill   = -25
 crew_colours = true
 rivals  = [
-    { crew = 1, member = 2, car = "integra", mods = 1 },
-    { crew = 1, member = 3, car = "civicR", mods = 1 },
-    { crew = 1, member = 4, car = "focus", mods = 1 },
+    { crew = 1, member = 2, car = "punto", mods = 1 },
+    { crew = 1, member = 3, car = "clio", mods = 1 },
+    { crew = 1, member = 4, car = "neon", mods = 1 },
 ]
 
 [[series.race]]
@@ -94,10 +97,10 @@ route   = "Engstrom_R4_rev"
 laps    = 3
 time    = "Night"
 weather = "Dry"
-car     = "peugeot_206"
+car     = "focus"
 mods    = 1
-colour  = [200, 30, 30]
-skill   = -20
+colour  = [20, 60, 170]
+skill   = -15
 crew_colours = true
 rivals  = [
     { crew = 1, member = 1, car = "CRX", mods = 1 },
@@ -119,11 +122,11 @@ time    = "Morning"
 weather = "Dry"
 car     = "mustang2"
 mods    = 2
-colour  = [150, 20, 30]
+colour  = [200, 30, 30]
 skill   = -20
 crew_colours = true
 rivals  = [
-    { crew = 2, member = 4, car = "celica_2", mods = 2 },
+    { crew = 2, member = 4, car = "integra2", mods = 2 },
 ]
 
 [[series.race]]
@@ -132,13 +135,13 @@ type    = "Sprint"
 route   = "Campbell_Sprint01"
 time    = "Afternoon"
 weather = "Dry"
-car     = "eclipse"
+car     = "mustang2"
 mods    = 2
-colour  = [240, 240, 240]
+colour  = [200, 30, 30]
 skill   = -20
 crew_colours = true
 rivals  = [
-    { crew = 2, member = 3, car = "mr2", mods = 2 },
+    { crew = 2, member = 3, car = "rsx", mods = 2 },
 ]
 
 [[series.race]]
@@ -147,9 +150,9 @@ type    = "P2P"
 route   = "Campbell_P2P01_rev"
 time    = "Evening"
 weather = "Dry"
-car     = "celica_2"
+car     = "mustang2"
 mods    = 2
-colour  = [230, 110, 20]
+colour  = [200, 30, 30]
 skill   = -20
 crew_colours = true
 rivals  = [
@@ -163,15 +166,15 @@ route   = "Campbell_R3"
 laps    = 2
 time    = "Morning"
 weather = "Dry"
-car     = "IMP"
+car     = "mustang2"
 mods    = 2
-colour  = [20, 120, 60]
+colour  = [200, 30, 30]
 skill   = -20
 crew_colours = true
 rivals  = [
     { crew = 2, member = 2, car = "s2000", mods = 2 },
-    { crew = 2, member = 3, car = "mr2", mods = 2 },
-    { crew = 2, member = 4, car = "celica_2", mods = 2 },
+    { crew = 2, member = 3, car = "rsx", mods = 2 },
+    { crew = 2, member = 4, car = "integra2", mods = 2 },
 ]
 
 [[series.race]]
@@ -181,10 +184,10 @@ route   = "Campbell_R4_rev"
 laps    = 2
 time    = "Evening"
 weather = "Dry"
-car     = "wrx2"
+car     = "mustang2"
 mods    = 2
-colour  = [200, 20, 30]
-skill   = -10
+colour  = [200, 30, 30]
+skill   = -5
 crew_colours = true
 rivals  = [
     { crew = 2, member = 1, car = "IMP", mods = 2 },
@@ -204,13 +207,13 @@ route   = "Downtown_R4"
 laps    = 4
 time    = "Evening"
 weather = "Dry"
-car     = "wrx2"
+car     = "evo6"
 mods    = 2
-colour  = [200, 30, 30]
+colour  = [230, 190, 20]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 3, member = 2, car = "trans", mods = 2 },
+    { crew = 3, member = 2, car = "camaro", mods = 2 },
 ]
 
 [[series.race]]
@@ -219,13 +222,13 @@ type    = "P2P"
 route   = "Downtown_P2P"
 time    = "Night"
 weather = "Dry"
-car     = "RX8"
+car     = "evo6"
 mods    = 2
-colour  = [230, 120, 20]
+colour  = [230, 190, 20]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 3, member = 3, car = "camaro", mods = 2 },
+    { crew = 3, member = 3, car = "trans", mods = 2 },
 ]
 
 [[series.race]]
@@ -236,11 +239,11 @@ time    = "Night"
 weather = "Wet"
 car     = "evo6"
 mods    = 2
-colour  = [30, 120, 60]
+colour  = [230, 190, 20]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 3, member = 4, car = "camaro70", mods = 2 },
+    { crew = 3, member = 4, car = "vette_2", mods = 2 },
 ]
 
 [[series.race]]
@@ -250,15 +253,15 @@ route   = "Downtown_R1"
 laps    = 3
 time    = "Night"
 weather = "Dry"
-car     = "fto"
+car     = "evo6"
 mods    = 2
-colour  = [230, 230, 235]
+colour  = [230, 190, 20]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 3, member = 2, car = "trans", mods = 2 },
-    { crew = 3, member = 3, car = "camaro", mods = 2 },
-    { crew = 3, member = 4, car = "camaro70", mods = 2 },
+    { crew = 3, member = 2, car = "camaro", mods = 2 },
+    { crew = 3, member = 3, car = "trans", mods = 2 },
+    { crew = 3, member = 4, car = "vette_2", mods = 2 },
 ]
 
 [[series.race]]
@@ -268,10 +271,10 @@ route   = "Downtown_R3_REV"
 laps    = 3
 time    = "Night"
 weather = "Dry"
-car     = "celica_2"
+car     = "evo6"
 mods    = 2
-colour  = [20, 20, 24]
-skill   = -10
+colour  = [230, 190, 20]
+skill   = -5
 crew_colours = true
 rivals  = [
     { crew = 3, member = 1, car = "mustang2", mods = 2 },
@@ -292,27 +295,27 @@ time    = "Morning"
 weather = "Dry"
 car     = "monaro"
 mods    = 2
-colour  = [30, 90, 200]
+colour  = [20, 90, 200]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 4, member = 3, car = "fto", mods = 2 },
+    { crew = 4, member = 3, car = "eclipse", mods = 2 },
 ]
 
 [[series.race]]
 name    = "CARMONA ORTIZ"
 type    = "Circuit"
-route   = "Angel_North_R4_rev"
+route   = "Angel_North_R1"
 laps    = 3
 time    = "Afternoon"
 weather = "Dry"
-car     = "s2000"
+car     = "monaro"
 mods    = 2
-colour  = [20, 60, 170]
+colour  = [20, 90, 200]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 4, member = 4, car = "eclipse", mods = 2 },
+    { crew = 4, member = 4, car = "evo6", mods = 2 },
 ]
 
 [[series.race]]
@@ -321,43 +324,43 @@ type    = "P2P"
 route   = "Angel_North_p2p01"
 time    = "Evening"
 weather = "Wet"
-car     = "mustang2"
+car     = "monaro"
 mods    = 2
-colour  = [20, 60, 170]
+colour  = [20, 90, 200]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 4, member = 2, car = "evo6", mods = 2 },
+    { crew = 4, member = 2, car = "fto", mods = 2 },
 ]
 
 [[series.race]]
 name    = "THE CREW"
 type    = "Circuit"
-route   = "Angel_North_R1"
+route   = "Angel_North_R2"
 laps    = 3
 time    = "Morning"
 weather = "Dry"
-car     = "celica_2"
+car     = "monaro"
 mods    = 2
-colour  = [230, 230, 235]
+colour  = [20, 90, 200]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 4, member = 2, car = "evo6", mods = 2 },
-    { crew = 4, member = 3, car = "fto", mods = 2 },
-    { crew = 4, member = 4, car = "eclipse", mods = 2 },
+    { crew = 4, member = 2, car = "fto", mods = 2 },
+    { crew = 4, member = 3, car = "eclipse", mods = 2 },
+    { crew = 4, member = 4, car = "evo6", mods = 2 },
 ]
 
 [[series.race]]
 name    = "MARIA"
 type    = "Circuit"
-route   = "Angel_North_R3_rev"
+route   = "Angel_North_R1_rev"
 laps    = 3
 time    = "Evening"
 weather = "Dry"
-car     = "IMP"
+car     = "monaro"
 mods    = 2
-colour  = [20, 60, 170]
+colour  = [20, 90, 200]
 skill   = -10
 crew_colours = true
 rivals  = [
@@ -374,8 +377,8 @@ pose  = { yaw = 134, height = 90, distance = 640, up = 46, tilt = 5, steer = -22
 [[series.race]]
 name    = "ART"
 type    = "Circuit"
-route   = "AngelWest_R1"
-laps    = 3
+route   = "AngelWest_R2"
+laps    = 2
 time    = "Afternoon"
 weather = "Dry"
 car     = "fto"
@@ -384,22 +387,22 @@ colour  = [200, 30, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 5, member = 2, car = "mr2", mods = 3 },
+    { crew = 5, member = 2, car = "corolla", mods = 3 },
 ]
 
 [[series.race]]
 name    = "BILLY BROWN"
 type    = "P2P"
-route   = "AngelWest_P2P01"
+route   = "AngelWest_P2P01_rev"
 time    = "Morning"
 weather = "Wet"
-car     = "wrx2"
+car     = "fto"
 mods    = 3
-colour  = [230, 190, 20]
+colour  = [200, 30, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 5, member = 3, car = "celica_2", mods = 3 },
+    { crew = 5, member = 3, car = "mr2", mods = 3 },
 ]
 
 [[series.race]]
@@ -408,43 +411,43 @@ type    = "Sprint"
 route   = "AngelWest_SPRINT01"
 time    = "Afternoon"
 weather = "Dry"
-car     = "eclipse"
-mods    = 2
-colour  = [240, 240, 240]
+car     = "fto"
+mods    = 3
+colour  = [200, 30, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 5, member = 4, car = "mrs", mods = 3 },
+    { crew = 5, member = 4, car = "celica_2", mods = 3 },
 ]
 
 [[series.race]]
 name    = "THE CREW"
 type    = "Circuit"
-route   = "AngelWest_R3"
-laps    = 3
+route   = "AngelWest_R1_rev"
+laps    = 5
 time    = "Evening"
 weather = "Dry"
-car     = "s2000"
+car     = "fto"
 mods    = 3
-colour  = [230, 190, 20]
+colour  = [200, 30, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 5, member = 2, car = "mr2", mods = 3 },
-    { crew = 5, member = 3, car = "celica_2", mods = 3 },
-    { crew = 5, member = 4, car = "mrs", mods = 3 },
+    { crew = 5, member = 2, car = "corolla", mods = 3 },
+    { crew = 5, member = 3, car = "mr2", mods = 3 },
+    { crew = 5, member = 4, car = "celica_2", mods = 3 },
 ]
 
 [[series.race]]
 name    = "JACK WALKER"
 type    = "Circuit"
-route   = "AngelWest_R2_rev"
-laps    = 3
+route   = "AngelWest_R3_rev"
+laps    = 2
 time    = "Evening"
 weather = "Dry"
-car     = "IMP"
+car     = "fto"
 mods    = 3
-colour  = [30, 30, 34]
+colour  = [200, 30, 30]
 skill   = -10
 crew_colours = true
 rivals  = [
@@ -461,32 +464,32 @@ pose  = { yaw = 224, height = 60, distance = 610, up = 48, tilt = -6, steer = 18
 [[series.race]]
 name    = "CRYSTAL"
 type    = "P2P"
-route   = "SouthSide_p2p01_rev"
+route   = "SouthSide_p2p01"
 time    = "Morning"
 weather = "Dry"
-car     = "wrx2"
-mods    = 3
-colour  = [20, 90, 200]
-skill   = -15
-crew_colours = true
-rivals  = [
-    { crew = 6, member = 3, car = "350z", mods = 3 },
-]
-
-[[series.race]]
-name    = "LAURA NO MORE"
-type    = "Circuit"
-route   = "SouthSide_R2"
-laps    = 3
-time    = "Evening"
-weather = "Dry"
-car     = "vette_zo6"
+car     = "ac_nsx"
 mods    = 3
 colour  = [240, 240, 240]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 6, member = 2, car = "300zx", mods = 3 },
+    { crew = 6, member = 3, car = "monaro", mods = 3 },
+]
+
+[[series.race]]
+name    = "LAURA NO MORE"
+type    = "Circuit"
+route   = "SouthSide_R3_rev"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "ac_nsx"
+mods    = 3
+colour  = [240, 240, 240]
+skill   = -15
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 2, car = "eclipse", mods = 3 },
 ]
 
 [[series.race]]
@@ -495,9 +498,9 @@ type    = "Sprint"
 route   = "SouthSide_sprint01"
 time    = "Night"
 weather = "Dry"
-car     = "NSX"
+car     = "ac_nsx"
 mods    = 3
-colour  = [230, 110, 20]
+colour  = [240, 240, 240]
 skill   = -15
 crew_colours = true
 rivals  = [
@@ -507,29 +510,29 @@ rivals  = [
 [[series.race]]
 name    = "THE CREW"
 type    = "Circuit"
-route   = "SouthSide_R4"
-laps    = 2
+route   = "SouthSide_R1_rev"
+laps    = 3
 time    = "Afternoon"
 weather = "Wet"
-car     = "Evo8"
+car     = "ac_nsx"
 mods    = 3
-colour  = [20, 120, 60]
+colour  = [240, 240, 240]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 6, member = 2, car = "300zx", mods = 3 },
-    { crew = 6, member = 3, car = "350z", mods = 3 },
+    { crew = 6, member = 2, car = "eclipse", mods = 3 },
+    { crew = 6, member = 3, car = "monaro", mods = 3 },
     { crew = 6, member = 4, car = "RX8", mods = 3 },
 ]
 
 [[series.race]]
 name    = "MELODY"
 type    = "Circuit"
-route   = "SouthSide_R1_rev"
-laps    = 4
+route   = "SouthSide_R2"
+laps    = 3
 time    = "Night"
 weather = "Dry"
-car     = "IMP"
+car     = "ac_nsx"
 mods    = 3
 colour  = [240, 240, 240]
 skill   = -10
@@ -551,13 +554,13 @@ type    = "Sprint"
 route   = "East_Angel_SPRINT"
 time    = "Morning"
 weather = "Dry"
-car     = "eclipse"
+car     = "3000gt"
 mods    = 3
-colour  = [190, 30, 30]
+colour  = [20, 60, 170]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 7, member = 3, car = "vette_2", mods = 3 },
+    { crew = 7, member = 3, car = "charger", mods = 3 },
 ]
 
 [[series.race]]
@@ -567,13 +570,13 @@ route   = "East_Angel_R2"
 laps    = 4
 time    = "Evening"
 weather = "Dry"
-car     = "evo6"
+car     = "3000gt"
 mods    = 3
-colour  = [30, 30, 34]
+colour  = [20, 60, 170]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 7, member = 4, car = "trans", mods = 3 },
+    { crew = 7, member = 4, car = "vette_2", mods = 3 },
 ]
 
 [[series.race]]
@@ -582,9 +585,9 @@ type    = "P2P"
 route   = "East_Angel_P2P01"
 time    = "Night"
 weather = "Dry"
-car     = "ac_nsx"
+car     = "3000gt"
 mods    = 3
-colour  = [20, 90, 200]
+colour  = [20, 60, 170]
 skill   = -15
 crew_colours = true
 rivals  = [
@@ -598,15 +601,15 @@ route   = "East_Angel_R3"
 laps    = 3
 time    = "Afternoon"
 weather = "Dry"
-car     = "vette_zo6"
+car     = "3000gt"
 mods    = 3
-colour  = [60, 60, 70]
+colour  = [20, 60, 170]
 skill   = -15
 crew_colours = true
 rivals  = [
     { crew = 7, member = 2, car = "mustang2", mods = 3 },
-    { crew = 7, member = 3, car = "vette_2", mods = 3 },
-    { crew = 7, member = 4, car = "trans", mods = 3 },
+    { crew = 7, member = 3, car = "charger", mods = 3 },
+    { crew = 7, member = 4, car = "vette_2", mods = 3 },
 ]
 
 [[series.race]]
@@ -616,9 +619,9 @@ route   = "East_Angel_R4_REV"
 laps    = 3
 time    = "Evening"
 weather = "Dry"
-car     = "NSX"
+car     = "3000gt"
 mods    = 3
-colour  = [200, 30, 30]
+colour  = [20, 60, 170]
 skill   = -10
 crew_colours = true
 rivals  = [
@@ -639,13 +642,13 @@ route   = "Anderson_R1"
 laps    = 3
 time    = "Afternoon"
 weather = "Dry"
-car     = "evo6"
+car     = "IMP"
 mods    = 4
-colour  = [240, 240, 240]
+colour  = [200, 20, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 8, member = 3, car = "s2000", mods = 4 },
+    { crew = 8, member = 3, car = "RX7", mods = 4 },
 ]
 
 [[series.race]]
@@ -654,9 +657,9 @@ type    = "P2P"
 route   = "Anderson_P2P01_rev"
 time    = "Evening"
 weather = "Dry"
-car     = "vette_zo6"
+car     = "IMP"
 mods    = 4
-colour  = [20, 60, 170]
+colour  = [200, 20, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
@@ -669,13 +672,13 @@ type    = "Sprint"
 route   = "Anderson_SPRINT"
 time    = "Night"
 weather = "Dry"
-car     = "eclipse"
+car     = "IMP"
 mods    = 4
-colour  = [230, 190, 20]
+colour  = [200, 20, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
-    { crew = 8, member = 4, car = "RX7", mods = 4 },
+    { crew = 8, member = 4, car = "NSX", mods = 4 },
 ]
 
 [[series.race]]
@@ -685,15 +688,15 @@ route   = "Anderson_R2_rev"
 laps    = 3
 time    = "Night"
 weather = "Dry"
-car     = "trans"
+car     = "IMP"
 mods    = 4
-colour  = [200, 30, 30]
+colour  = [200, 20, 30]
 skill   = -15
 crew_colours = true
 rivals  = [
     { crew = 8, member = 2, car = "supra", mods = 4 },
-    { crew = 8, member = 3, car = "s2000", mods = 4 },
-    { crew = 8, member = 4, car = "RX7", mods = 4 },
+    { crew = 8, member = 3, car = "RX7", mods = 4 },
+    { crew = 8, member = 4, car = "NSX", mods = 4 },
 ]
 
 [[series.race]]
@@ -703,7 +706,7 @@ route   = "Anderson_R3"
 laps    = 4
 time    = "Night"
 weather = "Dry"
-car     = "ac_nsx"
+car     = "IMP"
 mods    = 4
 colour  = [200, 20, 30]
 skill   = -10

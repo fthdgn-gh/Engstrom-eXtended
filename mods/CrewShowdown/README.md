@@ -18,7 +18,9 @@ against all three, and its leader alone.
 The names, how well each of them drives and the crews' paint, rims, neon and
 vinyls are the game's own; which car each drives is this mod's choice (the
 career gives them any). It is a ladder: each win opens the next opponent, and
-the leader beaten opens the next crew. The Crews option opens every crew from
+the leader beaten opens the next crew. Everyone keeps their car: a member brings the one from the duel to the race
+against all three, and the player has one car for a whole crew, another for the
+next. The Crews option opens every crew from
 the start, still from its first opponent up.
 
 ## Changing a race
@@ -28,8 +30,8 @@ the start, still from its first opponent up.
     racecheck <game folder> --rivals <an empty file> --file mods/CrewShowdown/config/arcade-series.toml [race numbers, from 1]
 
 Each opponent is better than the one before: `skill` is one number for a whole
-crew, its leader's 5 above (Biggi's 10: the game has him under Brother Clide),
-and the player's cars are chosen so that the AI's lead in them shrinks from race
-to race. It wins 34 of the 40. Not yet settled by play.
+crew and a little more for its leader, and the cars and routes are chosen so
+that the lead of the AI in the player's car shrinks from race to race. It wins
+38 of the 40. Not yet settled by play.
 
 `tools/make_challenge_art.py --only ex_showdown` draws the pictures.
