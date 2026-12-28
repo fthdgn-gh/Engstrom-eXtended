@@ -1,0 +1,33 @@
+# Cameras: more views on the camera button, and a wider field of view. The
+# rules are Engstrom's (its docs/port/camera-views.md); each choice is
+# options/<option>/<choice>/config/cameras.toml. Off and Original have no file.
+id          = "ex-cameras"
+name        = "Cameras"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Far chase, bonnet and bumper views on the camera button, and a wider field of view."
+engstrom    = "0.2.5"
+
+[[option]]
+id      = "far-chase"
+name    = "Far Chase"
+choices = [{ id = "on", name = "On" }, { id = "off", name = "Off" }]
+
+[[option]]
+id      = "bonnet"
+name    = "Bonnet"
+choices = [{ id = "on", name = "On" }, { id = "off", name = "Off" }]
+
+[[option]]
+id      = "bumper"
+name    = "Bumper"
+choices = [{ id = "on", name = "On" }, { id = "off", name = "Off" }]
+
+[[option]]
+id      = "field-of-view"
+name    = "Field of View"
+choices = [
+    { id = "original", name = "Original" },
+    { id = "wide",     name = "Wide" },
+    { id = "wider",    name = "Wider" },
+]

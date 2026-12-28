@@ -1,0 +1,6 @@
+# The game's own bumper camera, which only its replays used.
+[view.bumper]
+on-car    = true
+place     = [0, 40, 130]
+back      = [0, 40, -85]
+shows-car = false

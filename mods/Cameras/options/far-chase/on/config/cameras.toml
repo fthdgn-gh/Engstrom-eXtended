@@ -1,0 +1,5 @@
+# The game's farthest chase distance, which its camera button never reached.
+[view.far-chase]
+after       = "far"
+place       = [0, 270, -830]
+split-place = [0, 220, -980]
