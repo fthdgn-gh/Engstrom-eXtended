@@ -1,0 +1,4 @@
+# As quick as their cars allow, no mistakes, no easing off when ahead.
+skill    = 0.5
+ease-off = 0.0
+mistakes = 0.0

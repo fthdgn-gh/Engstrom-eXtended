@@ -1,0 +1,28 @@
+# Rivals: how hard the opponents drive. The rules are Engstrom's (its
+# docs/port/rivals.md); each choice is options/<option>/<choice>/config/
+# rivals.toml. Original and On have no file: the game's own opponents, so the
+# mod changes nothing until a choice is made.
+id          = "ex-rivals"
+name        = "Rivals"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Opponents from relaxed to ruthless, with their catch-up on or off."
+engstrom    = "0.2.5"
+
+[[option]]
+id      = "level"
+name    = "Level"
+choices = [
+    { id = "original", name = "Original" },
+    { id = "relaxed",  name = "Relaxed" },
+    { id = "tough",    name = "Tough" },
+    { id = "ruthless", name = "Ruthless" },
+]
+
+[[option]]
+id      = "catch-up"
+name    = "Catch-Up"
+choices = [
+    { id = "on",  name = "On" },
+    { id = "off", name = "Off" },
+]

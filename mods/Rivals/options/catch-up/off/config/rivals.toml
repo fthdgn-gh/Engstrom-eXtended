@@ -1,0 +1,3 @@
+# No speeding up behind the player, no easing off ahead of them.
+catch-up = 0.0
+ease-off = 0.0

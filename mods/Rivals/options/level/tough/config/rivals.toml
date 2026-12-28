@@ -1,0 +1,4 @@
+# Quicker in the bends, half the mistakes, and less easing off when ahead.
+skill    = 0.15
+ease-off = 0.5
+mistakes = 0.5
