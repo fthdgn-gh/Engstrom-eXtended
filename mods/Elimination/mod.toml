@@ -1,0 +1,18 @@
+# Elimination: races where the last car drops out, on a row of their own in the
+# main menu. The rule is Engstrom's (its docs/port/elimination.md);
+# config/arcade-series.toml is the list, ui/textures/ the pictures.
+id          = "ex-elimination"
+name        = "Elimination"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Don't be last: the car at the back drops out, at the end of every lap or whenever time runs out, until one is left. 10 races."
+engstrom    = "0.2.5"
+
+# In Turn has no file: three wins open the second series.
+[[option]]
+id      = "series"
+name    = "Series"
+choices = [
+    { id = "in-turn",  name = "In Turn" },
+    { id = "all-open", name = "All Open" },
+]
