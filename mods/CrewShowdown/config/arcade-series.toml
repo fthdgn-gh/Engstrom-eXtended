@@ -1,0 +1,718 @@
+# Crew Showdown's races: a series of five for each rival crew, in its own
+# district (Engstrom's docs/port/arcade-series.md has every key). The crew's
+# three members one at a time, then the whole crew, then its leader alone.
+# The names, how well each drives and the crew's colours are the game's; the
+# cars are chosen here, by what the crew likes (American, Mitsubishi, Toyota...).
+#
+#   crew      1 Urban Maulerz, 2 Angel West Brotherhood, 3 Vixens, 4 The Wild
+#             Cats, 5 Omega Tau, 6 Public Chaos, 7 The Lordz, 8 Legion
+#   member    1 the leader, 2 to 4 the others
+#   skill     added to how well they drive, -100 to 100
+#
+# After changing a race run Engstrom's racecheck over it (README.md).
+
+menu = "CREW SHOWDOWN"
+
+[[series]]
+id    = "showdown-maulerz"
+name  = "URBAN MAULERZ"
+art   = "ex_showdown_maulerz"
+title = "ex_showdown_maulerz_name"
+pose  = { yaw = 148, height = 50, distance = 600, up = 50, tilt = -5, steer = -18, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "THE FINGER"
+type    = "Circuit"
+route   = "Engstrom_R3"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "golf"
+mods    = 1
+colour  = [20, 60, 170]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 3, car = "civicR", mods = 1 },
+]
+
+[[series.race]]
+name    = "NAILS"
+type    = "P2P"
+route   = "Engstrom_P2P01"
+time    = "Morning"
+weather = "Dry"
+car     = "fto"
+mods    = 1
+colour  = [190, 30, 30]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 2, car = "integra", mods = 1 },
+]
+
+[[series.race]]
+name    = "SPIKE"
+type    = "Sprint"
+route   = "Engstrom_Sprint01"
+time    = "Evening"
+weather = "Dry"
+car     = "clio"
+mods    = 1
+colour  = [230, 190, 20]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 4, car = "focus", mods = 1 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "Engstrom_R1"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "celica"
+mods    = 1
+colour  = [230, 230, 235]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 2, car = "integra", mods = 1 },
+    { crew = 1, member = 3, car = "civicR", mods = 1 },
+    { crew = 1, member = 4, car = "focus", mods = 1 },
+    { crew = 1, member = 1, car = "CRX", mods = 1 },
+]
+
+[[series.race]]
+name    = "T.K."
+type    = "Circuit"
+route   = "Engstrom_R4_rev"
+laps    = 3
+time    = "Night"
+weather = "Dry"
+car     = "civicR"
+mods    = 1
+colour  = [200, 30, 30]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 1, car = "CRX", mods = 1 },
+]
+
+[[series]]
+id    = "showdown-brotherhood"
+name  = "ANGEL WEST BROTHERHOOD"
+art   = "ex_showdown_brotherhood"
+title = "ex_showdown_brotherhood_name"
+pose  = { yaw = 216, height = 85, distance = 640, up = 46, tilt = -4, steer = -14, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "DEC SPILSBY"
+type    = "Circuit"
+route   = "Campbell_R1_rev"
+laps    = 4
+time    = "Morning"
+weather = "Dry"
+car     = "prelude"
+mods    = 2
+colour  = [150, 20, 30]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 2, member = 4, car = "celica_2", mods = 2 },
+]
+
+[[series.race]]
+name    = "SISTER JOANE"
+type    = "Sprint"
+route   = "Campbell_Sprint01"
+time    = "Afternoon"
+weather = "Dry"
+car     = "rsx"
+mods    = 2
+colour  = [240, 240, 240]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 2, member = 3, car = "corolla", mods = 2 },
+]
+
+[[series.race]]
+name    = "BROTHER CLIDE"
+type    = "P2P"
+route   = "Campbell_P2P01_rev"
+time    = "Evening"
+weather = "Dry"
+car     = "eclipse"
+mods    = 2
+colour  = [230, 110, 20]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 2, member = 2, car = "s2000", mods = 2 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "Campbell_R3"
+laps    = 2
+time    = "Morning"
+weather = "Dry"
+car     = "evo6"
+mods    = 2
+colour  = [20, 120, 60]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 2, member = 2, car = "s2000", mods = 2 },
+    { crew = 2, member = 3, car = "corolla", mods = 2 },
+    { crew = 2, member = 4, car = "celica_2", mods = 2 },
+    { crew = 2, member = 1, car = "IMP", mods = 2 },
+]
+
+[[series.race]]
+name    = "BIGGI"
+type    = "Circuit"
+route   = "Campbell_R4_rev"
+laps    = 2
+time    = "Evening"
+weather = "Dry"
+car     = "evo6"
+mods    = 2
+colour  = [200, 20, 30]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 2, member = 1, car = "IMP", mods = 2 },
+]
+
+[[series]]
+id    = "showdown-vixens"
+name  = "VIXENS"
+art   = "ex_showdown_vixens"
+title = "ex_showdown_vixens_name"
+pose  = { yaw = 142, height = 60, distance = 610, up = 48, tilt = 5, steer = 18, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "SMOOTHY"
+type    = "Circuit"
+route   = "Downtown_R4"
+laps    = 4
+time    = "Evening"
+weather = "Dry"
+car     = "RX8"
+mods    = 2
+colour  = [200, 30, 30]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 2, car = "trans", mods = 2 },
+]
+
+[[series.race]]
+name    = "SALLY WONG"
+type    = "P2P"
+route   = "Downtown_P2P"
+time    = "Night"
+weather = "Dry"
+car     = "350z"
+mods    = 2
+colour  = [230, 120, 20]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 3, car = "camaro", mods = 2 },
+]
+
+[[series.race]]
+name    = "KATIE JINX"
+type    = "Sprint"
+route   = "Downtown_Sprint"
+time    = "Night"
+weather = "Wet"
+car     = "monaro"
+mods    = 2
+colour  = [30, 120, 60]
+skill   = -40
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 4, car = "camaro70", mods = 2 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "Downtown_R1"
+laps    = 3
+time    = "Night"
+weather = "Dry"
+car     = "300zx"
+mods    = 2
+colour  = [230, 230, 235]
+skill   = -40
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 2, car = "trans", mods = 2 },
+    { crew = 3, member = 3, car = "camaro", mods = 2 },
+    { crew = 3, member = 4, car = "camaro70", mods = 2 },
+    { crew = 3, member = 1, car = "mustang2", mods = 2 },
+]
+
+[[series.race]]
+name    = "SUE YEN"
+type    = "Circuit"
+route   = "Downtown_R3_REV"
+laps    = 3
+time    = "Night"
+weather = "Dry"
+car     = "350z"
+mods    = 2
+colour  = [20, 20, 24]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 1, car = "mustang2", mods = 2 },
+]
+
+[[series]]
+id    = "showdown-wildcats"
+name  = "THE WILD CATS"
+art   = "ex_showdown_wildcats"
+title = "ex_showdown_wildcats_name"
+pose  = { yaw = 212, height = 70, distance = 610, up = 46, tilt = 5, steer = 16, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "SOTO MARQUEZ"
+type    = "Sprint"
+route   = "Angel_North_sprint01"
+time    = "Morning"
+weather = "Dry"
+car     = "celica_2"
+mods    = 2
+colour  = [30, 90, 200]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 3, car = "fto", mods = 2 },
+]
+
+[[series.race]]
+name    = "CARMONA ORTIZ"
+type    = "Circuit"
+route   = "Angel_North_R4_rev"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "wrx2"
+mods    = 2
+colour  = [20, 60, 170]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 4, car = "eclipse", mods = 2 },
+]
+
+[[series.race]]
+name    = "TINA"
+type    = "P2P"
+route   = "Angel_North_p2p01"
+time    = "Evening"
+weather = "Wet"
+car     = "IMP"
+mods    = 2
+colour  = [20, 60, 170]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 2, car = "evo6", mods = 2 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "Angel_North_R1"
+laps    = 3
+time    = "Morning"
+weather = "Dry"
+car     = "wrx2"
+mods    = 2
+colour  = [230, 230, 235]
+skill   = -40
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 2, car = "evo6", mods = 2 },
+    { crew = 4, member = 3, car = "fto", mods = 2 },
+    { crew = 4, member = 4, car = "eclipse", mods = 2 },
+    { crew = 4, member = 1, car = "Evo8", mods = 2 },
+]
+
+[[series.race]]
+name    = "MARIA"
+type    = "Circuit"
+route   = "Angel_North_R3_rev"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "IMP"
+mods    = 2
+colour  = [20, 60, 170]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 1, car = "Evo8", mods = 2 },
+]
+
+[[series]]
+id    = "showdown-omegatau"
+name  = "OMEGA TAU"
+art   = "ex_showdown_omegatau"
+title = "ex_showdown_omegatau_name"
+pose  = { yaw = 134, height = 90, distance = 640, up = 46, tilt = 5, steer = -22, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "ART"
+type    = "Circuit"
+route   = "AngelWest_R1"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "mx5"
+mods    = 3
+colour  = [200, 30, 30]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 2, car = "mr2", mods = 3 },
+]
+
+[[series.race]]
+name    = "BILLY BROWN"
+type    = "P2P"
+route   = "AngelWest_P2P01"
+time    = "Morning"
+weather = "Wet"
+car     = "rsx"
+mods    = 3
+colour  = [230, 190, 20]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 3, car = "celica_2", mods = 3 },
+]
+
+[[series.race]]
+name    = "CHUCK"
+type    = "Sprint"
+route   = "AngelWest_SPRINT01"
+time    = "Afternoon"
+weather = "Dry"
+car     = "s2000"
+mods    = 3
+colour  = [240, 240, 240]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 4, car = "mrs", mods = 3 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "AngelWest_R3"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "RX7"
+mods    = 3
+colour  = [230, 190, 20]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 2, car = "mr2", mods = 3 },
+    { crew = 5, member = 3, car = "celica_2", mods = 3 },
+    { crew = 5, member = 4, car = "mrs", mods = 3 },
+    { crew = 5, member = 1, car = "supra", mods = 3 },
+]
+
+[[series.race]]
+name    = "JACK WALKER"
+type    = "Circuit"
+route   = "AngelWest_R2_rev"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "300zx"
+mods    = 3
+colour  = [30, 30, 34]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 1, car = "supra", mods = 3 },
+]
+
+[[series]]
+id    = "showdown-chaos"
+name  = "PUBLIC CHAOS"
+art   = "ex_showdown_chaos"
+title = "ex_showdown_chaos_name"
+pose  = { yaw = 224, height = 60, distance = 610, up = 48, tilt = -6, steer = 18, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "CRYSTAL"
+type    = "P2P"
+route   = "SouthSide_p2p01_rev"
+time    = "Morning"
+weather = "Dry"
+car     = "RX8"
+mods    = 3
+colour  = [20, 90, 200]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 3, car = "350z", mods = 3 },
+]
+
+[[series.race]]
+name    = "LAURA NO MORE"
+type    = "Circuit"
+route   = "SouthSide_R2"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "3000gt"
+mods    = 3
+colour  = [240, 240, 240]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 2, car = "300zx", mods = 3 },
+]
+
+[[series.race]]
+name    = "JJ FLIPIN'"
+type    = "Sprint"
+route   = "SouthSide_sprint01"
+time    = "Night"
+weather = "Dry"
+car     = "mustang2"
+mods    = 3
+colour  = [230, 110, 20]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 4, car = "RX8", mods = 3 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "SouthSide_R4"
+laps    = 2
+time    = "Afternoon"
+weather = "Wet"
+car     = "evo6"
+mods    = 3
+colour  = [20, 120, 60]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 2, car = "300zx", mods = 3 },
+    { crew = 6, member = 3, car = "350z", mods = 3 },
+    { crew = 6, member = 4, car = "RX8", mods = 3 },
+    { crew = 6, member = 1, car = "RX7", mods = 3 },
+]
+
+[[series.race]]
+name    = "MELODY"
+type    = "Circuit"
+route   = "SouthSide_R1_rev"
+laps    = 4
+time    = "Night"
+weather = "Dry"
+car     = "supra"
+mods    = 3
+colour  = [240, 240, 240]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 6, member = 1, car = "RX7", mods = 3 },
+]
+
+[[series]]
+id    = "showdown-lordz"
+name  = "THE LORDZ"
+art   = "ex_showdown_lordz"
+title = "ex_showdown_lordz_name"
+pose  = { yaw = 138, height = 80, distance = 640, up = 46, tilt = -5, steer = -20, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "SLACKO"
+type    = "Sprint"
+route   = "East_Angel_SPRINT"
+time    = "Morning"
+weather = "Dry"
+car     = "RX8"
+mods    = 3
+colour  = [190, 30, 30]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 3, car = "vette_2", mods = 3 },
+]
+
+[[series.race]]
+name    = "QUICKHAND POP"
+type    = "Circuit"
+route   = "East_Angel_R2"
+laps    = 4
+time    = "Evening"
+weather = "Dry"
+car     = "350z"
+mods    = 3
+colour  = [30, 30, 34]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 4, car = "trans", mods = 3 },
+]
+
+[[series.race]]
+name    = "JEFFO"
+type    = "P2P"
+route   = "East_Angel_P2P01"
+time    = "Night"
+weather = "Dry"
+car     = "supra"
+mods    = 3
+colour  = [20, 90, 200]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 2, car = "mustang2", mods = 3 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "East_Angel_R3"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "GTR"
+mods    = 3
+colour  = [60, 60, 70]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 2, car = "mustang2", mods = 3 },
+    { crew = 7, member = 3, car = "vette_2", mods = 3 },
+    { crew = 7, member = 4, car = "trans", mods = 3 },
+    { crew = 7, member = 1, car = "vette_zo6", mods = 3 },
+]
+
+[[series.race]]
+name    = "POPPA ZEE"
+type    = "Circuit"
+route   = "East_Angel_R4_REV"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "NSX"
+mods    = 3
+colour  = [200, 30, 30]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 1, car = "vette_zo6", mods = 3 },
+]
+
+[[series]]
+id    = "showdown-legion"
+name  = "LEGION"
+art   = "ex_showdown_legion"
+title = "ex_showdown_legion_name"
+pose  = { yaw = 162, height = 48, distance = 590, up = 50, tilt = 6, steer = 18, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "EMILIO"
+type    = "Circuit"
+route   = "Anderson_R1"
+laps    = 3
+time    = "Afternoon"
+weather = "Dry"
+car     = "evo6"
+mods    = 4
+colour  = [240, 240, 240]
+skill   = -40
+crew_colours = true
+rivals  = [
+    { crew = 8, member = 3, car = "wrx2", mods = 4 },
+]
+
+[[series.race]]
+name    = "BACKFIST"
+type    = "P2P"
+route   = "Anderson_P2P01_rev"
+time    = "Evening"
+weather = "Dry"
+car     = "GTR"
+mods    = 4
+colour  = [20, 60, 170]
+skill   = 5
+crew_colours = true
+rivals  = [
+    { crew = 8, member = 2, car = "supra", mods = 4 },
+]
+
+[[series.race]]
+name    = "12 BULLET"
+type    = "Sprint"
+route   = "Anderson_SPRINT"
+time    = "Night"
+weather = "Dry"
+car     = "300zx"
+mods    = 4
+colour  = [230, 190, 20]
+skill   = -40
+crew_colours = true
+rivals  = [
+    { crew = 8, member = 4, car = "RX7", mods = 4 },
+]
+
+[[series.race]]
+name    = "THE WHOLE CREW"
+type    = "Circuit"
+route   = "Anderson_R2_rev"
+laps    = 3
+time    = "Night"
+weather = "Dry"
+car     = "Evo8"
+mods    = 4
+colour  = [200, 30, 30]
+skill   = -25
+crew_colours = true
+rivals  = [
+    { crew = 8, member = 2, car = "supra", mods = 4 },
+    { crew = 8, member = 3, car = "wrx2", mods = 4 },
+    { crew = 8, member = 4, car = "RX7", mods = 4 },
+    { crew = 8, member = 1, car = "GTR", mods = 4 },
+]
+
+[[series.race]]
+name    = "CARLOS"
+type    = "Circuit"
+route   = "Anderson_R3"
+laps    = 4
+time    = "Night"
+weather = "Dry"
+car     = "ac_nsx"
+mods    = 4
+colour  = [200, 20, 30]
+skill   = -10
+crew_colours = true
+rivals  = [
+    { crew = 8, member = 1, car = "GTR", mods = 4 },
+]

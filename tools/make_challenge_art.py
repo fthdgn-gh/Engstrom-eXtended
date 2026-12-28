@@ -1,5 +1,5 @@
-"""Draws the pictures of the Challenge Series' and Arcade Remix's series (their
-ui/textures/ in mods/ChallengeSeries and mods/ArcadeRemix) in the manner of the game's own arcade series': a street gone by in a blur, bars
+"""Draws the pictures of the Challenge Series', Arcade Remix's and Crew
+Showdown's series (each mod's ui/textures/) in the manner of the game's own arcade series': a street gone by in a blur, bars
 and rings of light, a different lettering for every series. An original
 design: nothing in it is taken from the game. The car is not in them: the
 game draws it live between the background and the lettering, in the pose
@@ -22,7 +22,8 @@ from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-MODS = {"ChallengeSeries": "challenge-series.toml", "ArcadeRemix": "arcade-series.toml"}
+MODS = {"ChallengeSeries": "challenge-series.toml", "ArcadeRemix": "arcade-series.toml",
+        "CrewShowdown": "arcade-series.toml"}
 FONTS = os.path.join(ROOT, "dist", "art-fonts")
 FONTS_URL = "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/"
 W, H = 960, 540
@@ -103,10 +104,27 @@ LOOKS = {
                      "ofl/quantico/Quantico-BoldItalic", "bar", (60, 122)),
     "extreme_nitrous": (NIGHT, (60, 150, 255), (110, 20, 90), "city", "zoom", "ring",
                         KANIT, "slab", (60, 122)),
+    # Crew Showdown: each crew's own colours.
+    "maulerz": (DAY, (240, 170, 20), (60, 50, 40), "docks", "pan", "slabs",
+                "ofl/blackopsone/BlackOpsOne-Regular", "slab", (60, 122)),
+    "brotherhood": (DUSK, (70, 120, 255), (20, 40, 120), "trees", "pan", "ring",
+                    "ofl/russoone/RussoOne-Regular", "bar", (60, 122)),
+    "vixens": (NIGHT, (190, 70, 255), (50, 0, 90), "city", "zoom", "ring",
+               "ofl/audiowide/Audiowide-Regular", "lines", (60, 122)),
+    "wildcats": (GREY, (235, 30, 30), (50, 10, 10), "city", "pan", "slabs",
+                 "apache/permanentmarker/PermanentMarker-Regular", "plain", (60, 122)),
+    "omegatau": (DUSK, (110, 230, 225), (60, 90, 110), "city", "zoom", "dial",
+                 "ofl/michroma/Michroma-Regular", "split", (60, 122)),
+    "chaos": (GREY, (225, 30, 60), (80, 0, 20), "docks", "zoom", "slabs",
+              "ofl/bangers/Bangers-Regular", "tab", (60, 122)),
+    "lordz": (DUSK, (250, 205, 40), (110, 75, 0), "stands", "pan", "flag",
+              "ofl/goldman/Goldman-Bold", "bar", (60, 122)),
+    "legion": (NIGHT, (70, 220, 60), (0, 60, 10), "city", "zoom", "flag",
+               KANIT, "slab", (60, 122)),
 }
 KIND = {"time_trial": "TIME TRIAL", "perfect_lap": "PERFECT LAP", "speed": "SPEED CHALLENGE",
         "speed_sprint": "SPEED SPRINT", "show_off": "SHOWOFF"}
-REMIX = "ARCADE REMIX"
+HEADING = {"ex_remix_": "ARCADE REMIX", "ex_showdown_": "CREW SHOWDOWN"}
 # A light's sky (top, horizon), walls, ground, share of windows lit.
 LIGHT = {
     DAY: (((112, 150, 196), (206, 218, 226)), (150, 134, 116), (112, 108, 104), 0.10),
@@ -494,7 +512,7 @@ def horizon_of(pose):
 
 
 def key_of(entry):
-    return entry["art"].removeprefix("ex_challenge_").removeprefix("ex_remix_")
+    return entry["art"].removeprefix("ex_challenge_").removeprefix("ex_remix_").removeprefix("ex_showdown_")
 
 
 def draw(entry):
@@ -506,7 +524,7 @@ def draw(entry):
     im = im.rotate(entry["pose"].get("tilt", 0), Image.Resampling.BICUBIC).crop((PAD, PAD, PAD + W, PAD + H))
     im = graphics(grade(im, light, deep), over, accent, deep, rng)
     im.save(os.path.join(entry["out"], entry["art"] + ".png"), optimize=True)
-    kind = KIND.get(key.rstrip("_123"), REMIX)
+    kind = KIND.get(key.rstrip("_123")) or next(h for p, h in HEADING.items() if entry["art"].startswith(p))
     name = lettering(entry.get("name", kind), kind if "id" in entry else "SERIES", path, layout, at, accent)
     name.save(os.path.join(entry["out"], entry["title"] + ".png"), optimize=True)
 

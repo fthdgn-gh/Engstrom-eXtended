@@ -1,0 +1,18 @@
+# Crew Showdown: the eight rival crews one after another, on a row of their own
+# in the main menu. The rules are Engstrom's (its docs/port/arcade-series.md);
+# config/arcade-series.toml is the list, ui/textures/ the pictures.
+id          = "ex-crew-showdown"
+name        = "Crew Showdown"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Take on all eight rival crews in their own districts: each member one-on-one, then the whole crew, then its leader. 40 races, with the crews in their own colours."
+engstrom    = "0.2.5"
+
+# One by One, the arcade's own way, has no file: three wins open the next crew.
+[[option]]
+id      = "series"
+name    = "Crews"
+choices = [
+    { id = "one-by-one", name = "One by One" },
+    { id = "all-open",   name = "All Open" },
+]
