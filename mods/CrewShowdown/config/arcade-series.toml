@@ -11,7 +11,8 @@
 #
 # After changing a race run Engstrom's racecheck over it (README.md).
 
-menu = "CREW SHOWDOWN"
+menu   = "CREW SHOWDOWN"
+ladder = true             # one opponent at a time; the leader beaten opens the next crew
 
 [[series]]
 id    = "showdown-maulerz"

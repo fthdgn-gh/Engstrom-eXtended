@@ -8,7 +8,8 @@ author      = "The Engstrom contributors"
 description = "Take on all eight rival crews in their own districts: each member one-on-one, then the whole crew, then its leader. 40 races, with the crews in their own colours."
 engstrom    = "0.2.5"
 
-# One by One, the arcade's own way, has no file: three wins open the next crew.
+# One by One, has no file: the leader beaten opens the next crew. The
+# races of a crew open one at a time either way.
 [[option]]
 id      = "series"
 name    = "Crews"

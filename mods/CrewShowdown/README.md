@@ -17,8 +17,9 @@ against the whole crew, and its leader alone.
 
 The names, how well each of them drives and the crews' paint, rims, neon and
 vinyls are the game's own; which car each drives is this mod's choice (the
-career gives them any). Three wins open the next crew, four the crew's leader.
-The Crews option opens every crew from the start.
+career gives them any). It is a ladder: each win opens the next opponent, and
+the leader beaten opens the next crew. The Crews option opens every crew from
+the start, still from its first opponent up.
 
 ## Changing a race
 
