@@ -6,8 +6,17 @@ id          = "ex-career-options"
 name        = "Career Options"
 version     = "0.1.0"
 author      = "The Engstrom contributors"
-description = "Easier or harder prize money, prices and respect, in any career at any time."
+description = "Easier or harder money, prices and respect. Starting Money is for new careers."
 engstrom    = "0.2.5"
+
+[[option]]
+id      = "start"
+name    = "Starting Money"
+choices = [
+    { id = "original", name = "Original" },
+    { id = "easy",     name = "Easy" },
+    { id = "hard",     name = "Hard" },
+]
 
 [[option]]
 id      = "prizes"
