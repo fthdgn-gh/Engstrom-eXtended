@@ -2,7 +2,7 @@
 
 40 races against the eight rival crews, on the main menu's CREW SHOWDOWN. Each
 crew is a series in its own district: three duels with its members, one race
-against the whole crew, and its leader alone.
+against all three, and its leader alone.
 
 | Crew | Leader | The leader's car | Where |
 |---|---|---|---|
@@ -30,6 +30,6 @@ the start, still from its first opponent up.
 Each opponent is better than the one before: `skill` is one number for a whole
 crew, its leader's 5 above (Biggi's 10: the game has him under Brother Clide),
 and the player's cars are chosen so that the AI's lead in them shrinks from race
-to race. It wins 35 of the 40. Not yet settled by play.
+to race. It wins 34 of the 40. Not yet settled by play.
 
 `tools/make_challenge_art.py --only ex_showdown` draws the pictures.
