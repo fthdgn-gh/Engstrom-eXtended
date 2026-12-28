@@ -52,6 +52,7 @@ Ids are unique across EX; give a mod inside a pack an id that says so
 | Easy Reading | `mods/EasyReading` | 0.2.5 | Colors for red-green or blue-yellow colour blindness wherever green, yellow and red mean something, with the respect graph's lines named by their leaders; a Large or Larger race HUD (with any design of the HUDs mod; Dash Strip's bar keeps its size) and menu text |
 | Rivals | `mods/Rivals` | 0.2.5 | How hard the opponents drive: Original, Relaxed, Tough or Ruthless, and their catch-up on or off. No extra grip or power for them, and your own crew mates stay as they are |
 | Career Options | `mods/CareerOptions` | 0.2.5 | Starting money, prize money, prices and respect, each Original, Easy or Hard; all but the starting money in any career, at any time |
+| Pink Slips | `mods/PinkSlips` | 0.2.5 | Set up your own pink slip race in the career: HOST on the calendar, a pink slip as the MEET TYPE, then the crew, class, route and the make or country of car to race for |
 | Free Roam | `mods/FreeRoam` | 0.2.5 | Pick a district and drive all of it alone, every route open at once: CUSTOM RACE > FREE ROAM |
 | Holden Commodore | `mods/Commodore` | 0.2.1 | The Holden Commodore cut from Juiced, in custom races (GROUP B and ALL CARS). Its model and physics are your install's own; the mod adds its entry, on the Monaro's bonnet, bumpers and wheels |
 

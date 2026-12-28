@@ -1,0 +1,16 @@
+# Pink Slips: set up a race for pinks from the career's calendar. The rules are
+# Engstrom's (its docs/port/career-options.md).
+id          = "ex-pink-slips"
+name        = "Pink Slips"
+version     = "0.1.0"
+author      = "The Engstrom contributors"
+description = "Set up your own pink slip race: HOST on the career's calendar, then a pink slip as the MEET TYPE. Pick the crew, the route and the car you want."
+engstrom    = "0.2.5"
+
+[[option]]
+id      = "crews"
+name    = "Crews"
+choices = [
+    { id = "rights", name = "With Pink Slip Rights" },
+    { id = "any",    name = "All Crews" },
+]
