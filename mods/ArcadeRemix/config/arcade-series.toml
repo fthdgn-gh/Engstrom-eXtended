@@ -1,0 +1,405 @@
+# Arcade Remix's races, in series of five (Engstrom's
+# docs/port/arcade-series.md has every key).
+#
+#   name              a race's; without: its type's (the Showoff, the perfect lap)
+#   art, title, pose  a series' picture, with the car of its last race
+#                     (tools/make_challenge_art.py; the Challenge Series' file
+#                     tells what each does)
+#   route             a route's world (config/record-routes.toml): none of the
+#                     circuits is raced in the arcade's own series, that way round
+#   mods              0 stock, 1 Sports, 2 Competition, 3 Prototype, 4 the best
+#   skill             the opponents', -100 to 100 (the arcade's own: -30 to 100)
+#   rivals            up to five; crew: 1 Urban Maulerz, 2 Angel West
+#                     Brotherhood, 3 Black Sunrise, 4 The Wild Cats, 5 Omega
+#                     Tau, 6 Public Chaos, 7 The Lordz, 8 Legion
+#
+# After changing a race run Engstrom's racecheck over it (README.md).
+
+menu = "ARCADE REMIX"
+
+[[series]]
+id    = "remix-night-shift"
+name  = "NIGHT SHIFT"
+art   = "ex_remix_night_shift"
+title = "ex_remix_night_shift_name"
+pose  = { yaw = 150, height = 50, distance = 600, up = 50, tilt = -5, steer = -18, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "LIGHTS OUT"
+type    = "Circuit"
+route   = "Downtown_R2"
+laps    = 4
+time    = "Night"
+weather = "Dry"
+car     = "golf"
+mods    = 2
+colour  = [20, 60, 170]
+neon    = [0, 120, 255]
+skill   = -30
+rivals  = [
+    { crew = 1, car = "civicR", mods = 2 },
+    { crew = 2, car = "focus", mods = 2 },
+    { crew = 4, car = "clio", mods = 2 },
+    { crew = 5, car = "peugeot_206", mods = 2 },
+    { crew = 6, car = "dodge_srt", mods = 1 },
+]
+
+[[series.race]]
+name    = "LAST TRAIN HOME"
+type    = "P2P"
+route   = "AngelWest_P2P01_rev"
+time    = "Night"
+weather = "Dry"
+car     = "celica"
+mods    = 2
+colour  = [200, 30, 40]
+neon    = [255, 40, 40]
+skill   = -30
+rivals  = [
+    { crew = 3, car = "fto", mods = 2 },
+    { crew = 4, car = "prelude", mods = 2 },
+    { crew = 5, car = "integra", mods = 2 },
+    { crew = 7, car = "rsx", mods = 1 },
+    { crew = 8, car = "mr2", mods = 2 },
+]
+
+[[series.race]]
+name    = "SMALL CHANGE"
+type    = "Circuit"
+route   = "Angel_North_R1"
+laps    = 3
+time    = "Night"
+weather = "Dry"
+car     = "punto"
+mods    = 3
+colour  = [240, 190, 20]
+neon    = [255, 200, 0]
+skill   = -10
+rivals  = [
+    { crew = 1, car = "corsa", mods = 3 },
+    { crew = 2, car = "CRX", mods = 3 },
+    { crew = 4, car = "beetle", mods = 3 },
+    { crew = 5, car = "peugeot_206", mods = 3 },
+    { crew = 6, car = "mx5", mods = 3 },
+]
+
+[[series.race]]
+name    = "RED LIGHT RUN"
+type    = "Sprint"
+route   = "East_Angel_SPRINT"
+time    = "Night"
+weather = "Dry"
+car     = "neon"
+mods    = 3
+colour  = [30, 150, 60]
+neon    = [0, 255, 80]
+skill   = -20
+rivals  = [
+    { crew = 6, car = "dodge_srt", mods = 2 },
+    { crew = 7, car = "civicR", mods = 3 },
+    { crew = 8, car = "focus_2", mods = 2 },
+]
+
+[[series.race]]
+name    = "GRAVEYARD SHIFT"
+type    = "Circuit"
+route   = "Engstrom_R4"
+laps    = 4
+time    = "Night"
+weather = "Wet"
+car     = "rsx"
+mods    = 3
+colour  = [60, 20, 90]
+neon    = [160, 0, 255]
+skill   = -10
+rivals  = [
+    { crew = 2, car = "celica_2", mods = 3 },
+    { crew = 3, car = "ac_integra", mods = 3 },
+    { crew = 5, car = "civicR", mods = 3 },
+    { crew = 7, car = "integra2", mods = 3 },
+    { crew = 8, car = "s2000", mods = 2 },
+]
+
+[[series]]
+id    = "remix-storm-warning"
+name  = "STORM WARNING"
+art   = "ex_remix_storm_warning"
+title = "ex_remix_storm_warning_name"
+pose  = { yaw = 212, height = 70, distance = 610, up = 46, tilt = 5, steer = 16, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "FIRST DROPS"
+type    = "Circuit"
+route   = "Campbell_R2"
+laps    = 4
+time    = "Morning"
+weather = "Wet"
+car     = "wrx2"
+mods    = 2
+colour  = [30, 60, 130]
+skill   = -20
+rivals  = [
+    { crew = 1, car = "mustang2", mods = 2 },
+    { crew = 3, car = "350z", mods = 2 },
+    { crew = 4, car = "trans", mods = 2 },
+    { crew = 6, car = "monaro", mods = 2 },
+    { crew = 7, car = "RX8", mods = 2 },
+]
+
+[[series.race]]
+name    = "HEADWIND"
+type    = "Circuit"
+route   = "AngelWest_R2_rev"
+laps    = 3
+time    = "Evening"
+weather = "Wet"
+car     = "mr2"
+mods    = 3
+colour  = [170, 170, 180]
+skill   = -20
+rivals  = [
+    { crew = 2, car = "mrs", mods = 3 },
+    { crew = 4, car = "s2000", mods = 2 },
+    { crew = 5, car = "celica", mods = 3 },
+    { crew = 6, car = "mx5", mods = 4 },
+    { crew = 8, car = "eclipse", mods = 2 },
+]
+
+[[series.race]]
+type    = "ShowOff"
+route   = "Speedway_Cruise01"
+time    = "Afternoon"
+weather = "Wet"
+car     = "350z"
+mods    = 3
+colour  = [230, 110, 20]
+target  = 75000
+
+[[series.race]]
+name    = "FLOOD WATER"
+type    = "P2P"
+route   = "SouthSide_P2P01"
+time    = "Evening"
+weather = "Wet"
+car     = "300zx"
+mods    = 3
+colour  = [110, 20, 30]
+skill   = -20
+rivals  = [
+    { crew = 1, car = "3000gt", mods = 2 },
+    { crew = 3, car = "supra", mods = 2 },
+    { crew = 5, car = "RX7", mods = 2 },
+    { crew = 6, car = "IMP", mods = 2 },
+    { crew = 7, car = "350z", mods = 3 },
+]
+
+[[series.race]]
+name    = "EYE OF THE STORM"
+type    = "Circuit"
+route   = "Angel_North_R4"
+laps    = 2
+time    = "Night"
+weather = "Wet"
+car     = "3000gt"
+mods    = 4
+colour  = [220, 220, 225]
+neon    = [120, 200, 255]
+skill   = -20
+rivals  = [
+    { crew = 2, car = "IMP", mods = 3 },
+    { crew = 3, car = "GTR", mods = 1 },
+    { crew = 5, car = "evo6", mods = 3 },
+    { crew = 7, car = "wrx2", mods = 3 },
+    { crew = 8, car = "Evo8", mods = 3 },
+]
+
+[[series]]
+id    = "remix-long-haul"
+name  = "THE LONG HAUL"
+art   = "ex_remix_long_haul"
+title = "ex_remix_long_haul_name"
+pose  = { yaw = 34, height = 85, distance = 630, up = 46, tilt = -4, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "TEN TIMES ROUND"
+type    = "Circuit"
+route   = "Speedway_R4"
+laps    = 10
+time    = "Morning"
+weather = "Dry"
+car     = "RX8"
+mods    = 2
+colour  = [190, 20, 20]
+skill   = 0
+rivals  = [
+    { crew = 1, car = "350z", mods = 2 },
+    { crew = 3, car = "s2000", mods = 3 },
+    { crew = 4, car = "mustang2", mods = 2 },
+    { crew = 6, car = "trans", mods = 2 },
+    { crew = 8, car = "supra", mods = 1 },
+]
+
+[[series.race]]
+name    = "WAREHOUSE MARATHON"
+type    = "Circuit"
+route   = "Anderson_R1"
+laps    = 7
+time    = "Afternoon"
+weather = "Dry"
+car     = "integra2"
+mods    = 3
+colour  = [240, 240, 235]
+skill   = -20
+rivals  = [
+    { crew = 2, car = "prelude", mods = 3 },
+    { crew = 4, car = "rsx", mods = 3 },
+    { crew = 5, car = "celica_2", mods = 3 },
+    { crew = 6, car = "fto", mods = 3 },
+    { crew = 7, car = "ac_integra", mods = 3 },
+]
+
+[[series.race]]
+type    = "PerfectLap"
+route   = "Angel_North_R3"
+time    = "Evening"
+weather = "Dry"
+car     = "NSX"
+mods    = 2
+colour  = [220, 170, 30]
+target  = 94
+
+[[series.race]]
+name    = "SOUTH SIDE STORY"
+type    = "Circuit"
+route   = "SouthSide_R2_rev"
+laps    = 4
+time    = "Evening"
+weather = "Dry"
+car     = "camaro"
+mods    = 3
+colour  = [20, 20, 24]
+skill   = -20
+rivals  = [
+    { crew = 1, car = "trans", mods = 3 },
+    { crew = 3, car = "mustang2", mods = 3 },
+    { crew = 5, car = "monaro", mods = 3 },
+    { crew = 6, car = "falcon", mods = 3 },
+    { crew = 8, car = "viper", mods = 0 },
+]
+
+[[series.race]]
+name    = "THE DISTANCE"
+type    = "Circuit"
+route   = "East_Angel_R4"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "supra"
+mods    = 3
+colour  = [230, 90, 10]
+neon    = [255, 90, 0]
+skill   = -20
+rivals  = [
+    { crew = 2, car = "GTR", mods = 2 },
+    { crew = 4, car = "RX7", mods = 3 },
+    { crew = 5, car = "NSX", mods = 2 },
+    { crew = 7, car = "300zx", mods = 3 },
+    { crew = 8, car = "vette_zo6", mods = 1 },
+]
+
+[[series]]
+id    = "remix-odd-one-out"
+name  = "ODD ONE OUT"
+art   = "ex_remix_odd_one_out"
+title = "ex_remix_odd_one_out_name"
+pose  = { yaw = 134, height = 95, distance = 640, up = 46, tilt = 6, steer = -24, zoom = 0.60 }
+
+[[series.race]]
+name    = "DAVID AND FIVE GOLIATHS"
+type    = "Circuit"
+route   = "Downtown_R4_rev"
+laps    = 5
+time    = "Afternoon"
+weather = "Dry"
+car     = "beetle"
+mods    = 4
+colour  = [250, 210, 40]
+skill   = -20
+rivals  = [
+    { crew = 1, car = "viper", mods = 0 },
+    { crew = 3, car = "vette_zo6", mods = 0 },
+    { crew = 4, car = "camaro", mods = 1 },
+    { crew = 6, car = "mustang2", mods = 1 },
+    { crew = 8, car = "monaro", mods = 1 },
+]
+
+[[series.race]]
+name    = "OLD SCHOOL, NEW SCHOOL"
+type    = "Circuit"
+route   = "AngelWest_R3_rev"
+laps    = 3
+time    = "Morning"
+weather = "Dry"
+car     = "charger"
+mods    = 3
+colour  = [210, 80, 20]
+skill   = -10
+rivals  = [
+    { crew = 2, car = "Evo8", mods = 2 },
+    { crew = 3, car = "IMP", mods = 2 },
+    { crew = 5, car = "350z", mods = 2 },
+    { crew = 6, car = "RX8", mods = 2 },
+    { crew = 7, car = "s2000", mods = 3 },
+]
+
+[[series.race]]
+name    = "QUARTER TO MIDNIGHT"
+type    = "Sprint"
+route   = "Downtown_Sprint"
+time    = "Night"
+weather = "Dry"
+car     = "mustang68"
+mods    = 4
+colour  = [20, 50, 35]
+neon    = [255, 255, 255]
+skill   = -20
+rivals  = [
+    { crew = 5, car = "supra", mods = 2 },
+    { crew = 6, car = "300zx", mods = 3 },
+    { crew = 8, car = "RX7", mods = 2 },
+]
+
+[[series.race]]
+name    = "MAN TO MAN"
+type    = "P2P"
+route   = "Campbell_P2P01"
+time    = "Morning"
+weather = "Dry"
+car     = "ac_nsx"
+mods    = 3
+colour  = [200, 20, 30]
+skill   = 0
+rivals  = [
+    { crew = 8, car = "viper", mods = 0 },
+]
+
+[[series.race]]
+name    = "ALL OR NITROUS"
+type    = "Circuit"
+route   = "Angel_North_R2_rev"
+laps    = 3
+time    = "Evening"
+weather = "Dry"
+car     = "GTR"
+mods    = 4
+colour  = [30, 30, 150]
+neon    = [255, 0, 60]
+extreme_nitrous = true
+skill   = 0
+rivals  = [
+    { crew = 4, car = "viper", mods = 4 },
+    { crew = 5, car = "supra", mods = 4 },
+    { crew = 6, car = "RX7", mods = 4 },
+    { crew = 7, car = "ac_nsx", mods = 4 },
+    { crew = 8, car = "3000gt", mods = 4 },
+]

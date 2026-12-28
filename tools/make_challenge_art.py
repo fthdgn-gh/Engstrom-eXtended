@@ -1,9 +1,9 @@
-"""Draws the Challenge Series' pictures (mods/ChallengeSeries/ui/textures/) in
-the manner of the game's own arcade series': a street gone by in a blur, bars
+"""Draws the pictures of the Challenge Series' and Arcade Remix's series (their
+ui/textures/ in mods/ChallengeSeries and mods/ArcadeRemix) in the manner of the game's own arcade series': a street gone by in a blur, bars
 and rings of light, a different lettering for every series. An original
 design: nothing in it is taken from the game. The car is not in them: the
 game draws it live between the background and the lettering, in the pose
-the mod's config/challenge-series.toml gives (which sets the horizon and tilt here).
+the mod's config/challenge-series.toml or arcade-series.toml gives (which sets the horizon and tilt here).
 
     python tools/make_challenge_art.py [--only TEXT]    # needs Pillow
 
@@ -22,8 +22,7 @@ from concurrent.futures import ProcessPoolExecutor
 from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-MOD = os.path.join(ROOT, "mods", "ChallengeSeries")
-OUT = os.path.join(MOD, "ui", "textures")
+MODS = {"ChallengeSeries": "challenge-series.toml", "ArcadeRemix": "arcade-series.toml"}
 FONTS = os.path.join(ROOT, "dist", "art-fonts")
 FONTS_URL = "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/"
 W, H = 960, 540
@@ -74,9 +73,18 @@ LOOKS = {
                    "ofl/righteous/Righteous-Regular", "split", (60, 122)),
     "show_off_3": (NIGHT, (60, 220, 255), (60, 20, 110), "city", "zoom", "ring",
                    "ofl/bungeeinline/BungeeInline-Regular", "tab", (60, 118)),
+    "night_shift": (NIGHT, (170, 80, 255), (30, 20, 90), "city", "pan", "ring",
+                    "ofl/audiowide/Audiowide-Regular", "lines", (58, 126)),
+    "storm_warning": (GREY, (70, 150, 255), (40, 60, 90), "docks", "zoom", "slabs",
+                      "ofl/blackopsone/BlackOpsOne-Regular", "slab", (60, 124)),
+    "long_haul": (DUSK, (255, 130, 40), (110, 40, 20), "trees", "pan", "dial",
+                  "ofl/squadaone/SquadaOne-Regular", "bar", (66, 114)),
+    "odd_one_out": (DAY, (250, 210, 40), (40, 100, 120), "stands", "zoom", "flag",
+                    "ofl/bungee/Bungee-Regular", "split", (60, 120)),
 }
 KIND = {"time_trial": "TIME TRIAL", "perfect_lap": "PERFECT LAP", "speed": "SPEED CHALLENGE",
         "speed_sprint": "SPEED SPRINT", "show_off": "SHOWOFF"}
+REMIX = "ARCADE REMIX"
 # A light's sky (top, horizon), walls, ground, share of windows lit.
 LIGHT = {
     DAY: (((112, 150, 196), (206, 218, 226)), (150, 134, 116), (112, 108, 104), 0.10),
@@ -463,25 +471,36 @@ def horizon_of(pose):
     return H * (0.5 - math.tan(pitch) / (2 * math.tan(down / 2)))
 
 
+def key_of(entry):
+    return entry["art"].removeprefix("ex_challenge_").removeprefix("ex_remix_")
+
+
 def draw(entry):
-    key = entry["art"].removeprefix("ex_challenge_")
+    key = key_of(entry)
     look = LOOKS[key]
     light, accent, deep, _, _, over, path, layout, at = look
     rng = random.Random(key)
     im = street(look, horizon_of(entry["pose"]), rng)
     im = im.rotate(entry["pose"].get("tilt", 0), Image.Resampling.BICUBIC).crop((PAD, PAD, PAD + W, PAD + H))
     im = graphics(grade(im, light, deep), over, accent, deep, rng)
-    im.save(os.path.join(OUT, entry["art"] + ".png"), optimize=True)
-    kind = KIND[key.rstrip("_123")]
+    im.save(os.path.join(entry["out"], entry["art"] + ".png"), optimize=True)
+    kind = KIND.get(key.rstrip("_123"), REMIX)
     name = lettering(entry.get("name", kind), kind if "id" in entry else "SERIES", path, layout, at, accent)
-    name.save(os.path.join(OUT, entry["title"] + ".png"), optimize=True)
+    name.save(os.path.join(entry["out"], entry["title"] + ".png"), optimize=True)
 
 
 def main():
     only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else ""
-    with open(os.path.join(MOD, "config", "challenge-series.toml"), "rb") as f:
-        config = tomllib.load(f)
-    entries = [e for e in config["kind"] + config["series"] if only in e["art"]]
+    entries = []
+    for mod, file in MODS.items():
+        folder = os.path.join(ROOT, "mods", mod)
+        with open(os.path.join(folder, "config", file), "rb") as f:
+            config = tomllib.load(f)
+        out = os.path.join(folder, "ui", "textures")
+        os.makedirs(out, exist_ok=True)
+        entries += [e | {"out": out} for e in config.get("kind", []) + config["series"] if only in e["art"]]
+    for path in {KANIT} | {LOOKS[key_of(e)][6] for e in entries}:
+        font(path, 10)  # fetched here: the workers would each fetch the same file
     with ProcessPoolExecutor(8) as pool:
         list(pool.map(draw, entries))
 
