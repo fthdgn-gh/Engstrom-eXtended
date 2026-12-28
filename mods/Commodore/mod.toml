@@ -10,3 +10,4 @@ version     = "0.1.0"
 author      = "The Engstrom contributors"
 description = "Experimental: stock only, with some gaps in the bodywork. The Holden Commodore cut from Juiced, drivable in custom races."
 engstrom    = "0.2.1"
+experimental = true  # installed switched off (Engstrom 0.2.5)

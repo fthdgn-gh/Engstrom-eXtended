@@ -31,6 +31,8 @@ modding feature it uses), `requires = ["id", ...]` (loaded before it) and
 `conflicts = ["id", ...]`, and `[[option]]` tables for choices made on the
 MODS screen (each choice a folder `options/<option>/<choice>/` laid over the
 mod). Every mod declares `engstrom`.
+`experimental = true` marks a mod still rough: it is installed switched off
+(from Engstrom 0.2.5), and its name ends in "(Experimental)".
 Ids are unique across EX; give a mod inside a pack an id that says so
 (`ex-rally-gravel`).
 
@@ -72,7 +74,7 @@ Put this folder in the `mods/` folder of Engstrom's user folder (where its
 | Switch 2 | `sdmc:/switch/engstrom/mods/ex` |
 
 Then open MODS on the main menu: EX and its mods are listed, new ones
-switched on.
+switched on, but for the experimental ones: switch those on yourself.
 
 ## Working on EX
 
