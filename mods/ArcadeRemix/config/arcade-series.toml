@@ -378,9 +378,9 @@ weather = "Dry"
 car     = "ac_nsx"
 mods    = 3
 colour  = [200, 20, 30]
-skill   = 0
+skill   = -10
 rivals  = [
-    { crew = 8, car = "viper", mods = 0 },
+    { crew = 8, car = "supra", mods = 3 },
 ]
 
 [[series.race]]
