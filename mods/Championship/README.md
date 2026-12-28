@@ -15,8 +15,8 @@ race, and the most points at the end wins.
   repaired or refilled between the races, so look after it.
 - **Hosting**: HOST on the career's calendar, a circuit or a point-to-point, and
   Championship as the RACE TYPE on the next page, with the number of RACES. OK
-  then takes you through the other races: each can be in any district. You pay
-  for every race's track.
+  then takes you through the other races: each can be in any district, with its
+  own route and laps. You pay for every race's track.
 - **Bets**: between the races you are back on the grid, where you can bet again.
   Each race settles its own bet.
 
