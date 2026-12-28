@@ -121,6 +121,8 @@ LOOKS = {
               "ofl/goldman/Goldman-Bold", "bar", (60, 122)),
     "legion": (NIGHT, (70, 220, 60), (0, 60, 10), "city", "zoom", "flag",
                KANIT, "slab", (60, 122)),
+    "leaders": (NIGHT, (255, 60, 40), (70, 10, 20), "stands", "zoom", "ring",
+                "ofl/michroma/Michroma-Regular", "slab", (60, 122)),
 }
 KIND = {"time_trial": "TIME TRIAL", "perfect_lap": "PERFECT LAP", "speed": "SPEED CHALLENGE",
         "speed_sprint": "SPEED SPRINT", "show_off": "SHOWOFF"}

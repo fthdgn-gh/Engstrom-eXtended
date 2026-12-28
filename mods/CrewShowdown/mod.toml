@@ -5,7 +5,7 @@ id          = "ex-crew-showdown"
 name        = "Crew Showdown"
 version     = "0.1.0"
 author      = "The Engstrom contributors"
-description = "Take on all eight rival crews in their own districts: each member one-on-one, then all three at once, then its leader. 40 races, with the crews in their own colours."
+description = "Take on all eight rival crews in their own districts: each member one-on-one, then all three at once, then its leader. 45 races, with the crews in their own colours and a hidden series for whoever beats them all."
 engstrom    = "0.2.5"
 
 # One by One, has no file: the leader beaten opens the next crew. The

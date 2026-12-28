@@ -714,3 +714,100 @@ crew_colours = true
 rivals  = [
     { crew = 8, member = 1, car = "GTR", mods = 4 },
 ]
+
+# Hidden until every crew is beaten: the leaders again, together, with
+# Prototype parts, at the Speedway, where no crew is at home.
+[[series]]
+id    = "showdown-leaders"
+name  = "THE LEADERS"
+opens = "bonus"
+art   = "ex_showdown_leaders"
+title = "ex_showdown_leaders_name"
+pose  = { yaw = 146, height = 46, distance = 600, up = 50, tilt = -6, steer = -20, zoom = 0.60, lights = true }
+
+[[series.race]]
+name    = "T.K. & BIGGI"
+type    = "Circuit"
+route   = "Speedway_R1_rev"
+laps    = 5
+time    = "Afternoon"
+weather = "Dry"
+car     = "falcon"
+mods    = 4
+colour  = [16, 16, 18]
+skill   = -5
+crew_colours = true
+rivals  = [
+    { crew = 1, member = 1, car = "CRX", mods = 4 },
+    { crew = 2, member = 1, car = "IMP", mods = 4 },
+]
+
+[[series.race]]
+name    = "SUE YEN & MARIA"
+type    = "Circuit"
+route   = "Speedway_R2"
+laps    = 5
+time    = "Evening"
+weather = "Dry"
+car     = "falcon"
+mods    = 4
+colour  = [16, 16, 18]
+skill   = -5
+crew_colours = true
+rivals  = [
+    { crew = 3, member = 1, car = "mustang2", mods = 4 },
+    { crew = 4, member = 1, car = "Evo8", mods = 4 },
+]
+
+[[series.race]]
+name    = "JACK & MELODY"
+type    = "P2P"
+route   = "Speedway_P2P"
+time    = "Evening"
+weather = "Wet"
+car     = "falcon"
+mods    = 4
+colour  = [16, 16, 18]
+skill   = -5
+crew_colours = true
+rivals  = [
+    { crew = 5, member = 1, car = "supra", mods = 4 },
+    { crew = 6, member = 1, car = "RX7", mods = 4 },
+]
+
+[[series.race]]
+name    = "POPPA ZEE & CARLOS"
+type    = "Circuit"
+route   = "Speedway_R4"
+laps    = 5
+time    = "Night"
+weather = "Dry"
+car     = "falcon"
+mods    = 4
+colour  = [16, 16, 18]
+skill   = -5
+crew_colours = true
+rivals  = [
+    { crew = 7, member = 1, car = "vette_zo6", mods = 4 },
+    { crew = 8, member = 1, car = "GTR", mods = 4 },
+]
+
+[[series.race]]
+name    = "THE TOP FIVE"
+type    = "Circuit"
+route   = "Speedway_R3"
+laps    = 6
+time    = "Night"
+weather = "Dry"
+car     = "falcon"
+mods    = 4
+colour  = [16, 16, 18]
+skill   = -5
+crew_colours = true
+rivals  = [
+    { crew = 4, member = 1, car = "Evo8", mods = 4 },
+    { crew = 5, member = 1, car = "supra", mods = 4 },
+    { crew = 6, member = 1, car = "RX7", mods = 4 },
+    { crew = 7, member = 1, car = "vette_zo6", mods = 4 },
+    { crew = 8, member = 1, car = "GTR", mods = 4 },
+]
