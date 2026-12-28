@@ -3,3 +3,5 @@
 good    = "#32ff32"
 caution = "#ffaa00"
 bad     = "#e00000"
+# The respect graph's lines named by their leaders.
+mark-lines = true
