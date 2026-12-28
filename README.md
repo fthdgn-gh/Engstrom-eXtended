@@ -46,6 +46,7 @@ Ids are unique across EX; give a mod inside a pack an id that says so
 | Ghosts | `mods/Ghosts` | 0.2.5 | Race your own best run, a see-through car, in time trials, perfect laps and speed sprints (the arcade's and the Challenge Series'), in Ice, Gold, Green or Pink |
 | Smoke & Sparks | `mods/SmokeAndSparks` | 0.2.2 | Thicker tyre smoke and dust, more sparks and bigger nitrous flames: More, Heavy or Extreme. Written by `tools/make_smoke_and_sparks.py` |
 | Cameras | `mods/Cameras` | 0.2.5 | More views on the camera button: a far chase, the bonnet (placed for each car) and the bumper, each on or off; and the field of view Original, Wide or Wider |
+| Easy Reading | `mods/EasyReading` | 0.2.5 | Colors for red-green or blue-yellow colour blindness wherever green, yellow and red mean something, and a Large or Larger race HUD (with any design of the HUDs mod; Dash Strip's bar keeps its size) |
 | Rivals | `mods/Rivals` | 0.2.5 | How hard the opponents drive: Original, Relaxed, Tough or Ruthless, and their catch-up on or off. No extra grip or power for them, and your own crew mates stay as they are |
 | Free Roam | `mods/FreeRoam` | 0.2.5 | Pick a district and drive all of it alone, every route open at once: CUSTOM RACE > FREE ROAM |
 | Holden Commodore | `mods/Commodore` | 0.2.1 | The Holden Commodore cut from Juiced, in custom races (GROUP B and ALL CARS). Its model and physics are your install's own; the mod adds its entry, on the Monaro's bonnet, bumpers and wheels |

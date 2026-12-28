@@ -1,0 +1,5 @@
+# For blue-yellow colour blindness (tritan): the yellow, which reads as
+# white, made orange; green and red a little further from it.
+good    = "#32ff32"
+caution = "#ffaa00"
+bad     = "#e00000"

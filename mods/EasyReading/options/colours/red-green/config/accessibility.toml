@@ -1,0 +1,4 @@
+# For red-green colour blindness (protan and deutan): blue, yellow, orange.
+good    = "#40a0ff"
+caution = "#fff000"
+bad     = "#e65a00"
