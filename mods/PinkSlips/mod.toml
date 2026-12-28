@@ -4,7 +4,7 @@ id          = "ex-pink-slips"
 name        = "Pink Slips"
 version     = "0.1.0"
 author      = "The Engstrom contributors"
-description = "Set up your own pink slip race: HOST on the career's calendar, then a pink slip as the MEET TYPE. Pick the crew, the route and the car you want."
+description = "Set up your own pink slip race: HOST on the career's calendar, then Pink slip as the RACE TYPE. Pick the crew, the route and the car you want."
 engstrom    = "0.2.5"
 
 [[option]]

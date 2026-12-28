@@ -3,15 +3,15 @@
 Set up a pink slip race yourself. The game offers them only on the phone, and
 draws the race for you.
 
-On the career's calendar pick a free day, HOST, and go past SPRINT in MEET TYPE:
-a pink slip as a point-to-point, a circuit or a sprint.
+On the career's calendar pick a free day and HOST: a point-to-point, a circuit
+or a sprint.
 
 - **LOCATION** is your own turf, or a crew's district you may host in.
 - **CAR CLASS** is for both cars.
 - **CRITERIA** is their car's country or make: ask for the car you want to win.
   Yours can be any car of the class.
-- On the next page, the route, the laps on a circuit, and **RIVAL CREW**: you
-  race its leader, one-on-one.
+- On the next page set **RACE TYPE** to Pink slip, then the route, the laps on a
+  circuit, and **RIVAL CREW**: you race its leader, one-on-one.
 
 You need the crew's PINK SLIP right (or set Crews to All Crews on the MODS
 screen: any crew, from the start), a car of the class, room in your garage and

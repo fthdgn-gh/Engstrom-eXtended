@@ -3,9 +3,9 @@
 # elimination races do not need this mod.
 id          = "ex-elimination"
 name        = "Elimination"
-version     = "0.2.0"
+version     = "0.3.0"
 author      = "The Engstrom contributors"
-description = "Don't be last: the car at the back drops out until one is left. A race type in Custom Race, and some of the career's races."
+description = "Don't be last: the car at the back drops out until one is left. A race type in Custom Race, some of the career's races, and one to HOST yourself."
 engstrom    = "0.2.5"
 
 [[option]]
