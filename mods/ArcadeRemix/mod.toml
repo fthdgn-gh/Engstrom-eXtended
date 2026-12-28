@@ -1,11 +1,11 @@
-# Arcade Remix: 20 arcade races, on a row of their own in the main menu. The
+# Arcade Remix: 75 arcade races, on a row of their own in the main menu. The
 # rules are Engstrom's (its docs/port/arcade-series.md);
 # config/arcade-series.toml is the list, ui/textures/ the pictures.
 id          = "ex-arcade-remix"
 name        = "Arcade Remix"
 version     = "0.1.0"
 author      = "The Engstrom contributors"
-description = "20 new arcade races in four series: neon nights, rain, long distances and odd match-ups. The arcade's own races stay as they are."
+description = "75 new arcade races in 15 series, from hot hatches to a grand finale, with three bonus series and one more for those who win them all. The arcade's own races stay as they are."
 engstrom    = "0.2.5"
 
 # One by One, the arcade's own way, has no file: three wins open the next series.
