@@ -1,0 +1,5 @@
+# ELIMINATION in CUSTOM RACE, under RACE.
+custom_race = true
+
+# One in this many of the career races that can be one (0: none).
+career = 4

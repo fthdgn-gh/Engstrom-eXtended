@@ -1,18 +1,27 @@
-# Elimination: races where the last car drops out, on a row of their own in the
-# main menu. The rule is Engstrom's (its docs/port/elimination.md);
-# config/arcade-series.toml is the list, ui/textures/ the pictures.
+# Elimination: where the race type is offered. The rule is Engstrom's (its
+# docs/port/elimination.md); config/elimination.toml says where. Arcade Remix's
+# elimination races do not need this mod.
 id          = "ex-elimination"
 name        = "Elimination"
-version     = "0.1.0"
+version     = "0.2.0"
 author      = "The Engstrom contributors"
-description = "Don't be last: the car at the back drops out, at the end of every lap or whenever time runs out, until one is left. 10 races."
+description = "Don't be last: the car at the back drops out until one is left. A race type in Custom Race, and some of the career's races."
 engstrom    = "0.2.5"
 
-# In Turn has no file: three wins open the second series.
 [[option]]
-id      = "series"
-name    = "Series"
+id      = "custom"
+name    = "Custom Race"
 choices = [
-    { id = "in-turn",  name = "In Turn" },
-    { id = "all-open", name = "All Open" },
+    { id = "on",  name = "On" },
+    { id = "off", name = "Off" },
+]
+
+# Of the career's circuits and point-to-points that can be one.
+[[option]]
+id      = "career"
+name    = "Career"
+choices = [
+    { id = "some",  name = "Some Races" },
+    { id = "often", name = "Every Other Race" },
+    { id = "off",   name = "Off" },
 ]

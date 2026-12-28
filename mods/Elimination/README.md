@@ -1,24 +1,14 @@
 # Elimination
 
-Ten races on the main menu's ELIMINATION where the car in last place drops
-out, until one is left.
+The car in last place drops out, until one is left: at the end of every lap on
+a circuit, whenever the time runs out on a point-to-point.
 
-| Series | The rule |
-|---|---|
-| Last One Out | Circuits: the last car is out at the end of every lap |
-| Ticking Clock | Mostly point-to-point: the last car is out every 15 to 20 seconds |
+- **Custom Race**: ELIMINATION in the race types, under RACE. Any district,
+  route, time, weather and number of cars; the cars set the laps.
+- **Career**: about one in four of the rival crews' circuits and
+  point-to-points is run this way (Career: Every Other Race, or Off). The
+  flyer says so. Team races, pink slips, host and crew challenges and the
+  first race never are. Prizes, bets and respect go by place, as in any race.
 
-A win is the last car left. Three wins open the second series and four a
-series' last race; the Series option opens both from the start.
-
-## Changing a race
-
-`config/arcade-series.toml` has them all; the rule is each race's
-`elimination` (Engstrom's docs/port/elimination.md). Run its racecheck over
-the file:
-
-    racecheck <game folder> --rivals <an empty file> --file mods/Elimination/config/arcade-series.toml [race numbers, from 1]
-
-The player starts last on the grid, so the first car out must not come too
-early. The AI in the player's car finishes second in nine of the ten, fourth in
-ELEVENTH HOUR. Not yet settled by play.
+Arcade Remix has elimination races among its series, with or without this mod.
+The rule is in Engstrom's docs/port/elimination.md.

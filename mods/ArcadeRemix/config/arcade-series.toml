@@ -11,6 +11,8 @@
 #                     circuits is raced in the arcade's own series, that way round
 #   mods              0 stock, 1 Sports, 2 Competition, 3 Prototype, 4 the best
 #   skill             the opponents', -100 to 100 (the arcade's own: -30 to 100)
+#   elimination       the last car drops out: "lap", every lap (as many laps as
+#                     rivals), or every so many seconds
 #   rivals            up to five; crew: 1 Urban Maulerz, 2 Angel West
 #                     Brotherhood, 3 Vixens, 4 The Wild Cats, 5 Omega
 #                     Tau, 6 Public Chaos, 7 The Lordz, 8 Legion
@@ -66,23 +68,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "SMALL CHANGE"
+name    = "MIND THE GAP"
 type    = "Circuit"
-route   = "Angel_North_R1"
-laps    = 3
+route   = "Engstrom_R3"
+elimination = "lap"
 time    = "Night"
 weather = "Dry"
-car     = "punto"
-mods    = 3
-colour  = [240, 190, 20]
-neon    = [255, 200, 0]
-skill   = -10
+car     = "civicR"
+mods    = 1
+colour  = [200, 30, 30]
+skill   = -20
 rivals  = [
-    { crew = 1, car = "corsa", mods = 3 },
-    { crew = 2, car = "CRX", mods = 3 },
-    { crew = 4, car = "beetle", mods = 3 },
-    { crew = 5, car = "peugeot_206", mods = 3 },
-    { crew = 6, car = "mx5", mods = 3 },
+    { crew = 2, car = "golf", mods = 1 },
+    { crew = 5, car = "punto", mods = 1 },
+    { crew = 8, car = "clio", mods = 1 },
+    { crew = 3, car = "corsa", mods = 1 },
+    { crew = 6, car = "peugeot_206", mods = 1 },
 ]
 
 [[series.race]]
@@ -168,23 +169,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "TIGHT SQUEEZE"
+name    = "SHORT STRAW"
 type    = "Circuit"
 route   = "Downtown_R4"
-laps    = 5
+elimination = "lap"
 time    = "Evening"
 weather = "Dry"
-car     = "peugeot_206"
-mods    = 3
-colour  = [30, 90, 200]
-neon    = [0, 120, 255]
+car     = "prelude"
+mods    = 2
+colour  = [20, 90, 200]
 skill   = -30
 rivals  = [
-    { crew = 2, car = "clio", mods = 3 },
-    { crew = 4, car = "CRX", mods = 3 },
-    { crew = 5, car = "punto", mods = 3 },
-    { crew = 6, car = "mx5", mods = 2 },
-    { crew = 7, car = "corsa", mods = 3 },
+    { crew = 3, car = "rsx", mods = 2 },
+    { crew = 6, car = "integra2", mods = 2 },
+    { crew = 1, car = "mr2", mods = 2 },
+    { crew = 4, car = "s2000", mods = 2 },
+    { crew = 7, car = "fto", mods = 2 },
 ]
 
 [[series.race]]
@@ -244,22 +244,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "HEADWIND"
+name    = "WASHED OUT"
 type    = "Circuit"
-route   = "AngelWest_R2_rev"
-laps    = 3
-time    = "Evening"
+route   = "Campbell_R1_rev"
+elimination = "lap"
+time    = "Morning"
 weather = "Wet"
-car     = "mr2"
-mods    = 3
-colour  = [170, 170, 180]
-skill   = -20
+car     = "evo6"
+mods    = 2
+colour  = [230, 190, 20]
+skill   = 0
 rivals  = [
-    { crew = 2, car = "mrs", mods = 3 },
-    { crew = 4, car = "s2000", mods = 2 },
-    { crew = 5, car = "celica", mods = 3 },
-    { crew = 6, car = "mx5", mods = 4 },
-    { crew = 8, car = "eclipse", mods = 2 },
+    { crew = 4, car = "wrx2", mods = 2 },
+    { crew = 7, car = "eclipse", mods = 2 },
+    { crew = 2, car = "350z", mods = 2 },
+    { crew = 5, car = "RX8", mods = 2 },
+    { crew = 8, car = "celica_2", mods = 2 },
 ]
 
 [[series.race]]
@@ -336,22 +336,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "SHORT CUT"
+name    = "RUN FOR IT"
 type    = "P2P"
-route   = "Downtown_P2P_rev"
-time    = "Evening"
+route   = "Campbell_P2P01"
+elimination = 16
+time    = "Morning"
 weather = "Dry"
-car     = "prelude"
-mods    = 2
-colour  = [30, 110, 60]
-neon    = [0, 255, 90]
-skill   = -30
+car     = "rsx"
+mods    = 1
+colour  = [240, 240, 240]
+skill   = -20
 rivals  = [
-    { crew = 2, car = "rsx", mods = 2 },
-    { crew = 4, car = "celica_2", mods = 2 },
-    { crew = 5, car = "fto", mods = 2 },
-    { crew = 7, car = "eclipse", mods = 2 },
-    { crew = 8, car = "ac_integra", mods = 2 },
+    { crew = 2, car = "celica_2", mods = 1 },
+    { crew = 5, car = "mr2", mods = 1 },
+    { crew = 8, car = "integra2", mods = 1 },
+    { crew = 3, car = "focus", mods = 1 },
+    { crew = 6, car = "civicR", mods = 1 },
 ]
 
 [[series.race]]
@@ -373,21 +373,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "NO WAY BACK"
+name    = "FLASH FLOOD"
 type    = "P2P"
-route   = "Anderson_P2P01"
-time    = "Evening"
+route   = "East_Angel_P2P01"
+elimination = 15
+time    = "Afternoon"
 weather = "Wet"
-car     = "celica_2"
-mods    = 3
-colour  = [230, 230, 235]
+car     = "RX8"
+mods    = 2
+colour  = [20, 60, 170]
 skill   = -30
 rivals  = [
-    { crew = 2, car = "fto", mods = 3 },
-    { crew = 3, car = "rsx", mods = 3 },
-    { crew = 5, car = "prelude", mods = 3 },
-    { crew = 6, car = "integra2", mods = 3 },
-    { crew = 8, car = "eclipse", mods = 3 },
+    { crew = 4, car = "evo6", mods = 2 },
+    { crew = 7, car = "IMP", mods = 2 },
+    { crew = 2, car = "fto", mods = 2 },
+    { crew = 5, car = "celica_2", mods = 2 },
+    { crew = 8, car = "eclipse", mods = 2 },
 ]
 
 [[series.race]]
@@ -616,22 +617,22 @@ rivals  = [
 ]
 
 [[series.race]]
-name    = "CHROME"
+name    = "LAST IN CHURCH"
 type    = "Circuit"
-route   = "Campbell_R2_rev"
-laps    = 4
+route   = "Angel_North_R2"
+elimination = "lap"
 time    = "Morning"
 weather = "Dry"
-car     = "camaro70"
+car     = "mustang2"
 mods    = 3
-colour  = [240, 130, 20]
-skill   = 10
+colour  = [20, 120, 60]
+skill   = 0
 rivals  = [
-    { crew = 2, car = "charger", mods = 3 },
-    { crew = 4, car = "mustang68", mods = 3 },
-    { crew = 5, car = "falcon", mods = 3 },
-    { crew = 6, car = "vette_2", mods = 3 },
-    { crew = 7, car = "camaro70", mods = 3 },
+    { crew = 5, car = "camaro", mods = 3 },
+    { crew = 8, car = "trans", mods = 3 },
+    { crew = 3, car = "monaro", mods = 3 },
+    { crew = 6, car = "falcon", mods = 3 },
+    { crew = 1, car = "vette_2", mods = 3 },
 ]
 
 [[series.race]]
@@ -1023,21 +1024,21 @@ rivals  = [
 
 [[series.race]]
 name    = "WINNER STAYS ON"
-type    = "P2P"
-route   = "Speedway_P2P_rev"
-time    = "Evening"
+type    = "Circuit"
+route   = "Speedway_R2"
+elimination = "lap"
+time    = "Night"
 weather = "Dry"
 car     = "Evo8"
 mods    = 4
-colour  = [200, 200, 210]
-neon    = [255, 40, 40]
-skill   = -30
+colour  = [230, 110, 20]
+skill   = 15
 rivals  = [
-    { crew = 1, car = "GTR", mods = 4 },
-    { crew = 3, car = "supra", mods = 4 },
-    { crew = 5, car = "vette_zo6", mods = 3 },
-    { crew = 7, car = "RX7", mods = 4 },
-    { crew = 8, car = "NSX", mods = 4 },
+    { crew = 6, car = "GTR", mods = 4 },
+    { crew = 1, car = "NSX", mods = 4 },
+    { crew = 4, car = "RX7", mods = 4 },
+    { crew = 7, car = "300zx", mods = 4 },
+    { crew = 2, car = "3000gt", mods = 4 },
 ]
 
 [[series.race]]
@@ -1310,6 +1311,7 @@ name    = "EMPTY BOTTLE"
 type    = "Circuit"
 route   = "Speedway_R4_rev"
 laps    = 6
+elimination = 20
 time    = "Night"
 weather = "Dry"
 car     = "vette_zo6"
@@ -1317,7 +1319,7 @@ mods    = 4
 colour  = [20, 20, 25]
 neon    = [0, 255, 90]
 extreme_nitrous = true
-skill   = 10
+skill   = -40
 rivals  = [
     { crew = 4, car = "camaro", mods = 4 },
     { crew = 5, car = "trans", mods = 4 },

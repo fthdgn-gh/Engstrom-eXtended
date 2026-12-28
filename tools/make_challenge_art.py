@@ -23,7 +23,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageFo
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 MODS = {"ChallengeSeries": "challenge-series.toml", "ArcadeRemix": "arcade-series.toml",
-        "CrewShowdown": "arcade-series.toml", "Elimination": "arcade-series.toml"}
+        "CrewShowdown": "arcade-series.toml"}
 FONTS = os.path.join(ROOT, "dist", "art-fonts")
 FONTS_URL = "https://raw.githubusercontent.com/google/fonts/ba5b6e57f9ba58c967fbe54dafb5eaa12fcc77c9/"
 W, H = 960, 540
@@ -123,16 +123,10 @@ LOOKS = {
                KANIT, "slab", (60, 122)),
     "leaders": (NIGHT, (255, 60, 40), (70, 10, 20), "stands", "zoom", "ring",
                 "ofl/michroma/Michroma-Regular", "slab", (60, 122)),
-    # Elimination.
-    "last_one_out": (DUSK, (255, 110, 30), (110, 30, 20), "city", "pan", "flag",
-                     "ofl/russoone/RussoOne-Regular", "tab", (60, 122)),
-    "ticking_clock": (NIGHT, (60, 220, 255), (20, 50, 110), "docks", "zoom", "dial",
-                      "ofl/audiowide/Audiowide-Regular", "split", (60, 122)),
 }
 KIND = {"time_trial": "TIME TRIAL", "perfect_lap": "PERFECT LAP", "speed": "SPEED CHALLENGE",
         "speed_sprint": "SPEED SPRINT", "show_off": "SHOWOFF"}
-HEADING = {"ex_remix_": "ARCADE REMIX", "ex_showdown_": "CREW SHOWDOWN",
-           "ex_elimination_": "ELIMINATION"}
+HEADING = {"ex_remix_": "ARCADE REMIX", "ex_showdown_": "CREW SHOWDOWN"}
 # A light's sky (top, horizon), walls, ground, share of windows lit.
 LIGHT = {
     DAY: (((112, 150, 196), (206, 218, 226)), (150, 134, 116), (112, 108, 104), 0.10),
@@ -520,8 +514,7 @@ def horizon_of(pose):
 
 
 def key_of(entry):
-    return entry["art"].removeprefix("ex_challenge_").removeprefix("ex_remix_").removeprefix("ex_showdown_").removeprefix(
-        "ex_elimination_")
+    return entry["art"].removeprefix("ex_challenge_").removeprefix("ex_remix_").removeprefix("ex_showdown_")
 
 
 def draw(entry):

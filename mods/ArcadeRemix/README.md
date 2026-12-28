@@ -25,6 +25,12 @@ No circuit here is raced in the arcade's own series the same way round. A win
 is first place; three wins open the next series and four open a series' last
 race. The Series option opens every series from the start, the hidden ones too.
 
+Eight races are eliminations, where the last car drops out until one is left:
+Mind the Gap (Night Shift), Short Straw (Front Runners), Washed Out (Storm
+Warning), Run for It and Flash Flood (Back Roads), Last in Church (Sunday
+Morning), Winner Stays On (Grand Finale) and Empty Bottle (Extreme Nitrous
+Remix).
+
 ## Changing a race
 
 `config/arcade-series.toml` has them all. Run Engstrom's racecheck over it:
